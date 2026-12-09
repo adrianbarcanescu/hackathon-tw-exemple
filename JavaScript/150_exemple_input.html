@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!-- 150 - Exemple pentru input: Lucrul cu campurile de formular: citire value, checked, dezactivare si validare simpla. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>150 · Exemple pentru input</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="150_exemple_input.js" defer></script>
+  </head>
+  <body>
+    <h1>Exemple pentru input</h1>
+
+    <!-- <form> = formular care colecteaza date de la utilizator; name="f" = numele campului, trimis
+         impreuna cu valoarea; onsubmit = cod rulat cand se trimite formularul -->
+    <form name="f" onsubmit="return false;">
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; value="Ana" =
+           valoarea elementului -->
+      <input name="nume" value="Ana">
+      <!-- <label> = eticheta pentru un camp de formular -->
+      <label>
+        <!-- type="checkbox" = tipul elementului sau al campului -> casuta de bifat: zero sau mai
+             multe optiuni; checked = optiunea este bifata implicit -->
+        <input type="checkbox" name="abonat" checked>
+        Abonat
+      </label>
+      <label>
+        <input type="radio" name="culoare" value="roșu" checked>
+        roșu
+      </label>
+      <label>
+        <input type="radio" name="culoare" value="albastru">
+        albastru
+      </label>
+      <!-- <select> = lista derulanta de optiuni -->
+      <select name="oras">
+        <!-- <option> = o optiune dintr-o lista <select> sau <datalist> -->
+        <option>Iași</option>
+        <option>Cluj</option>
+      </select>
+      <!-- min="0" = valoarea minima permisa; max="10" = valoarea maxima permisa -->
+      <input type="range" name="nivel" min="0" max="10">
+    </form>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza citeste() -->
+    <button onclick="citeste()">Citește valorile</button>
+    <button onclick="comuta()">Activează/dezactivează textul</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

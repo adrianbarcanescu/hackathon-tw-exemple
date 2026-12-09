@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- 079 - Regula !important: !important trece peste specificitate (chiar si peste stilul inline). Se foloseste rar, de exemplu pentru clase utilitare care trebuie sa se aplice mereu. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>079 · Regula !important</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="079_regula_important.css">
+  </head>
+  <body>
+    <h1>Regula !important</h1>
+
+    <!-- <p> = paragraf de text; id="id1" = identificator unic al elementului in pagina -->
+    <p id="id1">Paragraf cu id</p>
+    <!-- class="c" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <p class="c">Paragraf cu clasă</p>
+    <!-- style = reguli CSS aplicate direct elementului (stil inline): background = proprietate
+         prescurtata pentru fundal (culoare, imagine, repetare, pozitie) (yellow = nume de culoare
+         predefinit) -->
+    <p style="background: yellow">Paragraf cu stil inline</p>
+    <!-- <button> = buton pe care utilizatorul poate da clic -->
+    <button class="buton">Buton</button>
+    <button class="buton" id="special">Buton cu id</button>
+  </body>
+</html>

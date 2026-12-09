@@ -1,0 +1,61 @@
+/* 071 - Galerie de imagini: Galerie responsive: fiecare element are imagine + descriere; latimea se schimba cu media queries (4 -> 2 -> 1 coloane). */
+
+/* selectorul "*": * = toate elementele */
+* {
+  /* box-sizing = cum se calculeaza latimea si inaltimea (border-box include padding si bordura);
+     border-box = latimea include padding-ul si bordura */
+  box-sizing: border-box;
+}
+.galerie {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+  /* flex-wrap = elementele flex trec sau nu pe randul urmator; wrap = elementele trec pe randul
+     urmator cand nu incap */
+  flex-wrap: wrap;
+}
+figure {
+  /* width = latimea elementului; 25%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 25%;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 0;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 6px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 6px;
+}
+/* selectorul "figure img": figure = elementele <figure> (continut autonom (imagine, diagrama, cod)
+   cu legenda optionala); img = elementele <img> (imagine (tag fara inchidere)); spatiu intre
+   selectori = descendent (element aflat oriunde in interior) */
+figure img {
+  width: 100%;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ccc = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border: 1px solid #ccc;
+  display: block;
+}
+/* selectorul "figure:hover img": figure = elementele <figure> (continut autonom (imagine, diagrama,
+   cod) cu legenda optionala); :hover = pseudo-clasa: cand mouse-ul este deasupra elementului; img =
+   elementele <img> (imagine (tag fara inchidere)); spatiu intre selectori = descendent (element
+   aflat oriunde in interior) */
+figure:hover img {
+  /* border-color = culoarea bordurii */
+  border-color: #777;
+}
+figcaption {
+  padding: 8px;
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media (max-width: 700px) {
+  figure {
+    width: 50%;
+  }
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media (max-width: 500px) {
+  figure {
+    width: 100%;
+  }
+}

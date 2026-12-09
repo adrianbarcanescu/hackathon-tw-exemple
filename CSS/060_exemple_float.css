@@ -1,0 +1,40 @@
+/* 060 - Exemple cu float: Exemple cu float: grila de 3 cutii egale (box-sizing: border-box) si imagini una langa alta. */
+
+/* selectorul "*": * = toate elementele */
+* {
+  /* box-sizing = cum se calculeaza latimea si inaltimea (border-box include padding si bordura);
+     border-box = latimea include padding-ul si bordura */
+  box-sizing: border-box;
+}
+.cutie {
+  /* float = elementul pluteste la stanga sau la dreapta, iar textul il inconjoara; left = stanga */
+  float: left;
+  /* width = latimea elementului; 33.33%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 33.33%;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 30px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 30px;
+} /* 3 x 33.33% = 100% */
+.img {
+  float: left;
+  width: 33.33%;
+  padding: 5px;
+}
+/* selectorul ".img img": .img = elementele cu class="img"; img = elementele <img> (imagine (tag
+   fara inchidere)); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.img img {
+  width: 100%;
+}
+/* selectorul ".clearfix::after": .clearfix = elementele cu class="clearfix"; ::after =
+   pseudo-element care insereaza continut dupa continutul elementului */
+.clearfix::after {
+  /* content = continutul inserat de pseudo-elementele ::before si ::after; "" = text (nume de font,
+     continut sau adresa) */
+  content: "";
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); table = afisat ca
+     tabel */
+  display: table;
+  /* clear = nu permite elemente flotante pe partea indicata; both = ambele parti */
+  clear: both;
+}

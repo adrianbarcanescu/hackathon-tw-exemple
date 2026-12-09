@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- 096 - Gasirea elementelor DOM: Gasirea elementelor: dupa id, dupa tag, dupa clasa, cu selectori CSS (querySelector/querySelectorAll) si prin colectii (document.forms). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>096 · Gasirea elementelor DOM</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="096_elemente_dom.js" defer></script>
+  </head>
+  <body>
+    <h1>Gasirea elementelor DOM</h1>
+
+    <!-- <p> = paragraf de text; id="intro" = identificator unic al elementului in pagina -->
+    <p id="intro">Paragraf cu id</p>
+    <!-- class="intro" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <p class="intro">Paragraf cu clasa intro 1</p>
+    <p class="intro">Paragraf cu clasa intro 2</p>
+    <!-- <form> = formular care colecteaza date de la utilizator -->
+    <form>
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; name="prenume" =
+           numele campului, trimis impreuna cu valoarea -->
+      <input name="prenume">
+      <input name="nume">
+    </form>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+/* 113 - Elementele flex: Proprietatile elementelor: order (ordinea), flex-grow (cat cresc), flex-shrink (cat se micsoreaza), flex-basis (marimea initiala), flex (prescurtare), align-self (aliniere individuala). */
+
+.container {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+  /* height = inaltimea elementului; 180px: px = pixel, unitate absoluta pentru ecran */
+  height: 180px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     DodgerBlue = nume de culoare predefinit */
+  background: DodgerBlue;
+  /* align-items = aliniaza elementele pe axa transversala a containerului flex/grid; flex-start =
+     la inceputul axei */
+  align-items: flex-start;
+}
+/* selectorul ".container > div": .container = elementele cu class="container"; > = copil direct;
+   div = elementele <div> (container generic de tip bloc, folosit pentru grupare si stilizare) */
+.container > div {
+  background: #f1f1f1;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 8px;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 10px;
+  /* flex-grow = cat creste elementul fata de celelalte cand exista spatiu liber */
+  flex-grow: 1;
+}

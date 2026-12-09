@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- 054 - Proprietatea display: display: block, inline, inline-block, none, flex, grid... display: none ascunde elementul si elibereaza spatiul; visibility: hidden il ascunde, dar pastreaza spatiul. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>054 · Proprietatea display</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="054_afisare_display.css">
+  </head>
+  <body>
+    <h1>Proprietatea display</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Elemente
+      <!-- <span> = container generic inline, pentru o portiune de text; class="bloc" = numele
+           clasei CSS; poate fi folosit de mai multe elemente -->
+      <span class="bloc">span cu display: block</span>
+      în paragraf.
+    </p>
+    <!-- <ul> = lista neordonata (cu buline) -->
+    <ul class="orizontal">
+      <!-- <li> = element (rand) al unei liste -->
+      <li>Acasă</li>
+      <li>Despre</li>
+      <li>Contact</li>
+    </ul>
+    <p>
+      A
+      <span class="cutie">X</span>
+      B (normal)
+    </p>
+    <p>
+      A
+      <!-- style = reguli CSS aplicate direct elementului (stil inline): display = cum este afisat
+           elementul (block, inline, flex, grid, none etc.) (none = niciunul / dezactivat) -->
+      <span class="cutie" style="display: none">X</span>
+      B (display: none: X dispare si nu ocupa loc)
+    </p>
+    <p>
+      A
+      <!-- visibility = elementul este vizibil sau ascuns (ocupa in continuare spatiu) (hidden =
+           ascuns) -->
+      <span class="cutie" style="visibility: hidden">X</span>
+      B (visibility: hidden: X e ascuns, dar ocupa loc)
+    </p>
+  </body>
+</html>

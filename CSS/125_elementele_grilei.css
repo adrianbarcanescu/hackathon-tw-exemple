@@ -1,0 +1,65 @@
+/* 125 - Elementele grilei: Proprietatile elementelor: grid-column / grid-row (start / end sau span), grid-area (nume folosit in grid-template-areas), justify-self, align-self, order. */
+
+.grila {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); grid = container
+     grila (randuri si coloane) */
+  display: grid;
+  /* gap = spatiul dintre randuri si coloane (flex/grid); 8px: px = pixel, unitate absoluta pentru
+     ecran */
+  gap: 8px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     #2196f3 = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #2196f3;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 8px;
+  /* grid-template-areas = denumeste zonele grilei */
+  grid-template-areas:
+    "antet antet antet"
+    "meniu continut lateral"
+    "subsol subsol subsol";
+  /* grid-template-columns = numarul si latimea coloanelor grilei; 1fr: fr = fractiune din spatiul
+     liber al grilei */
+  grid-template-columns: 1fr 3fr 1fr;
+}
+/* selectorul ".grila > *": .grila = elementele cu class="grila"; > = copil direct; * = toate
+   elementele */
+.grila > * {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+}
+header {
+  /* grid-area = numele zonei sau pozitia elementului in grila */
+  grid-area: antet;
+}
+nav {
+  grid-area: meniu;
+}
+main {
+  grid-area: continut;
+}
+aside {
+  grid-area: lateral;
+}
+footer {
+  grid-area: subsol;
+}
+.grila2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  /* margin-top = marginea exterioara de sus */
+  margin-top: 10px;
+}
+/* selectorul ".grila2 > div": .grila2 = elementele cu class="grila2"; > = copil direct; div =
+   elementele <div> (container generic de tip bloc, folosit pentru grupare si stilizare) */
+.grila2 > div {
+  background: #ddd;
+  padding: 15px;
+}
+.lat {
+  /* grid-column = coloanele pe care le ocupa elementul in grila; span = se intinde pe un numar de
+     randuri/coloane */
+  grid-column: 1 / span 2;
+}

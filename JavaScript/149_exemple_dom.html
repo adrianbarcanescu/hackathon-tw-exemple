@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 149 - Exemple DOM: Exemple DOM: document (titlu, URL, linkuri), elemente (schimbare text, atribute), stiluri si evenimente. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>149 · Exemple DOM</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="149_exemple_dom.js" defer></script>
+  </head>
+  <body>
+    <h1>Exemple DOM</h1>
+
+    <!-- <h2> = titlu de nivelul 2; id="titlu" = identificator unic al elementului in pagina -->
+    <h2 id="titlu">Dublu clic pe mine</h2>
+    <!-- <img> = imagine (tag fara inchidere); src="../assets/pic_bulboff.gif" = adresa (calea)
+         fisierului folosit; width="50" = latimea, in pixeli; alt="bec" = text alternativ, afisat
+         daca imaginea nu se incarca si citit de cititoarele de ecran; onclick = cod JavaScript
+         rulat la clic -> apeleaza schimbaImg() -->
+    <img id="img" src="../assets/pic_bulboff.gif" width="50" alt="bec" onclick="schimbaImg()">
+    ← clic pe bec
+    <!-- <form> = formular care colecteaza date de la utilizator -->
+    <form>
+      <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; href="#" = adresa (URL)
+           catre care duce legatura sau resursa -->
+      <a href="#">Link 1</a>
+      <a href="#">Link 2</a>
+    </form>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+/* 007 - Culori CSS: Culorile se pot da prin nume, RGB, HEX, HSL, RGBA, HSLA. Se aplica pe text (color), fundal (background-color) si bordura (border-color). */
+
+.fundal {
+  /* background-color = culoarea de fundal a elementului; Tomato = nume de culoare predefinit */
+  background-color: Tomato;
+}
+.text {
+  /* color = culoarea textului */
+  color: DodgerBlue;
+}
+.bordura {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 2px: px = pixel,
+     unitate absoluta pentru ecran; solid = linie continua */
+  border: 2px solid Violet;
+}

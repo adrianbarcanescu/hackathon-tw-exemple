@@ -1,0 +1,21 @@
+/* 119 - Design responsiv - imagini: width: 100% intinde imaginea; max-width: 100% o lasa sa scada, dar nu sa creasca peste dimensiunea originala. background-size: cover/contain pentru fundaluri; <picture> pentru surse diferite. */
+
+.a {
+  /* max-width = latimea maxima a elementului; 100%: % = procent (din dimensiunea parintelui sau din
+     valoarea maxima, dupa proprietate) */
+  max-width: 100%;
+  /* height = inaltimea elementului; auto = valoare calculata automat de browser */
+  height: auto;
+}
+.fundal {
+  /* width = latimea elementului */
+  width: 100%;
+  height: 250px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     url(cale) = adresa unui fisier (imagine, font); center = centrat; cover = imaginea acopera tot
+     containerul, cu proportiile pastrate; no-repeat = imaginea apare o singura data;
+     "../assets/img_5terre.jpg" = text (nume de font, continut sau adresa) */
+  background: url("../assets/img_5terre.jpg") center / cover no-repeat;
+  /* margin-top = marginea exterioara de sus; 10px: px = pixel, unitate absoluta pentru ecran */
+  margin-top: 10px;
+}

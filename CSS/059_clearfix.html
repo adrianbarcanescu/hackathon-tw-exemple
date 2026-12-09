@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- 059 - Tehnica clearfix: Daca un element plutitor este mai inalt decat containerul, iese din el. Solutia moderna (clearfix): display: flow-root pe container sau un ::after cu clear: both. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>059 · Tehnica clearfix</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="059_clearfix.css">
+  </head>
+  <body>
+    <h1>Tehnica clearfix</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="cutie" =
+         numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="cutie">
+      Fără clearfix
+      <!-- <img> = imagine (tag fara inchidere); src="../assets/pineapple.jpg" = adresa (calea)
+           fisierului folosit; alt="Ananas" = text alternativ, afisat daca imaginea nu se incarca si
+           citit de cititoarele de ecran; width="100" = latimea, in pixeli; height="100" =
+           inaltimea, in pixeli -->
+      <img src="../assets/pineapple.jpg" alt="Ananas" width="100" height="100">
+    </div>
+    <!-- style = reguli CSS aplicate direct elementului (stil inline): clear = nu permite elemente
+         flotante pe partea indicata (both = ambele parti) -->
+    <div style="clear: both; height: 10px"></div>
+    <div class="cutie clearfix">
+      Cu clearfix
+      <img src="../assets/pineapple.jpg" alt="Ananas" width="100" height="100">
+    </div>
+  </body>
+</html>

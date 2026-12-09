@@ -1,0 +1,9 @@
+/* 008 - Culori RGB: rgb(r, g, b) cu valori 0-255; rgba adauga opacitatea (0-1). */
+
+div {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 10px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 10px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 4px 0;
+}

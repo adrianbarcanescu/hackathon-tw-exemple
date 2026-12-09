@@ -1,0 +1,18 @@
+/* 135 - Referinta CSS auditiva: CSS aural (@media speech: voice-family, stress, pause...) descria cum se citeste pagina cu voce tare. Browserele nu il implementeaza; acelasi efect se obtine azi cu Web Speech API. */
+
+/* Sintaxa aurala istorica (ignorata de browsere) */
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media speech {
+  h1 {
+    /* voice-family = tipul vocii (CSS auditiv); male = voce masculina (CSS auditiv) */
+    voice-family: male;
+    /* stress = accentul vocii (CSS auditiv) */
+    stress: 20;
+    /* richness = bogatia vocii (CSS auditiv) */
+    richness: 90;
+  }
+  p {
+    /* pause-before = pauza inainte de citirea elementului (CSS auditiv); 1s: s = secunde */
+    pause-before: 1s;
+  }
+}

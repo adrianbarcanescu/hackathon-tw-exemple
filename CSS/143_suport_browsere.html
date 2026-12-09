@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- 143 - Suportul browserelor: @supports aplica reguli doar daca browserul intelege proprietatea; CSS.supports() face acelasi lucru in JavaScript. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>143 · Suportul browserelor</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="143_suport_browsere.css">
+  </head>
+  <body>
+    <h1>Suportul browserelor</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="grila" =
+         numele clasei CSS; poate fi folosit de mai multe elemente; <div> = container generic de tip
+         bloc, folosit pentru grupare si stilizare -->
+    <div class="grila"><div>Grid suportat? (verde = da)</div></div>
+    <!-- <p> = paragraf de text -->
+    <p>
+      Regula din
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>@supports (display: grid)</code>
+      se aplică doar dacă browserul suportă Grid.
+    </p>
+  </body>
+</html>

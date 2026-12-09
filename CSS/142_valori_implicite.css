@@ -1,0 +1,14 @@
+/* 142 - Valori implicite: Fiecare element are stiluri implicite date de browser (h1 mare si bold, p cu margini, a subliniat). Exemplul afiseaza cateva valori implicite citite din pagina. */
+
+td,
+th {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 2px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 2px 8px;
+  /* border-bottom = bordura de jos (grosime, stil, culoare); #ddd = culoare in format hexazecimal
+     (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border-bottom: 1px solid #ddd;
+  /* font-family = familia de fonturi (prima disponibila este folosita); monospace = familie
+     generica de fonturi cu litere de latime egala */
+  font-family: monospace;
+}

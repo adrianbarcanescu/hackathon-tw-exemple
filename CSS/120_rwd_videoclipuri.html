@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- 120 - Design responsiv - videoclipuri: Video responsive: width: 100% (sau max-width: 100%) si height: auto. Pentru iframe-uri (ex. YouTube) se foloseste width: 100% si o inaltime fixa. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>120 · Design responsiv - videoclipuri</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="120_rwd_videoclipuri.css">
+  </head>
+  <body>
+    <h1>Design responsiv - videoclipuri</h1>
+
+    <!-- <video> = reda un fisier video in pagina; controls = afiseaza butoanele de control (play,
+         pauza, volum); muted = porneste fara sunet -->
+    <video controls muted>
+      <!-- <source> = sursa alternativa pentru <video>, <audio> sau <picture>;
+           src="../assets/mov_bbb.mp4" = adresa (calea) fisierului folosit; type="video/mp4" = tipul
+           elementului sau al campului -> fisier video MP4 -->
+      <source src="../assets/mov_bbb.mp4" type="video/mp4">
+    </video>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="iframe"
+         = numele clasei CSS; poate fi folosit de mai multe elemente; <iframe> = cadru inline:
+         afiseaza o alta pagina in interiorul paginii curente; title="Pagina incorporata" =
+         informatie suplimentara afisata la trecerea mouse-ului -->
+    <div class="iframe"><iframe src="001_tutorial_css.html" title="Pagină încorporată"></iframe></div>
+  </body>
+</html>

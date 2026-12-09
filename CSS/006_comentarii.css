@@ -1,0 +1,11 @@
+/* 006 - Comentarii CSS: Comentariile CSS se scriu intre /* si */, pe una sau mai multe linii. Sunt ignorate de browser. */
+
+/* Comentariu pe o linie */
+p {
+  /* color = culoarea textului; red = nume de culoare predefinit */
+  color: red; /* comentariu la sfarsitul liniei */
+  /* font-size: 40px;  <- declaratie dezactivata */
+}
+/* Comentariu
+       pe mai multe
+       linii */

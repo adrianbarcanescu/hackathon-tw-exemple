@@ -1,0 +1,29 @@
+/* 082 - Fundaluri multiple: background poate primi mai multe imagini separate prin virgula (prima sta deasupra). background-size (contain/cover), background-origin si background-clip controleaza afisarea. */
+
+.multi {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie) */
+  background:
+    /* selectorul "url("../assets/img_flwr.gif") right bottom no-repeat": url = ?? selector; assets
+       = ?? selector; img_flwr = ?? selector; .gif = elementele cu class="gif"; right = ?? selector;
+       bottom = ?? selector; no-repeat = ?? selector; spatiu intre selectori = descendent (element
+       aflat oriunde in interior) */
+    url("../assets/img_flwr.gif") right bottom no-repeat,
+    url("../assets/paper.gif") left top repeat;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 15px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 15px;
+  /* height = inaltimea elementului */
+  height: 170px;
+}
+.clip {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; dotted = linie
+     punctata; black = nume de culoare predefinit */
+  border: 10px dotted black;
+  padding: 35px;
+  background: yellow;
+  /* background-clip = pana unde se intinde fundalul (border-box, padding-box, content-box);
+     content-box = latimea se refera doar la continut (implicit) */
+  background-clip: content-box;
+  /* margin-top = marginea exterioara de sus */
+  margin-top: 10px;
+}

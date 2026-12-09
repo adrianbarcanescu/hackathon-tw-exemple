@@ -1,0 +1,11 @@
+/* 040 - Fonturi de rezerva: Daca primul font din font-family lipseste, browserul il incearca pe urmatorul. Ultimul element al listei trebuie sa fie o familie generica (serif, sans-serif, monospace...). */
+
+.a {
+  /* font-family = familia de fonturi (prima disponibila este folosita); Tahoma = numele unui font;
+     sans-serif = familie generica de fonturi fara serife; "FontInexistent" = text (nume de font,
+     continut sau adresa) */
+  font-family: "FontInexistent", Tahoma, Verdana, sans-serif;
+}
+.b {
+  font-family: "FontInexistent", "AltulInexistent", monospace;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- 050 - Elementele formularului: Elemente de formular: <input>, <label>, <select>/<option>, <textarea>, <button>, <fieldset>/<legend>, <datalist>, <output>. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>050 · Elementele formularului</title>
+  </head>
+  <body>
+    <h1>Elementele formularului</h1>
+
+    <!-- <form> = formular care colecteaza date de la utilizator; action = adresa la care se trimit
+         datele formularului; method="get" = metoda HTTP folosita la trimitere (get sau post) ->
+         datele se trimit in adresa URL (dupa ?) -->
+    <form action="" method="get">
+      <!-- fieldset grupeaza campuri; legend le da un titlu -->
+      <fieldset>
+        <!-- <legend> = titlul unui <fieldset> -->
+        <legend>Comandă</legend>
+
+        <!-- <label> = eticheta pentru un camp de formular; for="masina" = id-ul campului caruia ii
+             apartine eticheta -->
+        <label for="masina">Mașină:</label>
+        <!-- <select> = lista derulanta de optiuni; id="masina" = identificator unic al elementului
+             in pagina; name="masina" = numele campului, trimis impreuna cu valoarea -->
+        <select id="masina" name="masina">
+          <!-- <option> = o optiune dintr-o lista <select> sau <datalist>; value="volvo" = valoarea
+               elementului -->
+          <option value="volvo">Volvo</option>
+          <!-- selected = optiunea este selectata implicit -->
+          <option value="fiat" selected>Fiat</option>
+          <option value="audi">Audi</option>
+        </select>
+        <!-- <br> = trecere fortata la randul urmator (tag fara inchidere) -->
+        <br>
+        <br>
+
+        <!-- datalist: sugestii pentru un input text -->
+        <label for="browser">Browser:</label>
+        <!-- <input> = camp de introducere date; tipul se alege cu atributul type; list="browsere" =
+             id-ul listei <datalist> cu sugestii -->
+        <input list="browsere" id="browser" name="browser">
+        <!-- <datalist> = lista de optiuni sugerate pentru un <input> -->
+        <datalist id="browsere">
+          <option value="Edge"></option>
+          <option value="Firefox"></option>
+          <option value="Chrome"></option>
+        </datalist>
+        <br>
+        <br>
+
+        <label for="mesaj">Mesaj:</label>
+        <br>
+        <!-- <textarea> = camp de text pe mai multe randuri; rows="3" = inaltimea zonei de text, in
+             randuri; cols="30" = latimea zonei de text, in caractere -->
+        <textarea id="mesaj" name="mesaj" rows="3" cols="30">Text implicit</textarea>
+        <br>
+        <br>
+
+        <!-- output: locul in care se afiseaza rezultatul unui calcul -->
+        <input type="range" id="a" name="a" value="50">
+        +
+        <!-- type="number" = tipul elementului sau al campului -> camp numeric -->
+        <input type="number" id="b" name="b" value="50">
+        =
+        <!-- <output> = afiseaza rezultatul unui calcul -->
+        <output name="suma" for="a b">100</output>
+        <br>
+        <br>
+
+        <!-- <button> = buton pe care utilizatorul poate da clic -->
+        <button type="submit">Trimite</button>
+      </fieldset>
+    </form>
+    <!-- <p> = paragraf de text -->
+    <p>
+      După trimitere, datele apar în bara de adrese, după semnul
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>?</code>
+      .
+    </p>
+  </body>
+</html>

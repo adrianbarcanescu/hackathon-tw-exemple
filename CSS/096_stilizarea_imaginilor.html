@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 096 - Stilizarea imaginilor: Imagini stilizate: rotunjite, miniatura cu bordura, responsive, centrate, card polaroid, filtre (filter) si text peste imagine. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>096 · Stilizarea imaginilor</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="096_stilizarea_imaginilor.css">
+  </head>
+  <body>
+    <h1>Stilizarea imaginilor</h1>
+
+    <!-- <img> = imagine (tag fara inchidere); class="rotund" = numele clasei CSS; poate fi folosit
+         de mai multe elemente; src="../assets/paris.jpg" = adresa (calea) fisierului folosit;
+         alt="Paris" = text alternativ, afisat daca imaginea nu se incarca si citit de cititoarele
+         de ecran -->
+    <img class="rotund" src="../assets/paris.jpg" alt="Paris">
+    <img class="mini" src="../assets/paris.jpg" alt="Paris">
+    <img class="gri" src="../assets/paris.jpg" alt="Paris">
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare -->
+    <div class="polaroid">
+      <img src="../assets/img_5terre.jpg" alt="Cinque Terre">
+      <!-- <p> = paragraf de text -->
+      <p>Cinque Terre</p>
+    </div>
+    <div class="cu-text">
+      <img src="../assets/img_forest.jpg" alt="Pădure">
+      <!-- <span> = container generic inline, pentru o portiune de text -->
+      <span>Text peste imagine</span>
+    </div>
+  </body>
+</html>

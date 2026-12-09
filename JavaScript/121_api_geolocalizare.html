@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- 121 - API de geolocalizare: navigator.geolocation: getCurrentPosition() o data, watchPosition() continuu, clearWatch() opreste. Necesita permisiunea utilizatorului si (pe web) o conexiune HTTPS. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>121 · API de geolocalizare</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="121_api_geolocalizare.js" defer></script>
+  </head>
+  <body>
+    <h1>API de geolocalizare</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza pozitie() -->
+    <button onclick="pozitie()">Poziția curentă</button>
+    <button onclick="urmareste()">Urmărește</button>
+    <button onclick="opreste()">Oprește</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

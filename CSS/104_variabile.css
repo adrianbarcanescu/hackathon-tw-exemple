@@ -1,0 +1,35 @@
+/* 104 - Variabile CSS: Variabilele CSS (proprietati personalizate) incep cu -- si se citesc cu var(--nume, rezerva). Declarate in :root sunt globale; schimband o valoare se actualizeaza tot ce o foloseste. */
+
+/* selectorul ":root": :root = pseudo-clasa: elementul radacina al documentului (<html>) */
+:root {
+  /* --albastru = variabila CSS (proprietate personalizata), citita mai jos cu var(--albastru);
+     #1e90ff = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  --albastru: #1e90ff;
+  /* --alb = variabila CSS (proprietate personalizata), citita mai jos cu var(--alb) */
+  --alb: #ffffff;
+  /* --spatiu = variabila CSS (proprietate personalizata), citita mai jos cu var(--spatiu); 12px: px
+     = pixel, unitate absoluta pentru ecran */
+  --spatiu: 12px;
+}
+body {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     var(--nume) = valoarea variabilei CSS */
+  background: var(--albastru);
+  /* color = culoarea textului */
+  color: var(--alb);
+}
+a {
+  color: var(--alb);
+}
+button {
+  background: var(--alb);
+  color: var(--albastru);
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie continua */
+  border: 1px solid var(--albastru);
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: var(--spatiu);
+}
+h1 {
+  /* border-bottom = bordura de jos (grosime, stil, culoare); gold = nume de culoare predefinit */
+  border-bottom: 2px solid var(--culoare-inexistenta, gold);
+} /* valoare de rezerva */

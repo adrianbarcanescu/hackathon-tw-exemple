@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- 143 - JSONP: JSONP (JSON with Padding) ocolea restrictiile intre domenii: un tag <script> incarca un fisier care apeleaza o functie a paginii cu datele ca argument. Astazi se foloseste CORS + fetch. Aici scriptul este creat dintr-un Blob, imitand raspunsul serverului. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>143 · JSONP</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="143_json_jsonp.js" defer></script>
+  </head>
+  <body>
+    <h1>JSONP</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza cereJSONP() -->
+    <button onclick="cereJSONP()">Cerere JSONP</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

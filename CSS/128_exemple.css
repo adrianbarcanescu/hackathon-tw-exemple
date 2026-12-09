@@ -1,0 +1,92 @@
+/* 128 - Exemple CSS: Exemplu recapitulativ: un card de profil care combina box model, Flexbox, umbre, colturi rotunjite, tranzitii si pseudo-clase. */
+
+.card {
+  /* max-width = latimea maxima a elementului; 320px: px = pixel, unitate absoluta pentru ecran */
+  max-width: 320px;
+  /* border-radius = rotunjeste colturile elementului */
+  border-radius: 12px;
+  /* overflow = ce se intampla cu continutul care nu incape in element; hidden = ascuns */
+  overflow: hidden;
+  /* box-shadow = umbra elementului: deplasare x, deplasare y, estompare, culoare; rgba(rosu, verde,
+     albastru, alfa) = culoare RGB cu transparenta (alfa 0-1) */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  /* transition = trecere lina intre doua valori: proprietate, durata, functie de timp */
+  transition:
+    /* selectorul "transform 0.2s": transform = ?? selector; .2s = elementele cu class="2s"; spatiu
+       intre selectori = descendent (element aflat oriunde in interior) */
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+/* selectorul ".card:hover": .card = elementele cu class="card"; :hover = pseudo-clasa: cand
+   mouse-ul este deasupra elementului */
+.card:hover {
+  /* transform = transforma elementul (mutare, rotire, scalare, inclinare); translateY(y) = muta pe
+     verticala */
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+/* selectorul ".card img": .card = elementele cu class="card"; img = elementele <img> (imagine (tag
+   fara inchidere)); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.card img {
+  /* width = latimea elementului; 100%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 100%;
+  /* height = inaltimea elementului */
+  height: 160px;
+  /* object-fit = cum se incadreaza imaginea/videoclipul in containerul sau; cover = imaginea
+     acopera tot containerul, cu proportiile pastrate */
+  object-fit: cover;
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); block = element de
+     tip bloc: incepe pe rand nou si ocupa toata latimea */
+  display: block;
+}
+.corp {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 16px;
+  display: flex;
+  /* flex-direction = directia axei principale a containerului flex; column = pe coloana (vertical) */
+  flex-direction: column;
+  /* gap = spatiul dintre randuri si coloane (flex/grid) */
+  gap: 6px;
+}
+/* selectorul ".corp h2": .corp = elementele cu class="corp"; h2 = elementele <h2> (titlu de nivelul
+   2); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.corp h2,
+/* selectorul ".corp p": .corp = elementele cu class="corp"; p = elementele <p> (paragraf de text);
+   spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.corp p {
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 0;
+}
+.rol {
+  /* color = culoarea textului; #777 = culoare in format hexazecimal (#RRGGBB: rosu, verde,
+     albastru) */
+  color: #777;
+  /* text-transform = transforma literele (majuscule, minuscule, capitalizare); uppercase = toate
+     literele mari */
+  text-transform: uppercase;
+  /* letter-spacing = spatiul dintre litere */
+  letter-spacing: 1px;
+  /* font-size = marimea textului; 0.8rem = 0.8 x 16px = 12.8px (rem = relativ la fontul de baza al
+     paginii; 1rem = 16px) */
+  font-size: 0.8rem;
+}
+.btn {
+  /* align-self = alinierea unui singur element pe axa transversala; start = la inceput */
+  align-self: start;
+  /* margin-top = marginea exterioara de sus */
+  margin-top: 8px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie) */
+  background: #04aa6d;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  /* text-decoration = decorarea textului (subliniere, taiere, linie deasupra); none = niciunul /
+     dezactivat */
+  text-decoration: none;
+}
+/* selectorul ".btn:hover": .btn = elementele cu class="btn"; :hover = pseudo-clasa: cand mouse-ul
+   este deasupra elementului */
+.btn:hover {
+  background: #037a4e;
+}

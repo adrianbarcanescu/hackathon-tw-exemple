@@ -1,0 +1,24 @@
+/* 025 - Inaltime si latime: height si width seteaza dimensiunea zonei de continut (fara padding, border, margin). max-width evita depasirea pe ecrane mici; min-height asigura o inaltime minima. */
+
+div {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     powderblue = nume de culoare predefinit */
+  background: powderblue;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara); 6px: px = pixel, unitate
+     absoluta pentru ecran */
+  margin: 6px 0;
+}
+.a {
+  /* height = inaltimea elementului */
+  height: 100px;
+  /* width = latimea elementului; 50%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 50%;
+}
+.b {
+  /* max-width = latimea maxima a elementului */
+  max-width: 500px;
+  /* min-height = inaltimea minima a elementului */
+  min-height: 80px;
+  background: tomato;
+}

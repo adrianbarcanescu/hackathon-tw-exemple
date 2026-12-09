@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- 103 - Navigarea in DOM: Navigarea intre noduri: parentNode, childNodes, firstChild, lastChild, nextSibling, previousSibling (si children = doar elementele copil). Textul unui element este si el un nod (nodeType 3). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>103 · Navigarea in DOM</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="103_navigarea_dom.js" defer></script>
+  </head>
+  <body>
+    <h1>Navigarea in DOM</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; id="sectiune" =
+         identificator unic al elementului in pagina -->
+    <div id="sectiune">
+      <!-- <h2> = titlu de nivelul 2 -->
+      <h2 id="titlu">Titlu DOM</h2>
+      <!-- <p> = paragraf de text -->
+      <p>Paragraf după titlu</p>
+      <!-- <ul> = lista neordonata (cu buline) -->
+      <ul id="lista">
+        <!-- <li> = element (rand) al unei liste -->
+        <li>Primul</li>
+        <li>Ultimul</li>
+      </ul>
+    </div>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

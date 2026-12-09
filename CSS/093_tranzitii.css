@@ -1,0 +1,41 @@
+/* 093 - Tranzitii CSS: transition schimba lin o proprietate: proprietate durata functie-de-timp intarziere. Functii: ease, linear, ease-in, ease-out, ease-in-out. */
+
+.cutie {
+  /* width = latimea elementului; 120px: px = pixel, unitate absoluta pentru ecran */
+  width: 120px;
+  /* height = inaltimea elementului */
+  height: 60px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); red =
+     nume de culoare predefinit */
+  background: red;
+  /* color = culoarea textului */
+  color: white;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 6px 0;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 4px;
+  /* transition = trecere lina intre doua valori: proprietate, durata, functie de timp */
+  transition:
+    /* selectorul "width 2s": width = ?? selector; s = ?? selector; spatiu intre selectori =
+       descendent (element aflat oriunde in interior) */
+    width 2s,
+    background 2s;
+}
+/* selectorul ".cutie:hover": .cutie = elementele cu class="cutie"; :hover = pseudo-clasa: cand
+   mouse-ul este deasupra elementului */
+.cutie:hover {
+  width: 400px;
+  background: blue;
+}
+.lin {
+  /* transition-timing-function = curba de viteza a tranzitiei; linear = viteza constanta */
+  transition-timing-function: linear;
+}
+.ease {
+  transition-timing-function: ease;
+}
+.ei {
+  transition-timing-function: ease-in;
+  /* transition-delay = intarzierea inainte de inceperea tranzitiei; 0.5s: s = secunde */
+  transition-delay: 0.5s;
+}

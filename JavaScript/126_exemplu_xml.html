@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- 126 - Exemplu AJAX cu XML: Citirea unui fisier XML prin AJAX si afisarea lui intr-un tabel: responseXML -> getElementsByTagName -> construire randuri HTML. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>126 · Exemplu AJAX cu XML</title>
+    <!-- <style> = cateva reguli CSS minime, necesare ca exemplul sa fie vizibil -->
+    <style>
+      table {
+        /* border-collapse = bordurile celulelor se unesc intr-una singura (collapse) sau raman
+           separate; collapse = bordurile se unesc */
+        border-collapse: collapse;
+        /* margin-top = marginea exterioara de sus; 10px: px = pixel, unitate absoluta pentru ecran */
+        margin-top: 10px;
+      }
+      th,
+      td {
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ccc = culoare
+           in format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+        border: 1px solid #ccc;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+        padding: 4px 8px;
+        /* text-align = alinierea orizontala a textului; left = stanga */
+        text-align: left;
+      }
+    </style>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="126_exemplu_xml.js" defer></script>
+  </head>
+  <body>
+    <h1>Exemplu AJAX cu XML</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza incarcaCatalog() -->
+    <button onclick="incarcaCatalog()">Încarcă catalogul</button>
+    <!-- <table> = tabel; id="tabel" = identificator unic al elementului in pagina -->
+    <table id="tabel"></table>
+  </body>
+</html>

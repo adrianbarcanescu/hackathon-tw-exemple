@@ -1,0 +1,29 @@
+/* 107 - Variabile si interogari media: Valoarea unei variabile se poate schimba intr-un media query; toate regulile care o folosesc se adapteaza automat. */
+
+/* selectorul ":root": :root = pseudo-clasa: elementul radacina al documentului (<html>) */
+:root {
+  /* --font = variabila CSS (proprietate personalizata), citita mai jos cu var(--font); 25px: px =
+     pixel, unitate absoluta pentru ecran */
+  --font: 25px;
+  /* --spatiu = variabila CSS (proprietate personalizata), citita mai jos cu var(--spatiu) */
+  --spatiu: 30px;
+  /* --fundal = variabila CSS (proprietate personalizata), citita mai jos cu var(--fundal);
+     lightblue = nume de culoare predefinit */
+  --fundal: lightblue;
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media (max-width: 600px) {
+  :root {
+    --font: 16px;
+    --spatiu: 8px;
+    --fundal: khaki;
+  }
+}
+.cutie {
+  /* font-size = marimea textului; var(--nume) = valoarea variabilei CSS */
+  font-size: var(--font);
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: var(--spatiu);
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie) */
+  background: var(--fundal);
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- 073 - Referinta atribute: Referinta atributelor: fiecare atribut apartine anumitor elemente. Exemplul foloseste atribute frecvente si le afiseaza cu JavaScript (getAttribute). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>073 · Referinta atribute</title>
+  </head>
+  <body>
+    <h1>Referinta atribute</h1>
+
+    <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune;
+         href="https://www.w3schools.com" = adresa (URL) catre care duce legatura sau resursa;
+         target="_blank" = unde se deschide legatura (_blank = tab nou) -> se deschide intr-un
+         tab/fereastra noua; rel="noopener" = relatia dintre document si resursa legata -> pagina
+         noua nu poate controla pagina curenta (securitate); title="Site" = informatie suplimentara
+         afisata la trecerea mouse-ului -->
+    <a href="https://www.w3schools.com" target="_blank" rel="noopener" title="Site">Link</a>
+    <!-- <img> = imagine (tag fara inchidere); src="../assets/img_smallflower.jpg" = adresa (calea)
+         fisierului folosit; alt="Floare" = text alternativ, afisat daca imaginea nu se incarca si
+         citit de cititoarele de ecran; width="60" = latimea, in pixeli; height="57" = inaltimea, in
+         pixeli; loading="lazy" = cand se incarca resursa (lazy = doar cand devine vizibila) ->
+         imaginea se incarca doar cand ajunge in zona vizibila -->
+    <img src="../assets/img_smallflower.jpg" alt="Floare" width="60" height="57" loading="lazy">
+    <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="text" = tipul
+         elementului sau al campului -> camp de text pe un rand; name="nume" = numele campului,
+         trimis impreuna cu valoarea; placeholder="Nume" = text indicativ afisat cand campul este
+         gol; maxlength="20" = numarul maxim de caractere; required = campul este obligatoriu -->
+    <input type="text" name="nume" placeholder="Nume" maxlength="20" required>
+    <!-- <h2> = titlu de nivelul 2 -->
+    <h2>Atributele folosite</h2>
+    <!-- <ul> = lista neordonata (cu buline) -->
+    <ul>
+      <!-- <li> = element (rand) al unei liste -->
+      <li>&lt;a&gt;: href, target, rel, title</li>
+      <li>&lt;img&gt;: src, alt, width, height, loading</li>
+      <li>&lt;input&gt;: type, name, placeholder, maxlength, required</li>
+    </ul>
+  </body>
+</html>

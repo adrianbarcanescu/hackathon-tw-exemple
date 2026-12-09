@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- 020 - Legaturi - semne de carte: Un bookmark (semn de carte) = element cu id; linkul spre el foloseste href="#id". Spre un bookmark din alta pagina: href="pagina.html#id". -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>020 · Legaturi - semne de carte</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      h2 {
+        /* margin-top = marginea exterioara de sus; 200px: px = pixel, unitate absoluta pentru ecran */
+        margin-top: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Legaturi - semne de carte</h1>
+
+    <!-- Linkuri spre sectiuni din aceeasi pagina -->
+    <p>
+      <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; href="#c4" = adresa (URL)
+           catre care duce legatura sau resursa -->
+      <a href="#c4">Sari la Capitolul 4</a>
+      |
+      <a href="#c10">Sari la Capitolul 10</a>
+    </p>
+
+    <!-- <h2> = titlu de nivelul 2 -->
+    <h2>Capitolul 1</h2>
+    <!-- <p> = paragraf de text -->
+    <p>Text...</p>
+    <h2>Capitolul 2</h2>
+    <p>Text...</p>
+    <h2>Capitolul 3</h2>
+    <p>Text...</p>
+    <!-- Tinta bookmark-ului: atributul id -->
+    <h2 id="c4">Capitolul 4</h2>
+    <p>Text...</p>
+    <h2>Capitolul 5</h2>
+    <p>Text...</p>
+    <h2>Capitolul 6</h2>
+    <p>Text...</p>
+    <h2>Capitolul 7</h2>
+    <p>Text...</p>
+    <h2>Capitolul 8</h2>
+    <p>Text...</p>
+    <h2>Capitolul 9</h2>
+    <p>Text...</p>
+    <!-- id="c10" = identificator unic al elementului in pagina -->
+    <h2 id="c10">Capitolul 10</h2>
+    <p>Text...</p>
+    <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune -->
+    <p><a href="#">Înapoi sus</a></p>
+  </body>
+</html>

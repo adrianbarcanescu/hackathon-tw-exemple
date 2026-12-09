@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- 043 - Fonturi Google: Fonturile Google se incarca cu <link> spre fonts.googleapis.com si se folosesc in font-family. Necesita internet; fara conexiune se aplica fontul de rezerva. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>043 · Fonturi Google</title>
+    <!-- <link> = leaga documentul de o resursa externa (de obicei o foaie de stil CSS);
+         rel="stylesheet" = relatia dintre document si resursa legata -> resursa legata este o foaie
+         de stil CSS; href="https://fonts.googleapis.com/css?family=Sofia|Trirong" = adresa (URL)
+         catre care duce legatura sau resursa -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia|Trirong">
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="043_fonturi_google.css">
+  </head>
+  <body>
+    <h1>Fonturi Google</h1>
+
+    <!-- <h1> = titlu de nivelul 1 (cel mai important); class="sofia" = numele clasei CSS; poate fi
+         folosit de mai multe elemente -->
+    <h1 class="sofia">Sofia – font Google</h1>
+    <!-- <p> = paragraf de text -->
+    <p class="trirong">Trirong – cu umbră (efect)</p>
+  </body>
+</html>

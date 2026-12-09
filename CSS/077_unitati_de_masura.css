@@ -1,0 +1,34 @@
+/* 077 - Unitati de masura CSS: Unitati absolute: px, cm, mm, in, pt, pc. Unitati relative: em (font parinte), rem (font radacina), % (parinte), vw/vh (1% din fereastra), ch (latimea cifrei 0), vmin/vmax. */
+
+div {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); #cde
+     = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #cde;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara); 6px: px = pixel, unitate
+     absoluta pentru ecran */
+  margin: 6px 0;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie continua */
+  border: 1px solid #579;
+}
+.cm {
+  /* width = latimea elementului; 5cm: cm = centimetri */
+  width: 5cm;
+}
+.em {
+  width: 20em;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 1em: em = relativ la
+     marimea fontului elementului (2em = de 2 ori marimea fontului) */
+  padding: 1em;
+}
+.pr {
+  width: 50%;
+}
+.vw {
+  width: 30vw;
+}
+.ch {
+  width: 20ch;
+  /* font-family = familia de fonturi (prima disponibila este folosita); monospace = familie
+     generica de fonturi cu litere de latime egala */
+  font-family: monospace;
+}

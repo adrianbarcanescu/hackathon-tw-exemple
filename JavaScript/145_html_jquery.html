@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- 145 - Elemente HTML - jQuery si JavaScript: Lucrul cu continutul elementelor. jQuery: .text(), .html(), .hide(), .show(), .parent(). JavaScript: textContent, innerHTML, style.display, parentNode. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>145 · Elemente HTML - jQuery si JavaScript</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="145_html_jquery.js" defer></script>
+  </head>
+  <body>
+    <h1>Elemente HTML - jQuery si JavaScript</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; id="container"
+         = identificator unic al elementului in pagina; <p> = paragraf de text -->
+    <div id="container"><p id="demo">Text inițial</p></div>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza setText() -->
+    <button onclick="setText()">text()</button>
+    <button onclick="setHtml()">html()</button>
+    <button onclick="ascunde()">hide()</button>
+    <button onclick="arata()">show()</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

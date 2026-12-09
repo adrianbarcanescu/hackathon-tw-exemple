@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- 016 - Culori HSL si HSLA: hsl(nuanta, saturatie, luminozitate): nuanta 0-360 pe roata culorilor (0 rosu, 120 verde, 240 albastru), saturatia si luminozitatea in procente. hsla adauga canalul alfa. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>016 · Culori HSL si HSLA</title>
+  </head>
+  <body>
+    <h1>Culori HSL si HSLA</h1>
+
+    <!-- <p> = paragraf de text; style = reguli CSS aplicate direct elementului (stil inline):
+         background-color = culoarea de fundal a elementului (hsl(nuanta, saturatie, luminozitate) =
+         culoare HSL; 100%: % = procent (din dimensiunea parintelui sau din valoarea maxima, dupa
+         proprietate); 50%: % = procent (din dimensiunea parintelui sau din valoarea maxima, dupa
+         proprietate)) -->
+    <p style="background-color: hsl(0, 100%, 50%)">hsl(0, 100%, 50%)</p>
+    <p style="background-color: hsl(120, 100%, 50%)">hsl(120, 100%, 50%)</p>
+    <!-- color = culoarea textului (white = nume de culoare predefinit) -->
+    <p style="background-color: hsl(240, 100%, 50%); color: white">hsl(240, 100%, 50%)</p>
+
+    <!-- Saturatie scazuta -> culoare mai gri -->
+    <p style="background-color: hsl(0, 40%, 50%)">saturație 40%</p>
+    <!-- Luminozitate mare -> culoare mai deschisa -->
+    <p style="background-color: hsl(0, 100%, 85%)">luminozitate 85%</p>
+    <!-- HSLA: transparenta -->
+    <p style="background-color: hsla(9, 100%, 64%, 0.4)">hsla(9, 100%, 64%, 0.4)</p>
+  </body>
+</html>

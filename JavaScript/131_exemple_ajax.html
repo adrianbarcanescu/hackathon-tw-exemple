@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- 131 - Exemple AJAX: Colectie de exemple AJAX: text simplu, antete, un singur antet, XML si eroare tratata pentru un fisier inexistent. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>131 · Exemple AJAX</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="131_exemple_ajax.js" defer></script>
+  </head>
+  <body>
+    <h1>Exemple AJAX</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza text() -->
+    <button onclick="ex.text()">Text</button>
+    <button onclick="ex.antete()">Toate antetele</button>
+    <button onclick="ex.unAntet()">Un antet</button>
+    <button onclick="ex.xml()">XML</button>
+    <button onclick="ex.lipsa()">Fișier lipsă (404)</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- 033 - Cadre iframe: <iframe> afiseaza o alta pagina in interiorul paginii curente. Atribute: src, width, height, title (pentru accesibilitate), name (tinta linkurilor). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>033 · Cadre iframe</title>
+  </head>
+  <body>
+    <h1>Cadre iframe</h1>
+
+    <!-- <iframe> = cadru inline: afiseaza o alta pagina in interiorul paginii curente;
+         src="001_tutorial_html.html" = adresa (calea) fisierului folosit; title="Capitolul 1" =
+         informatie suplimentara afisata la trecerea mouse-ului; width="100%" = latimea, in pixeli;
+         height="160" = inaltimea, in pixeli -->
+    <iframe src="001_tutorial_html.html" title="Capitolul 1" width="100%" height="160"></iframe>
+
+    <!-- Un link cu target = numele iframe-ului se deschide in el -->
+    <iframe
+      name="cadru"
+      src="007_titluri.html"
+      title="Cadru țintă"
+      style="border: 2px solid red"
+      width="100%"
+      height="250"
+    ></iframe>
+    <!-- <p> = paragraf de text; <a> = legatura (link) catre alta pagina, fisier sau sectiune;
+         href="008_paragrafe.html" = adresa (URL) catre care duce legatura sau resursa;
+         target="cadru" = unde se deschide legatura (_blank = tab nou) -->
+    <p><a href="008_paragrafe.html" target="cadru">Încarcă Capitolul 008 în cadrul de mai sus</a></p>
+  </body>
+</html>

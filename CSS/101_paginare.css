@@ -1,0 +1,50 @@
+/* 101 - Paginare CSS: Paginare: un sir de linkuri inline-block, cu pagina activa evidentiata si efect hover. */
+
+.paginare {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+  /* justify-content = aliniaza elementele pe axa principala a containerului; center = centrat */
+  justify-content: center;
+}
+/* selectorul ".paginare a": .paginare = elementele cu class="paginare"; a = elementele <a>
+   (legatura (link) catre alta pagina, fisier sau sectiune); spatiu intre selectori = descendent
+   (element aflat oriunde in interior) */
+.paginare a {
+  /* color = culoarea textului; black = nume de culoare predefinit */
+  color: black;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 8px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 8px 16px;
+  /* text-decoration = decorarea textului (subliniere, taiere, linie deasupra); none = niciunul /
+     dezactivat */
+  text-decoration: none;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ddd = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border: 1px solid #ddd;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 0 2px;
+  /* border-radius = rotunjeste colturile elementului */
+  border-radius: 5px;
+  /* transition = trecere lina intre doua valori: proprietate, durata, functie de timp; 0.3s: s =
+     secunde */
+  transition: background-color 0.3s;
+}
+/* selectorul ".paginare a.activ": .paginare = elementele cu class="paginare"; a = elementele <a>
+   (legatura (link) catre alta pagina, fisier sau sectiune); .activ = elementele cu class="activ";
+   spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.paginare a.activ {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie) */
+  background: #04aa6d;
+  color: white;
+  /* border-color = culoarea bordurii */
+  border-color: #04aa6d;
+}
+/* selectorul ".paginare a:hover:not(.activ)": .paginare = elementele cu class="paginare"; a =
+   elementele <a> (legatura (link) catre alta pagina, fisier sau sectiune); :hover = pseudo-clasa:
+   cand mouse-ul este deasupra elementului; :not(.activ) = pseudo-clasa: elementele care NU se
+   potrivesc cu selectorul dat; spatiu intre selectori = descendent (element aflat oriunde in
+   interior) */
+.paginare a:hover:not(.activ) {
+  background: #ddd;
+}

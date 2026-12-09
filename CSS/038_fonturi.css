@@ -1,0 +1,17 @@
+/* 038 - Fonturi CSS: Familii generice: serif, sans-serif, monospace, cursive, fantasy. font-family primeste o lista de rezerva; ultima ar trebui sa fie o familie generica. */
+
+.s {
+  /* font-family = familia de fonturi (prima disponibila este folosita); Times = numele unui font;
+     serif = familie generica de fonturi cu serife; "Times New Roman" = text (nume de font, continut
+     sau adresa) */
+  font-family: "Times New Roman", Times, serif;
+}
+.ss {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.m {
+  font-family: "Courier New", Courier, monospace;
+}
+.cu {
+  font-family: cursive;
+}

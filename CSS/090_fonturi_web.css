@@ -1,0 +1,30 @@
+/* 090 - Fonturi web: @font-face defineste un font propriu: font-family (numele ales) si src (url sau local()). Formate: WOFF2/WOFF (recomandate), TTF, OTF. Aici sursa este un font local, ca exemplul sa mearga offline. */
+
+/* Definirea fontului: url(...) pentru fisier, local(...) pentru font instalat */
+/* @font-face = defineste un font propriu, incarcat dintr-un fisier */
+@font-face {
+  /* font-family = familia de fonturi (prima disponibila este folosita); "FontulMeu" = text (nume de
+     font, continut sau adresa) */
+  font-family: "FontulMeu";
+  /* src = adresa fisierului de font (in @font-face) */
+  src:
+    /* selectorul "url("fontul_meu.woff2") format("woff2")": url = ?? selector; fontul_meu = ??
+       selector; .woff2 = elementele cu class="woff2"; format = ?? selector; woff2 = ?? selector;
+       spatiu intre selectori = descendent (element aflat oriunde in interior) */
+    url("fontul_meu.woff2") format("woff2"),
+    local("Georgia"),
+    local("Times New Roman");
+}
+/* @font-face = defineste un font propriu, incarcat dintr-un fisier */
+@font-face {
+  font-family: "FontulMeu";
+  src: local("Georgia Bold"), local("Georgia");
+  /* font-weight = grosimea fontului (normal, bold); bold = text ingrosat */
+  font-weight: bold;
+}
+.propriu {
+  font-family: "FontulMeu", serif;
+}
+.bold {
+  font-weight: bold;
+}

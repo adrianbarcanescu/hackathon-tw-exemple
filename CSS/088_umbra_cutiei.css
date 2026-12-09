@@ -1,0 +1,39 @@
+/* 088 - Umbra cutiei (box-shadow): box-shadow: x y estompare extindere culoare [inset]. inset deseneaza umbra in interior; mai multe umbre se separa prin virgula. */
+
+div {
+  /* width = latimea elementului; 220px: px = pixel, unitate absoluta pentru ecran */
+  width: 220px;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 15px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 25px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     lightyellow = nume de culoare predefinit */
+  background: lightyellow;
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); inline-block = in
+     linie, dar accepta latime si inaltime */
+  display: inline-block;
+}
+.a {
+  /* box-shadow = umbra elementului: deplasare x, deplasare y, estompare, culoare */
+  box-shadow: 10px 10px;
+}
+.b {
+  box-shadow: 10px 10px 5px grey;
+}
+.c {
+  box-shadow: 0 0 10px 12px lightblue;
+}
+.d {
+  box-shadow: inset 0 0 10px #000;
+}
+.e {
+  box-shadow:
+    /* selectorul "5px 5px blue": px = ?? selector; px = ?? selector; blue = ?? selector; spatiu
+       intre selectori = descendent (element aflat oriunde in interior) */
+    5px 5px blue,
+    /* selectorul "10px 10px red": px = ?? selector; px = ?? selector; red = ?? selector; spatiu
+       intre selectori = descendent (element aflat oriunde in interior) */
+    10px 10px red,
+    15px 15px green;
+}

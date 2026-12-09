@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- 065 - Evenimente trimise de server (SSE): Server-Sent Events: serverul trimite automat actualizari catre pagina (intr-o singura directie). new EventSource(url) deschide conexiunea; onmessage primeste datele. Are nevoie de un server care trimite "Content-Type: text/event-stream"; fara server se afiseaza eroarea. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>065 · Evenimente trimise de server (SSE)</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="065_evenimente_server.js" defer></script>
+  </head>
+  <body>
+    <h1>Evenimente trimise de server (SSE)</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Sursa:
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>demo_sse.php</code>
+    </p>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; id="rezultat" =
+         identificator unic al elementului in pagina -->
+    <div id="rezultat"></div>
+
+    <!--  -->
+      Exemplu de server (PHP), demo_sse.php:
+        header('Content-Type: text/event-stream');
+        header('Cache-Control: no-cache');
+        echo "data: Ora serverului: " . date('r') . "\n\n";
+        flush();
+      -->
+  </body>
+</html>

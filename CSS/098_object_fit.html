@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- 098 - Proprietatea object-fit: object-fit spune cum se incadreaza o imagine/un video in cutia lui: fill (intinde), contain (incape intreg), cover (umple si taie), none, scale-down. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>098 · Proprietatea object-fit</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="098_object_fit.css">
+  </head>
+  <body>
+    <h1>Proprietatea object-fit</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="grila" =
+         numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="grila">
+      <!-- <figure> = continut autonom (imagine, diagrama, cod) cu legenda optionala -->
+      <figure>
+        <!-- <img> = imagine (tag fara inchidere); src="../assets/paris.jpg" = adresa (calea)
+             fisierului folosit; alt = text alternativ, afisat daca imaginea nu se incarca si citit
+             de cititoarele de ecran -->
+        <img class="fill" src="../assets/paris.jpg" alt="">
+        <!-- <figcaption> = legenda pentru elementul <figure> -->
+        <figcaption>fill</figcaption>
+      </figure>
+      <figure>
+        <img class="contain" src="../assets/paris.jpg" alt="">
+        <figcaption>contain</figcaption>
+      </figure>
+      <figure>
+        <img class="cover" src="../assets/paris.jpg" alt="">
+        <figcaption>cover</figcaption>
+      </figure>
+      <figure>
+        <img class="none" src="../assets/paris.jpg" alt="">
+        <figcaption>none</figcaption>
+      </figure>
+    </div>
+  </body>
+</html>

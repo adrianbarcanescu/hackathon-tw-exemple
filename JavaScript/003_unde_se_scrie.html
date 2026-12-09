@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- 003 - Unde se scrie JavaScript: Codul se pune in <script>, in <head> sau <body> (recomandat la final de body ori cu defer), sau intr-un fisier extern: <script src="fisier.js"></script>. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>003 · Unde se scrie JavaScript</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="003_unde_se_scrie.js" defer></script>
+  </head>
+  <body>
+    <h1>Unde se scrie JavaScript</h1>
+
+    <!-- <p> = paragraf de text; id="demo" = identificator unic al elementului in pagina -->
+    <p id="demo">Paragraf.</p>
+    <!-- <button> = buton pe care utilizatorul poate da clic; type="button" = tipul elementului sau
+         al campului -> buton simplu, fara actiune implicita; onclick = cod JavaScript rulat la clic
+         -> apeleaza functiaMea() -->
+    <button type="button" onclick="functiaMea()">Încearcă</button>
+  </body>
+</html>

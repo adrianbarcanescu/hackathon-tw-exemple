@@ -1,0 +1,28 @@
+/* 123 - Aspect in grila (grid): CSS Grid asaza elementele pe randuri SI coloane. display: grid pe container; grid-template-columns defineste coloanele; gap spatiul dintre ele. */
+
+.grila {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); grid = container
+     grila (randuri si coloane) */
+  display: grid;
+  /* grid-template-columns = numarul si latimea coloanelor grilei; auto = valoare calculata automat
+     de browser */
+  grid-template-columns: auto auto auto;
+  /* gap = spatiul dintre randuri si coloane (flex/grid); 10px: px = pixel, unitate absoluta pentru
+     ecran */
+  gap: 10px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     #2196f3 = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #2196f3;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 10px;
+}
+/* selectorul ".grila > div": .grila = elementele cu class="grila"; > = copil direct; div =
+   elementele <div> (container generic de tip bloc, folosit pentru grupare si stilizare) */
+.grila > div {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  /* font-size = marimea textului */
+  font-size: 30px;
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+}

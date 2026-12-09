@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 099 - Modificarea CSS: element.style.proprietate = valoare schimba stilul inline (proprietati in camelCase: backgroundColor); classList.add/remove/toggle schimba clasele (metoda preferata). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>099 · Modificarea CSS</title>
+    <!-- <style> = cateva reguli CSS minime, necesare ca exemplul sa fie vizibil -->
+    <style>
+      .evidentiat {
+        /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+           yellow = nume de culoare predefinit */
+        background: yellow;
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 2px: px = pixel,
+           unitate absoluta pentru ecran; solid = linie continua */
+        border: 2px solid orange;
+      }
+    </style>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="099_modificarea_css.js" defer></script>
+  </head>
+  <body>
+    <h1>Modificarea CSS</h1>
+
+    <!-- <p> = paragraf de text; id="p" = identificator unic al elementului in pagina -->
+    <p id="p">Paragraf de modificat</p>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza rosu() -->
+    <button onclick="rosu()">Roșu și mare</button>
+    <button onclick="evidentiere()">Comută clasa</button>
+    <button onclick="ascunde()">Ascunde/arată</button>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- 064 - Web Workers: Un Web Worker ruleaza JavaScript in fundal, fara sa blocheze pagina. Comunicarea se face prin postMessage() si evenimentul message. Aici codul worker-ului este creat dintr-un Blob, ca exemplul sa mearga si deschis direct din fisier. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>064 · Web Workers</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="064_web_workers.js" defer></script>
+  </head>
+  <body>
+    <h1>Web Workers</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Numărătoare în worker:
+      <!-- <output> = afiseaza rezultatul unui calcul; id="rez" = identificator unic al elementului
+           in pagina -->
+      <output id="rez">0</output>
+    </p>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza porneste() -->
+    <button onclick="porneste()">Pornește worker</button>
+    <button onclick="opreste()">Oprește worker</button>
+  </body>
+</html>

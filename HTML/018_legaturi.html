@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- 018 - Legaturi HTML: <a href="..."> creeaza un hyperlink. target="_blank" deschide in tab nou; linkurile pot fi absolute, relative, mailto: sau pe imagini. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>018 · Legaturi HTML</title>
+  </head>
+  <body>
+    <h1>Legaturi HTML</h1>
+
+    <!-- Link absolut -->
+    <p><a href="https://www.w3schools.com/">W3Schools (URL absolut)</a></p>
+
+    <!-- Link relativ spre un fisier din acelasi folder -->
+    <p><a href="001_tutorial_html.html">Capitolul 001 (URL relativ)</a></p>
+
+    <!-- Deschidere in tab nou -->
+    <p><a href="https://www.w3schools.com/" target="_blank">Tab nou</a></p>
+
+    <!-- Imagine ca link -->
+    <p>
+      <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune;
+           href="001_tutorial_html.html" = adresa (URL) catre care duce legatura sau resursa -->
+      <a href="001_tutorial_html.html">
+        <!-- <img> = imagine (tag fara inchidere); src="../assets/img_girl.jpg" = adresa (calea)
+             fisierului folosit; alt="Link imagine" = text alternativ, afisat daca imaginea nu se
+             incarca si citit de cititoarele de ecran; width="60" = latimea, in pixeli -->
+        <img src="../assets/img_girl.jpg" alt="Link imagine" width="60">
+      </a>
+    </p>
+
+    <!-- Link de email -->
+    <p><a href="mailto:cineva@example.com">Trimite email</a></p>
+
+    <!-- title: tooltip cu detalii -->
+    <p><a href="https://www.w3schools.com/html/" title="Tutorialul HTML">Treci cu mouse-ul</a></p>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!-- 136 - Referinta fonturi sigure: Combinatii sigure de font-family (font principal + rezerve + familie generica), verificate cu document.fonts.check() pentru a vedea ce fonturi exista pe acest sistem. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>136 · Referinta fonturi sigure</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="136_referinta_fonturi_sigure.css">
+  </head>
+  <body>
+    <h1>Referinta fonturi sigure</h1>
+
+    <!-- <table> = tabel -->
+    <table>
+      <!-- <tr> = rand de tabel -->
+      <tr>
+        <!-- <td> = celula de date dintr-un tabel; style = reguli CSS aplicate direct elementului
+             (stil inline): font-family = familia de fonturi (prima disponibila este folosita)
+             (Arial = numele unui font; Helvetica = numele unui font; sans-serif = familie generica
+             de fonturi fara serife) -->
+        <td style="font-family: Arial, Helvetica, sans-serif">Arial, Helvetica, sans-serif</td>
+        <td>Arial</td>
+      </tr>
+      <tr>
+        <td style="font-family: Verdana, Geneva, sans-serif">Verdana, Geneva, sans-serif</td>
+        <td>Verdana</td>
+      </tr>
+      <tr>
+        <td style="font-family: Tahoma, Verdana, sans-serif">Tahoma, Verdana, sans-serif</td>
+        <td>Tahoma</td>
+      </tr>
+      <tr>
+        <td style="font-family: &quot;Trebuchet MS&quot;, Helvetica, sans-serif">
+          "Trebuchet MS", Helvetica, sans-serif
+        </td>
+        <td>"Trebuchet MS"</td>
+      </tr>
+      <tr>
+        <td style="font-family: Georgia, serif">Georgia, serif</td>
+        <td>Georgia</td>
+      </tr>
+      <tr>
+        <td style="font-family: &quot;Times New Roman&quot;, Times, serif">
+          "Times New Roman", Times, serif
+        </td>
+        <td>"Times New Roman"</td>
+      </tr>
+      <tr>
+        <td style="font-family: Garamond, serif">Garamond, serif</td>
+        <td>Garamond</td>
+      </tr>
+      <tr>
+        <td style="font-family: &quot;Courier New&quot;, Courier, monospace">
+          "Courier New", Courier, monospace
+        </td>
+        <td>"Courier New"</td>
+      </tr>
+      <tr>
+        <td style="font-family: &quot;Brush Script MT&quot;, cursive">"Brush Script MT", cursive</td>
+        <td>"Brush Script MT"</td>
+      </tr>
+    </table>
+  </body>
+</html>

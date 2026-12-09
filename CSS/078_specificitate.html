@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- 078 - Specificitate CSS: Specificitatea decide ce regula castiga: inline (1000) > id (100) > clasa/atribut/pseudo-clasa (10) > element (1). La egalitate castiga regula scrisa ultima. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>078 · Specificitate CSS</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="078_specificitate.css">
+  </head>
+  <body>
+    <h1>Specificitate CSS</h1>
+
+    <!-- <p> = paragraf de text; id="demo" = identificator unic al elementului in pagina;
+         class="test" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <p id="demo" class="test">Ce culoare are acest paragraf?</p>
+    <p>Răspuns: roșu, pentru că regula cu id are specificitatea cea mai mare (100).</p>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+/* 041 - Stilul fontului: font-style: normal, italic, oblique; font-weight: normal, bold, 100-900; font-variant: small-caps. */
+
+.i {
+  /* font-style = stilul fontului (normal, italic, oblique); italic = text inclinat */
+  font-style: italic;
+}
+.o {
+  font-style: oblique;
+}
+.w3 {
+  /* font-weight = grosimea fontului (normal, bold) */
+  font-weight: 300;
+}
+.w9 {
+  font-weight: 900;
+}
+.sc {
+  /* font-variant = varianta fontului (ex. small-caps = majuscule mici); small-caps = majuscule mici */
+  font-variant: small-caps;
+}

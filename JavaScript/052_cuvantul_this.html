@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- 052 - Cuvantul cheie this: this se refera la un obiect, in functie de context: in metoda -> obiectul; singur -> window; in functie stricta -> undefined; in eveniment -> elementul; cu call/apply/bind -> obiectul dat. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>052 · Cuvantul cheie this</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="052_cuvantul_this.js" defer></script>
+  </head>
+  <body>
+    <h1>Cuvantul cheie this</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic -->
+    <button onclick="this.textContent = 'this = ' + this.nodeName">În eveniment: clic</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

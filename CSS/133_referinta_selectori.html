@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!-- 133 - Referinta selectori: Testeaza selectori CSS: scrie un selector, iar elementele potrivite sunt evidentiate (querySelectorAll foloseste aceeasi sintaxa ca CSS). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>133 · Referinta selectori</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="133_referinta_selectori.css">
+  </head>
+  <body>
+    <h1>Referinta selectori</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Selectorul
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>#zona li:nth-child(odd)</code>
+      marchează elementele unu și trei.
+    </p>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; id="zona" =
+         identificator unic al elementului in pagina -->
+    <div id="zona">
+      <!-- <h3> = titlu de nivelul 3; class="titlu" = numele clasei CSS; poate fi folosit de mai
+           multe elemente -->
+      <h3 class="titlu">Titlu</h3>
+      <!-- <ul> = lista neordonata (cu buline) -->
+      <ul>
+        <!-- <li> = element (rand) al unei liste -->
+        <li>unu</li>
+        <li class="x">doi</li>
+        <li>trei</li>
+        <li>patru</li>
+      </ul>
+      <p>
+        Paragraf cu
+        <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; href="#" = adresa (URL)
+             catre care duce legatura sau resursa; target="_blank" = unde se deschide legatura
+             (_blank = tab nou) -> se deschide intr-un tab/fereastra noua -->
+        <a href="#" target="_blank">link</a>
+        .
+      </p>
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="text" = tipul
+           elementului sau al campului -> camp de text pe un rand; placeholder="camp" = text
+           indicativ afisat cand campul este gol -->
+      <input type="text" placeholder="câmp">
+      <!-- checked = optiunea este bifata implicit -->
+      <input type="checkbox" checked>
+    </div>
+    <p>
+      Alți selectori:
+      <code>.x</code>
+      ,
+      <code>ul &gt; li</code>
+      ,
+      <code>a[target]</code>
+      ,
+      <code>h3 + ul</code>
+      ,
+      <code>input:checked</code>
+      ,
+      <code>:not(li)</code>
+    </p>
+  </body>
+</html>

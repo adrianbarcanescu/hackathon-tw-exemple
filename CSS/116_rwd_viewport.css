@@ -1,0 +1,9 @@
+/* 116 - Design responsiv - viewport: <meta name="viewport" content="width=device-width, initial-scale=1.0"> (in <head>) spune browserului mobil sa foloseasca latimea reala a ecranului, nu o latime de desktop micsorata. Continutul nu trebuie sa depaseasca latimea ecranului (fara latimi fixe mari). */
+
+img {
+  /* max-width = latimea maxima a elementului; 100%: % = procent (din dimensiunea parintelui sau din
+     valoarea maxima, dupa proprietate) */
+  max-width: 100%;
+  /* height = inaltimea elementului; auto = valoare calculata automat de browser */
+  height: auto;
+} /* nu depaseste niciodata viewport-ul */

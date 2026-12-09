@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 060 - Exemple cu float: Exemple cu float: grila de 3 cutii egale (box-sizing: border-box) si imagini una langa alta. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>060 · Exemple cu float</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="060_exemple_float.css">
+  </head>
+  <body>
+    <h1>Exemple cu float</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare;
+         class="clearfix" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="clearfix">
+      <!-- style = reguli CSS aplicate direct elementului (stil inline): background = proprietate
+           prescurtata pentru fundal (culoare, imagine, repetare, pozitie) (#bbb = culoare in format
+           hexazecimal (#RRGGBB: rosu, verde, albastru)) -->
+      <div class="cutie" style="background: #bbb">Cutie 1</div>
+      <div class="cutie" style="background: #ccc">Cutie 2</div>
+      <div class="cutie" style="background: #ddd">Cutie 3</div>
+    </div>
+    <div class="clearfix">
+      <!-- <img> = imagine (tag fara inchidere); src="../assets/img_5terre.jpg" = adresa (calea)
+           fisierului folosit; alt="Cinque Terre" = text alternativ, afisat daca imaginea nu se
+           incarca si citit de cititoarele de ecran -->
+      <div class="img"><img src="../assets/img_5terre.jpg" alt="Cinque Terre"></div>
+      <div class="img"><img src="../assets/img_forest.jpg" alt="Pădure"></div>
+      <div class="img"><img src="../assets/img_mountains.jpg" alt="Munți"></div>
+    </div>
+  </body>
+</html>

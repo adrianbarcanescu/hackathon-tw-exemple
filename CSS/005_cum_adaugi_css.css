@@ -1,0 +1,9 @@
+/* 005 - Cum adaugi CSS: Trei moduri: extern (<link rel="stylesheet" href="...">), intern (<style>), inline (style="..."). Prioritate (cascada): inline > intern/extern (ultimul definit castiga) > stilul implicit al browserului. */
+
+/* Stil intern */
+h1 {
+  /* color = culoarea textului; blue = nume de culoare predefinit */
+  color: blue;
+  /* margin-left = marginea exterioara din stanga; 40px: px = pixel, unitate absoluta pentru ecran */
+  margin-left: 40px;
+}

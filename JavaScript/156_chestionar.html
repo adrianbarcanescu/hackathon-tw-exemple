@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- 156 - Chestionar JavaScript: Un test-grila: intrebari cu variante, punctaj calculat la final si afisarea raspunsurilor corecte. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>156 · Chestionar JavaScript</title>
+    <!-- <style> = cateva reguli CSS minime, necesare ca exemplul sa fie vizibil -->
+    <style>
+      fieldset {
+        /* margin-bottom = marginea exterioara de jos; 8px: px = pixel, unitate absoluta pentru
+           ecran */
+        margin-bottom: 8px;
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ccc = culoare
+           in format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+        border: 2px solid #ccc;
+      }
+    </style>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="156_chestionar.js" defer></script>
+  </head>
+  <body>
+    <h1>Chestionar JavaScript</h1>
+
+    <!-- <form> = formular care colecteaza date de la utilizator; id="quiz" = identificator unic al
+         elementului in pagina -->
+    <form id="quiz"></form>
+    <!-- <h3> = titlu de nivelul 3 -->
+    <h3 id="scor"></h3>
+  </body>
+</html>

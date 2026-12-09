@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!-- 129 - Chestionar CSS: Test-grila scurt despre CSS; corectarea se face cu JavaScript, iar rezultatul coloreaza raspunsurile. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>129 · Chestionar CSS</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="129_chestionar.css">
+  </head>
+  <body>
+    <h1>Chestionar CSS</h1>
+
+    <!-- <form> = formular care colecteaza date de la utilizator -->
+    <form>
+      <!-- <fieldset> = grupeaza campurile inrudite dintr-un formular -->
+      <fieldset>
+        <!-- <legend> = titlul unui <fieldset> -->
+        <legend>1. Ce înseamnă CSS?</legend>
+        <!-- <label> = eticheta pentru un camp de formular -->
+        <label>
+          <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="radio" =
+               tipul elementului sau al campului -> buton radio: o singura optiune dintr-un grup;
+               name="q1" = numele campului, trimis impreuna cu valoarea; value="1" = valoarea
+               elementului -->
+          <input type="radio" name="q1" value="1">
+          Cascading Style Sheets
+        </label>
+        <!-- <br> = trecere fortata la randul urmator (tag fara inchidere) -->
+        <br>
+        <label>
+          <input type="radio" name="q1" value="0">
+          Colorful Style Sheets
+        </label>
+      </fieldset>
+      <fieldset>
+        <legend>2. Ce proprietate schimbă culoarea textului?</legend>
+        <label>
+          <input type="radio" name="q2" value="0">
+          text-color
+        </label>
+        <br>
+        <label>
+          <input type="radio" name="q2" value="1">
+          color
+        </label>
+      </fieldset>
+      <fieldset>
+        <legend>3. Cum selectezi elementul cu id="demo"?</legend>
+        <label>
+          <input type="radio" name="q3" value="1">
+          #demo
+        </label>
+        <br>
+        <label>
+          <input type="radio" name="q3" value="0">
+          .demo
+        </label>
+      </fieldset>
+    </form>
+    <!-- <p> = paragraf de text -->
+    <p>Răspunsuri corecte: 1 – Cascading Style Sheets, 2 – color, 3 – #demo.</p>
+  </body>
+</html>

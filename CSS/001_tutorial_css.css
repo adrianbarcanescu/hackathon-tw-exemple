@@ -1,0 +1,18 @@
+/* 001 - Tutorial CSS: CSS (Cascading Style Sheets) descrie cum arata elementele HTML. Acelasi HTML poate avea aspect complet diferit doar schimband CSS-ul. */
+
+body {
+  /* background-color = culoarea de fundal a elementului; lightblue = nume de culoare predefinit */
+  background-color: lightblue;
+}
+h1 {
+  /* color = culoarea textului */
+  color: white;
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+}
+p {
+  /* font-family = familia de fonturi (prima disponibila este folosita); verdana = numele unui font */
+  font-family: verdana;
+  /* font-size = marimea textului; 20px: px = pixel, unitate absoluta pentru ecran */
+  font-size: 20px;
+}

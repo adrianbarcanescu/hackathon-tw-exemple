@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- 157 - Certificat JavaScript: Pagina de certificare W3Schools descrie un examen online. Exemplul genereaza un certificat simplu pe baza numelui si a punctajului, desenat pe un canvas si descarcabil ca imagine. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>157 · Certificat JavaScript</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="157_certificat.js" defer></script>
+  </head>
+  <body>
+    <h1>Certificat JavaScript</h1>
+
+    <!-- <input> = camp de introducere date; tipul se alege cu atributul type; id="nume" =
+         identificator unic al elementului in pagina; placeholder="Numele tau" = text indicativ
+         afisat cand campul este gol -->
+    <input id="nume" placeholder="Numele tău">
+    <!-- type="number" = tipul elementului sau al campului -> camp numeric; value="90" = valoarea
+         elementului; min="0" = valoarea minima permisa; max="100" = valoarea maxima permisa -->
+    <input id="scor" type="number" value="90" min="0" max="100">
+    %
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza genereaza() -->
+    <button onclick="genereaza()">Generează</button>
+    <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; download="certificat.png" =
+         legatura descarca fisierul in loc sa il deschida -->
+    <a id="desc" download="certificat.png">Descarcă</a>
+    <!-- <br> = trecere fortata la randul urmator (tag fara inchidere) -->
+    <br>
+    <!-- <canvas> = suprafata de desen controlata din JavaScript; width="460" = latimea, in pixeli;
+         height="220" = inaltimea, in pixeli -->
+    <canvas id="cert" width="460" height="220"></canvas>
+  </body>
+</html>

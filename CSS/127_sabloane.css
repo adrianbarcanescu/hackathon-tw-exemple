@@ -1,0 +1,66 @@
+/* 127 - Sabloane CSS: Sablon de pagina de prezentare: sectiune "hero" pe toata inaltimea, servicii pe coloane. */
+
+body {
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 0;
+  /* max-width = latimea maxima a elementului; none = niciunul / dezactivat */
+  max-width: none;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 0;
+}
+.hero {
+  /* min-height = inaltimea minima a elementului; 70vh: vh = 1% din inaltimea ferestrei (viewport
+     height) */
+  min-height: 70vh;
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+  /* flex-direction = directia axei principale a containerului flex; column = pe coloana (vertical) */
+  flex-direction: column;
+  /* justify-content = aliniaza elementele pe axa principala a containerului; center = centrat */
+  justify-content: center;
+  /* align-items = aliniaza elementele pe axa transversala a containerului flex/grid */
+  align-items: center;
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie) */
+  background:
+    /* selectorul "linear-gradient(rgba(0": linear-gradient = ?? selector; rgba = ?? selector */
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("../assets/img_mountains.jpg") center / cover;
+}
+/* selectorul ".hero h1": .hero = elementele cu class="hero"; h1 = elementele <h1> (titlu de nivelul
+   1 (cel mai important)); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.hero h1 {
+  /* font-size = marimea textului; 3rem = 3 x 16px = 48px (rem = relativ la fontul de baza al
+     paginii; 1rem = 16px) */
+  font-size: 3rem;
+  margin: 0;
+}
+.btn {
+  background: white;
+  color: black;
+  padding: 10px 20px;
+  /* text-decoration = decorarea textului (subliniere, taiere, linie deasupra) */
+  text-decoration: none;
+  /* border-radius = rotunjeste colturile elementului; 4px: px = pixel, unitate absoluta pentru
+     ecran */
+  border-radius: 4px;
+}
+.servicii {
+  display: flex;
+  /* flex-wrap = elementele flex trec sau nu pe randul urmator; wrap = elementele trec pe randul
+     urmator cand nu incap */
+  flex-wrap: wrap;
+  /* gap = spatiul dintre randuri si coloane (flex/grid) */
+  gap: 20px;
+  padding: 40px 20px;
+  /* text-align = alinierea orizontala a textului */
+  text-align: center;
+}
+/* selectorul ".servicii > div": .servicii = elementele cu class="servicii"; > = copil direct; div =
+   elementele <div> (container generic de tip bloc, folosit pentru grupare si stilizare) */
+.servicii > div {
+  /* flex = proprietate prescurtata pentru flex-grow, flex-shrink si flex-basis */
+  flex: 1 1 200px;
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- 052 - Atributele input: Atribute pentru <input>: value, readonly, disabled, size, maxlength, min/max, step, multiple, pattern, placeholder, required, autofocus, height/width, list, autocomplete. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>052 · Atributele input</title>
+  </head>
+  <body>
+    <h1>Atributele input</h1>
+
+    <!-- <form> = formular care colecteaza date de la utilizator; action = adresa la care se trimit
+         datele formularului; method="get" = metoda HTTP folosita la trimitere (get sau post) ->
+         datele se trimit in adresa URL (dupa ?) -->
+    <form action="" method="get">
+      <!-- <p> = paragraf de text -->
+      <p>
+        <!-- <label> = eticheta pentru un camp de formular -->
+        <label>
+          value:
+          <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="text" =
+               tipul elementului sau al campului -> camp de text pe un rand; name="v" = numele
+               campului, trimis impreuna cu valoarea; value="implicit" = valoarea elementului -->
+          <input type="text" name="v" value="implicit">
+        </label>
+      </p>
+      <p>
+        <label>
+          readonly (se trimite):
+          <!-- readonly = campul poate fi citit, dar nu modificat -->
+          <input type="text" name="ro" value="nu se poate edita" readonly>
+        </label>
+      </p>
+      <p>
+        <label>
+          disabled (NU se trimite):
+          <!-- disabled = elementul este dezactivat -->
+          <input type="text" name="dis" value="dezactivat" disabled>
+        </label>
+      </p>
+      <p>
+        <label>
+          size=4, maxlength=4:
+          <!-- size="4" = latimea vizibila, in caractere; maxlength="4" = numarul maxim de caractere -->
+          <input type="text" name="pin" size="4" maxlength="4">
+        </label>
+      </p>
+      <p>
+        <label>
+          min/max/step:
+          <!-- min="0" = valoarea minima permisa; max="100" = valoarea maxima permisa; step="10" =
+               pasul dintre valorile permise -->
+          <input type="number" name="n" min="0" max="100" step="10" value="30">
+        </label>
+      </p>
+      <p>
+        <label>
+          pattern (3 litere):
+          <!-- pattern="[A-Za-z]{3}" = expresie regulata pe care trebuie sa o respecte valoarea;
+               title="Trei litere" = informatie suplimentara afisata la trecerea mouse-ului -->
+          <input type="text" name="cod" pattern="[A-Za-z]{3}" title="Trei litere">
+        </label>
+      </p>
+      <p>
+        <label>
+          placeholder:
+          <!-- placeholder="07xx xxx xxx" = text indicativ afisat cand campul este gol -->
+          <input type="tel" name="tel" placeholder="07xx xxx xxx">
+        </label>
+      </p>
+      <p>
+        <label>
+          required:
+          <!-- required = campul este obligatoriu; autofocus = campul primeste focus automat la
+               incarcarea paginii -->
+          <input type="text" name="obligatoriu" required autofocus>
+        </label>
+      </p>
+      <p>
+        <label>
+          multiple:
+          <!-- multiple = permite selectarea mai multor valori -->
+          <input type="file" name="fisiere" multiple>
+        </label>
+      </p>
+      <input type="submit">
+    </form>
+    <p>
+      După trimitere, datele apar în bara de adrese, după semnul
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>?</code>
+      .
+    </p>
+  </body>
+</html>

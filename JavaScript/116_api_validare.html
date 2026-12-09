@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- 116 - API de validare: Constraint Validation API: checkValidity(), validity (valueMissing, rangeOverflow, typeMismatch...), validationMessage si setCustomValidity() pentru mesaje proprii. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>116 · API de validare</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="116_api_validare.js" defer></script>
+  </head>
+  <body>
+    <h1>API de validare</h1>
+
+    <!-- <input> = camp de introducere date; tipul se alege cu atributul type; id="nr" =
+         identificator unic al elementului in pagina; type="number" = tipul elementului sau al
+         campului -> camp numeric; min="1" = valoarea minima permisa; max="100" = valoarea maxima
+         permisa; required = campul este obligatoriu -->
+    <input id="nr" type="number" min="1" max="100" required>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza verifica() -->
+    <button onclick="verifica()">Verifică</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

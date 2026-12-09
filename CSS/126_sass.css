@@ -1,0 +1,38 @@
+/* 126 - Introducere in Sass: Sass este un preprocesor: scrii SCSS (variabile $, imbricare, mixin-uri, @extend), iar compilatorul (ex. comanda: sass stil.scss stil.css) produce CSS obisnuit. Mai jos: sursa SCSS (doar afisata) si CSS-ul compilat din ea, aplicat pe pagina. */
+
+/* CSS compilat din sursa SCSS afisata in pagina */
+/* selectorul ".meniu ul": .meniu = elementele cu class="meniu"; ul = elementele <ul> (lista
+   neordonata (cu buline)); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.meniu ul {
+  /* list-style = proprietate prescurtata pentru stilul listei; none = niciunul / dezactivat */
+  list-style: none;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 0;
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+}
+/* selectorul ".meniu a": .meniu = elementele cu class="meniu"; a = elementele <a> (legatura (link)
+   catre alta pagina, fisier sau sectiune); spatiu intre selectori = descendent (element aflat
+   oriunde in interior) */
+.meniu a {
+  /* color = culoarea textului; #04aa6d = culoare in format hexazecimal (#RRGGBB: rosu, verde,
+     albastru) */
+  color: #04aa6d;
+  padding: 8px;
+}
+.btn,
+.btn-alert {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie) */
+  background: #04aa6d;
+  color: white;
+  /* border-radius = rotunjeste colturile elementului; 6px: px = pixel, unitate absoluta pentru
+     ecran */
+  border-radius: 6px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare */
+  border: 0;
+  padding: 8px 14px;
+}
+.btn-alert {
+  background: red;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- 036 - Elementul head: <head> contine metadate: <title>, <meta>, <link>, <style>, <script>, <base>. Nu sunt afisate in pagina, dar le folosesc browserul si motoarele de cautare. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>036 · Elementul head</title>
+    <!-- Descriere si cuvinte-cheie pentru motoarele de cautare -->
+    <!-- <meta> = metadate despre document (set de caractere, viewport, descriere);
+         name="description" = numele campului, trimis impreuna cu valoarea; content="Exemplu pentru
+         elementul head" = valoarea metadatei -->
+    <meta name="description" content="Exemplu pentru elementul head">
+    <!-- <meta> = metadate despre document (set de caractere, viewport, descriere); name="keywords"
+         = numele campului, trimis impreuna cu valoarea; content="HTML, head, meta" = valoarea
+         metadatei -->
+    <meta name="keywords" content="HTML, head, meta">
+    <!-- <meta> = metadate despre document (set de caractere, viewport, descriere); name="author" =
+         numele campului, trimis impreuna cu valoarea; content="Student" = valoarea metadatei -->
+    <meta name="author" content="Student">
+    <!-- Reincarcare automata la 300 de secunde -->
+    <!-- <meta> = metadate despre document (set de caractere, viewport, descriere);
+         http-equiv="refresh" = antet HTTP simulat prin meta -> reincarcare automata a paginii;
+         content="300" = valoarea metadatei -->
+    <meta http-equiv="refresh" content="300">
+    <!-- Pictograma din tab (favicon) -->
+    <!-- <link> = leaga documentul de o resursa externa (de obicei o foaie de stil CSS); rel="icon"
+         = relatia dintre document si resursa legata -> resursa legata este pictograma paginii;
+         href="../assets/img_smallflower.jpg" = adresa (URL) catre care duce legatura sau resursa -->
+    <link rel="icon" href="../assets/img_smallflower.jpg">
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      h1 {
+        /* color = culoarea textului; teal = nume de culoare predefinit */
+        color: teal;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Elementul head</h1>
+
+    <!-- <h1> = titlu de nivelul 1 (cel mai important) -->
+    <h1>Vezi codul din &lt;head&gt;</h1>
+    <!-- <p> = paragraf de text -->
+    <p>Titlul din tab provine din &lt;title&gt;, iar pictograma din &lt;link rel="icon"&gt;.</p>
+  </body>
+</html>

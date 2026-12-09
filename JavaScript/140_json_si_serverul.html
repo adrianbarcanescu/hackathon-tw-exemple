@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- 140 - JSON si serverul: Schimb de date cu serverul: trimiti JSON.stringify(obiect), primesti text si faci JSON.parse. Exemplu: incarcarea fisierului json_demo.txt, salvarea in localStorage si citirea inapoi. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>140 · JSON si serverul</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="140_json_si_serverul.js" defer></script>
+  </head>
+  <body>
+    <h1>JSON si serverul</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza primeste() -->
+    <button onclick="primeste()">Primește date</button>
+    <button onclick="trimite()">Trimite date</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- 107 - Fereastra browserului (BOM): BOM (Browser Object Model): obiectul window reprezinta fereastra browserului. Variabilele globale si document sunt proprietati ale lui window; innerWidth/innerHeight dau dimensiunea. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>107 · Fereastra browserului (BOM)</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="107_fereastra_bom.js" defer></script>
+  </head>
+  <body>
+    <h1>Fereastra browserului (BOM)</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza deschide() -->
+    <button onclick="deschide()">window.open</button>
+    <button onclick="inchide()">window.close</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

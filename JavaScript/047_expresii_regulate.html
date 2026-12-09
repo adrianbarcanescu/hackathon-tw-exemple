@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- 047 - Expresii regulate: O expresie regulata (/model/modificatori) descrie un tipar de text. Modificatori: i (fara majuscule), g (global), m (multiline). Metode: test, exec, search, replace, match. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>047 · Expresii regulate</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="047_expresii_regulate.js" defer></script>
+  </head>
+  <body>
+    <h1>Expresii regulate</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      <!-- <label> = eticheta pentru un camp de formular -->
+      <label>
+        Email:
+        <!-- <input> = camp de introducere date; tipul se alege cu atributul type; id="e" =
+             identificator unic al elementului in pagina; oninput = cod rulat la fiecare modificare
+             a valorii -> apeleaza valideaza() -->
+        <input id="e" oninput="valideaza()">
+      </label>
+      <!-- <span> = container generic inline, pentru o portiune de text -->
+      <span id="r"></span>
+    </p>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

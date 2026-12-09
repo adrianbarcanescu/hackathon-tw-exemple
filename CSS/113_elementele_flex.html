@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- 113 - Elementele flex: Proprietatile elementelor: order (ordinea), flex-grow (cat cresc), flex-shrink (cat se micsoreaza), flex-basis (marimea initiala), flex (prescurtare), align-self (aliniere individuala). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>113 · Elementele flex</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="113_elementele_flex.css">
+  </head>
+  <body>
+    <h1>Elementele flex</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare;
+         class="container" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="container">
+      <!-- style = reguli CSS aplicate direct elementului (stil inline): order = ordinea elementului
+           flex -->
+      <div style="order: 3">1 (order 3)</div>
+      <!-- flex-grow = cat creste elementul fata de celelalte cand exista spatiu liber -->
+      <div style="flex-grow: 2">2 (grow 2)</div>
+      <!-- flex-basis = dimensiunea initiala a unui element flex (150px: px = pixel, unitate
+           absoluta pentru ecran) -->
+      <div style="flex-basis: 150px">3 (basis 150px)</div>
+      <!-- align-self = alinierea unui singur element pe axa transversala (flex-end = la capatul
+           axei) -->
+      <div style="align-self: flex-end">4 (align-self)</div>
+    </div>
+  </body>
+</html>

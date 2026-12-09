@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- 122 - Introducere in AJAX: AJAX (Asynchronous JavaScript And XML) actualizeaza o parte a paginii cu date de la server, fara reincarcare. Pasi: eveniment -> cerere (XMLHttpRequest/fetch) -> raspuns -> actualizare DOM. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>122 · Introducere in AJAX</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="122_introducere_ajax.js" defer></script>
+  </head>
+  <body>
+    <h1>Introducere in AJAX</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; id="demo" =
+         identificator unic al elementului in pagina -->
+    <div id="demo">
+      <!-- <h2> = titlu de nivelul 2 -->
+      <h2>Textul va fi înlocuit prin AJAX</h2>
+      <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la
+           clic -> apeleaza incarcaDoc() -->
+      <button onclick="incarcaDoc()">Schimbă conținutul</button>
+    </div>
+  </body>
+</html>

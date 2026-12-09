@@ -1,0 +1,67 @@
+/* 070 - Meniuri derulante: Meniul derulant: continutul este ascuns (display: none) si apare la :hover pe container. Containerul are position: relative, iar continutul position: absolute. */
+
+.dropdown {
+  /* position = metoda de pozitionare (static, relative, absolute, fixed, sticky); relative =
+     pozitionat fata de pozitia sa normala */
+  position: relative;
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); inline-block = in
+     linie, dar accepta latime si inaltime */
+  display: inline-block;
+}
+.btn {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     #04aa6d = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #04aa6d;
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 14px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 14px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; none = niciunul /
+     dezactivat */
+  border: none;
+  /* font-size = marimea textului */
+  font-size: 16px;
+}
+.continut {
+  display: none;
+  position: absolute;
+  /* min-width = latimea minima a elementului */
+  min-width: 160px;
+  background: #f9f9f9;
+  /* box-shadow = umbra elementului: deplasare x, deplasare y, estompare, culoare; rgba(rosu, verde,
+     albastru, alfa) = culoare RGB cu transparenta (alfa 0-1) */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  /* z-index = ordinea pe verticala a elementelor suprapuse (mai mare = deasupra) */
+  z-index: 1;
+}
+/* selectorul ".continut a": .continut = elementele cu class="continut"; a = elementele <a>
+   (legatura (link) catre alta pagina, fisier sau sectiune); spatiu intre selectori = descendent
+   (element aflat oriunde in interior) */
+.continut a {
+  display: block;
+  padding: 12px 16px;
+  color: black;
+  /* text-decoration = decorarea textului (subliniere, taiere, linie deasupra) */
+  text-decoration: none;
+}
+/* selectorul ".continut a:hover": .continut = elementele cu class="continut"; a = elementele <a>
+   (legatura (link) catre alta pagina, fisier sau sectiune); :hover = pseudo-clasa: cand mouse-ul
+   este deasupra elementului; spatiu intre selectori = descendent (element aflat oriunde in
+   interior) */
+.continut a:hover {
+  background: #ddd;
+}
+/* La hover (sau focus in interior) se afiseaza continutul */
+/* selectorul ".dropdown:hover .continut": .dropdown = elementele cu class="dropdown"; :hover =
+   pseudo-clasa: cand mouse-ul este deasupra elementului; .continut = elementele cu
+   class="continut"; spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.dropdown:hover .continut {
+  display: block;
+}
+/* selectorul ".dropdown:hover .btn": .dropdown = elementele cu class="dropdown"; :hover =
+   pseudo-clasa: cand mouse-ul este deasupra elementului; .btn = elementele cu class="btn"; spatiu
+   intre selectori = descendent (element aflat oriunde in interior) */
+.dropdown:hover .btn {
+  background: #3e8e41;
+}

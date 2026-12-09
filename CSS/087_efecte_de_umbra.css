@@ -1,0 +1,34 @@
+/* 087 - Efecte de umbra: Umbre: text-shadow pentru text, box-shadow pentru elemente. Combinand mai multe umbre se obtin efecte (contur, stralucire). */
+
+.a {
+  /* text-shadow = umbra textului: deplasare x, deplasare y, estompare, culoare; 2px: px = pixel,
+     unitate absoluta pentru ecran; red = nume de culoare predefinit */
+  text-shadow: 2px 2px 5px red;
+}
+.b {
+  /* color = culoarea textului */
+  color: white;
+  text-shadow:
+    /* selectorul "-1px 0 black": px = ?? selector; black = ?? selector; spatiu intre selectori =
+       descendent (element aflat oriunde in interior) */
+    -1px 0 black,
+    /* selectorul "0 1px black": px = ?? selector; black = ?? selector; spatiu intre selectori =
+       descendent (element aflat oriunde in interior) */
+    0 1px black,
+    /* selectorul "1px 0 black": px = ?? selector; black = ?? selector; spatiu intre selectori =
+       descendent (element aflat oriunde in interior) */
+    1px 0 black,
+    0 -1px black;
+}
+.card {
+  /* width = latimea elementului */
+  width: 250px;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 20px;
+  /* box-shadow = umbra elementului: deplasare x, deplasare y, estompare, culoare */
+  box-shadow:
+    /* selectorul "0 4px 8px 0 rgba(0": px = ?? selector; px = ?? selector; rgba = ?? selector;
+       spatiu intre selectori = descendent (element aflat oriunde in interior) */
+    0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}

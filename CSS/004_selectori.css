@@ -1,0 +1,30 @@
+/* 004 - Selectori CSS: Selectorii aleg elementele stilizate: de element, de id (#), de clasa (.), universal (*) si de grupare (virgula). */
+
+/* selectorul "*": * = toate elementele */
+* {
+  /* font-family = familia de fonturi (prima disponibila este folosita); Arial = numele unui font;
+     sans-serif = familie generica de fonturi fara serife */
+  font-family: Arial, sans-serif;
+} /* universal: toate elementele */
+p {
+  /* color = culoarea textului; #555 = culoare in format hexazecimal (#RRGGBB: rosu, verde,
+     albastru) */
+  color: #555;
+} /* element */
+#unic {
+  color: red;
+} /* id */
+.centru {
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+  color: blue;
+} /* clasa */
+p.mare {
+  /* font-size = marimea textului; 150%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  font-size: 150%;
+} /* <p> care are clasa mare */
+h1,
+h2 {
+  color: green;
+} /* grupare */

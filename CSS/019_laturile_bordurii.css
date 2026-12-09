@@ -1,0 +1,15 @@
+/* 019 - Laturile bordurii: Fiecare latura se poate stiliza separat: border-top-style, border-right-style etc. */
+
+p {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 10px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 10px;
+  /* border-top-style = stilul bordurii de sus; dotted = linie punctata */
+  border-top-style: dotted;
+  /* border-right-style = stilul bordurii din dreapta; solid = linie continua */
+  border-right-style: solid;
+  /* border-bottom-style = stilul bordurii de jos */
+  border-bottom-style: dotted;
+  /* border-left-style = stilul bordurii din stanga */
+  border-left-style: solid;
+}

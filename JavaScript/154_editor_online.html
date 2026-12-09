@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- 154 - Editor online: Un mini-editor online: scrii HTML, CSS si JavaScript intr-o zona de text, iar rezultatul se afiseaza intr-un iframe prin atributul srcdoc. Apasa "Ruleaza" sau Ctrl+Enter. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>154 · Editor online</title>
+    <!-- <style> = cateva reguli CSS minime, necesare ca exemplul sa fie vizibil -->
+    <style>
+      textarea,
+      iframe {
+        /* width = latimea elementului; 100%: % = procent (din dimensiunea parintelui sau din
+           valoarea maxima, dupa proprietate) */
+        width: 100%;
+        /* box-sizing = cum se calculeaza latimea si inaltimea (border-box include padding si
+           bordura); border-box = latimea include padding-ul si bordura */
+        box-sizing: border-box;
+        /* font-family = familia de fonturi (prima disponibila este folosita); monospace = familie
+           generica de fonturi cu litere de latime egala */
+        font-family: monospace;
+      }
+      iframe {
+        /* height = inaltimea elementului; 180px: px = pixel, unitate absoluta pentru ecran */
+        height: 180px;
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ccc = culoare
+           in format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+        border: 1px solid #ccc;
+      }
+    </style>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="154_editor_online.js" defer></script>
+  </head>
+  <body>
+    <h1>Editor online</h1>
+
+    <!-- <textarea> = camp de text pe mai multe randuri; id="cod" = identificator unic al
+         elementului in pagina; rows="10" = inaltimea zonei de text, in randuri; spellcheck="false"
+         = verifica ortografia textului -->
+    <textarea id="cod" rows="10" spellcheck="false">
+&lt;h2 style="color:teal"&gt;Salut!&lt;/h2&gt;
+  &lt;button onclick="document.getElementById('p').textContent = Date()"&gt;Ce oră e?&lt;/button&gt;
+  &lt;p id="p"&gt;&lt;/p&gt;</textarea>
+    <!-- <p> = paragraf de text; <button> = buton pe care utilizatorul poate da clic; onclick = cod
+         JavaScript rulat la clic -> apeleaza ruleaza() -->
+    <p><button onclick="ruleaza()">Rulează »</button></p>
+    <!-- <iframe> = cadru inline: afiseaza o alta pagina in interiorul paginii curente;
+         title="Rezultat" = informatie suplimentara afisata la trecerea mouse-ului -->
+    <iframe id="rezultat" title="Rezultat"></iframe>
+  </body>
+</html>

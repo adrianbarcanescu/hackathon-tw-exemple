@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- 064 - Pseudo-clase CSS: O pseudo-clasa descrie o stare speciala: :hover, :focus, :first-child, :nth-child(n), :checked, :not(), :lang() etc. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>064 · Pseudo-clase CSS</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="064_pseudo_clase.css">
+  </head>
+  <body>
+    <h1>Pseudo-clase CSS</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="cutie" =
+         numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="cutie">Treci cu mouse-ul (:hover)</div>
+    <!-- <p> = paragraf de text; <input> = camp de introducere date; tipul se alege cu atributul
+         type; placeholder=":focus" = text indicativ afisat cand campul este gol -->
+    <p><input placeholder=":focus"></p>
+    <!-- <ul> = lista neordonata (cu buline) -->
+    <ul>
+      <!-- <li> = element (rand) al unei liste -->
+      <li>:first-child</li>
+      <li>al doilea</li>
+      <li>al treilea</li>
+      <li>:last-child</li>
+    </ul>
+    <!-- <label> = eticheta pentru un camp de formular -->
+    <label>
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="checkbox" =
+           tipul elementului sau al campului -> casuta de bifat: zero sau mai multe optiuni -->
+      <input type="checkbox">
+      <!-- <span> = container generic inline, pentru o portiune de text -->
+      <span>:checked + span</span>
+    </label>
+    <p class="x">Paragraf cu clasă</p>
+    <p>Paragraf :not(.x)</p>
+  </body>
+</html>

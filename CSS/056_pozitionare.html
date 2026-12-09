@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- 056 - Pozitionare CSS: position: static (implicit), relative (fata de pozitia normala), fixed (fata de fereastra), absolute (fata de cel mai apropiat stramos pozitionat), sticky (fix dupa o anumita derulare). z-index stabileste ordinea suprapunerii. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>056 · Pozitionare CSS</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="056_pozitionare.css">
+  </head>
+  <body>
+    <h1>Pozitionare CSS</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="sticky"
+         = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="sticky">sticky: rămâne sus la derulare</div>
+    <div class="relativ">
+      relative: mutat 30px la dreapta
+      <div class="absolut">absolute</div>
+    </div>
+    <div class="fix">fixed</div>
+    <!-- <p> = paragraf de text; style = reguli CSS aplicate direct elementului (stil inline):
+         height = inaltimea elementului (1200px: px = pixel, unitate absoluta pentru ecran) -->
+    <p style="height: 1200px">Derulează pagina...</p>
+  </body>
+</html>

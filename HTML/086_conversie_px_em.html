@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- 086 - Conversie PX in EM: em este relativ la marimea fontului parinte; implicit 1em = 16px. Formula: em = px / marimea_de_baza. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>086 · Conversie PX in EM</title>
+  </head>
+  <body>
+    <h1>Conversie PX in EM</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Mărime de bază: 16px. Atunci 24px = 24 / 16 =
+      <!-- <b> = text ingrosat, fara importanta suplimentara -->
+      <b>1.5em</b>
+      .
+    </p>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; style = reguli
+         CSS aplicate direct elementului (stil inline): font-size = marimea textului (16px: px =
+         pixel, unitate absoluta pentru ecran); <span> = container generic inline, pentru o portiune
+         de text -->
+    <div style="font-size: 16px"><span style="font-size: 1.5em">Text exemplu (1.5em = 24px)</span></div>
+  </body>
+</html>

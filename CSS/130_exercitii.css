@@ -1,0 +1,12 @@
+/* 130 - Exercitii CSS: Exercitiu interactiv: scrie declaratii CSS in caseta; ele se aplica imediat pe cutia de test. Obiectiv: fundal galben, colturi rotunjite 10px si text centrat. */
+
+.tinta {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 30px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 30px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #333 = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border: 1px solid #333;
+  /* margin-top = marginea exterioara de sus */
+  margin-top: 10px;
+}

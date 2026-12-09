@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- 037 - Aspectul paginii: Elemente semantice pentru aspectul paginii: header, nav, section, article, aside, footer. Aspectul se realizeaza cu CSS: aici cu Flexbox. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>037 · Aspectul paginii</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      /* selectorul "*": * = toate elementele */
+      * {
+        /* box-sizing = cum se calculeaza latimea si inaltimea (border-box include padding si
+           bordura); border-box = latimea include padding-ul si bordura */
+        box-sizing: border-box;
+      }
+      body {
+        /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+        margin: 0;
+        /* font-family = familia de fonturi (prima disponibila este folosita); Arial = numele unui
+           font; sans-serif = familie generica de fonturi fara serife */
+        font-family: Arial, sans-serif;
+      }
+      header {
+        /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+           #666 = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+        background: #666;
+        /* color = culoarea textului; white = nume de culoare predefinit */
+        color: white;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara); 20px: px = pixel,
+           unitate absoluta pentru ecran */
+        padding: 20px;
+        /* text-align = alinierea orizontala a textului; center = centrat */
+        text-align: center;
+      }
+      section {
+        /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex =
+           container flex (asezare flexibila pe o axa) */
+        display: flex;
+      } /* nav si article unul langa altul */
+      nav {
+        /* flex = proprietate prescurtata pentru flex-grow, flex-shrink si flex-basis */
+        flex: 1;
+        background: #ccc;
+        padding: 20px;
+      }
+      article {
+        flex: 3;
+        background: #f1f1f1;
+        padding: 10px;
+      }
+      footer {
+        background: #777;
+        color: white;
+        padding: 10px;
+        text-align: center;
+      }
+      /* Pe ecrane mici, coloanele se asaza una sub alta */
+      /* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+      @media (max-width: 600px) {
+        section {
+          /* flex-direction = directia axei principale a containerului flex; column = pe coloana
+             (vertical) */
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Aspectul paginii</h1>
+
+    <!-- <header> = antetul unei pagini sau al unei sectiuni; <h2> = titlu de nivelul 2 -->
+    <header><h2>Orașe</h2></header>
+    <!-- <section> = sectiune tematica a documentului -->
+    <section>
+      <!-- <nav> = grup de legaturi de navigare -->
+      <nav>
+        <!-- <ul> = lista neordonata (cu buline) -->
+        <ul>
+          <!-- <li> = element (rand) al unei liste; <a> = legatura (link) catre alta pagina, fisier
+               sau sectiune; href="#" = adresa (URL) catre care duce legatura sau resursa -->
+          <li><a href="#">Londra</a></li>
+          <li><a href="#">Paris</a></li>
+          <li><a href="#">Tokyo</a></li>
+        </ul>
+      </nav>
+      <!-- <article> = continut independent, care are sens si singur (articol, postare) -->
+      <article>
+        <!-- <h1> = titlu de nivelul 1 (cel mai important) -->
+        <h1>Londra</h1>
+        <!-- <p> = paragraf de text -->
+        <p>Londra este capitala Angliei și cel mai populat oraș al Regatului Unit.</p>
+      </article>
+    </section>
+    <!-- <footer> = subsolul unei pagini sau al unei sectiuni; <p> = paragraf de text -->
+    <footer><p>Subsol</p></footer>
+  </body>
+</html>

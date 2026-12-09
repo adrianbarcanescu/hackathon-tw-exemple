@@ -1,0 +1,26 @@
+/* 132 - Referinta CSS: Referinta CSS listeaza toate proprietatile. Exemplul afiseaza proprietatile si valorile calculate de browser pentru un element (getComputedStyle), filtrate dupa un cuvant. */
+
+#mostra {
+  /* font = proprietate prescurtata pentru stil, grosime, marime si familie de font */
+  font:
+    /* selectorul "italic 20px Georgia": italic = ?? selector; px = ?? selector; Georgia = ??
+       selector; spatiu intre selectori = descendent (element aflat oriunde in interior) */
+    italic 20px Georgia,
+    serif;
+  /* color = culoarea textului; teal = nume de culoare predefinit */
+  color: teal;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 10px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 10px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie continua */
+  border: 2px solid teal;
+}
+td {
+  /* border-bottom = bordura de jos (grosime, stil, culoare); #ddd = culoare in format hexazecimal
+     (#RRGGBB: rosu, verde, albastru) */
+  border-bottom: 1px solid #ddd;
+  padding: 2px 8px;
+  /* font-family = familia de fonturi (prima disponibila este folosita); monospace = familie
+     generica de fonturi cu litere de latime egala */
+  font-family: monospace;
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- 059 - Pluginuri HTML: <object> si <embed> incorporeaza resurse externe (imagini, pagini HTML, PDF etc.). Plug-in-urile vechi (Flash, Java applets) nu mai sunt suportate. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>059 · Pluginuri HTML</title>
+  </head>
+  <body>
+    <h1>Pluginuri HTML</h1>
+
+    <!-- <object> cu o imagine -->
+    <object data="../assets/img_smallflower.jpg" type="image/jpeg" width="150">Imagine</object>
+
+    <!-- <embed> cu o imagine (element vid) -->
+    <embed src="../assets/pic_trulli.jpg" type="image/jpeg" width="200">
+
+    <!-- <object> cu o alta pagina HTML -->
+    <object data="001_tutorial_html.html" type="text/html" width="100%" height="140"></object>
+  </body>
+</html>

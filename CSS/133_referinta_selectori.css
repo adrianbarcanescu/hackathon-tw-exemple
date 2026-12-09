@@ -1,0 +1,13 @@
+/* 133 - Referinta selectori: Testeaza selectori CSS: scrie un selector, iar elementele potrivite sunt evidentiate (querySelectorAll foloseste aceeasi sintaxa ca CSS). */
+
+/* selectorul "#zona li:nth-child(odd)": #zona = elementul cu id="zona"; li = elementele <li>
+   (element (rand) al unei liste); :nth-child(odd) = pseudo-clasa: al n-lea copil (ex. odd = impar,
+   even = par); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+#zona li:nth-child(odd) {
+  /* outline = contur desenat in afara bordurii: grosime, stil, culoare; 3px: px = pixel, unitate
+     absoluta pentru ecran; solid = linie continua; red = nume de culoare predefinit */
+  outline: 3px solid red;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); #ffd
+     = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #ffd;
+}

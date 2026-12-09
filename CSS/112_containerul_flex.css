@@ -1,0 +1,37 @@
+/* 112 - Containerul flex: Proprietatile containerului: flex-direction, flex-wrap, flex-flow, justify-content (axa principala), align-items (axa secundara), align-content (randuri multiple), gap. */
+
+.container {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+  /* flex-wrap = elementele flex trec sau nu pe randul urmator; wrap = elementele trec pe randul
+     urmator cand nu incap */
+  flex-wrap: wrap;
+  /* gap = spatiul dintre randuri si coloane (flex/grid); 10px: px = pixel, unitate absoluta pentru
+     ecran */
+  gap: 10px;
+  /* height = inaltimea elementului */
+  height: 250px;
+  /* margin-top = marginea exterioara de sus */
+  margin-top: 10px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     DodgerBlue = nume de culoare predefinit */
+  background: DodgerBlue;
+  /* justify-content = aliniaza elementele pe axa principala a containerului; center = centrat */
+  justify-content: center;
+  /* align-items = aliniaza elementele pe axa transversala a containerului flex/grid */
+  align-items: center;
+}
+/* selectorul ".container > div": .container = elementele cu class="container"; > = copil direct;
+   div = elementele <div> (container generic de tip bloc, folosit pentru grupare si stilizare) */
+.container > div {
+  background: #f1f1f1;
+  /* width = latimea elementului */
+  width: 70px;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 10px;
+  /* text-align = alinierea orizontala a textului */
+  text-align: center;
+  /* font-size = marimea textului */
+  font-size: 24px;
+}

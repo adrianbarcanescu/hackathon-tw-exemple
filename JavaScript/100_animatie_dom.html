@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- 100 - Animatie DOM: Animatie cu JavaScript: schimbam treptat stilul unui element la intervale scurte. setInterval() repeta pasii animatiei la fiecare 10 milisecunde. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100 · Animatie DOM</title>
+    <!-- <style> = cateva reguli CSS minime, necesare ca exemplul sa fie vizibil -->
+    <style>
+      #container {
+        /* width = latimea elementului; 300px: px = pixel, unitate absoluta pentru ecran */
+        width: 300px;
+        /* height = inaltimea elementului */
+        height: 300px;
+        /* position = metoda de pozitionare (static, relative, absolute, fixed, sticky); relative =
+           pozitionat fata de pozitia sa normala */
+        position: relative;
+        /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+           yellow = nume de culoare predefinit */
+        background: yellow;
+        /* margin-top = marginea exterioara de sus */
+        margin-top: 8px;
+      }
+      #anim {
+        width: 50px;
+        height: 50px;
+        position: absolute;
+        background: red;
+      }
+    </style>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="100_animatie_dom.js" defer></script>
+  </head>
+  <body>
+    <h1>Animatie DOM</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza misca() -->
+    <button onclick="misca()">Pornește animația</button>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; id="container"
+         = identificator unic al elementului in pagina; <div> = container generic de tip bloc,
+         folosit pentru grupare si stilizare -->
+    <div id="container"><div id="anim"></div></div>
+  </body>
+</html>

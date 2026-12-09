@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- 048 - Erori JavaScript: try { cod } catch (eroare) { tratare } finally { mereu }. throw creeaza erori proprii; obiectul eroare are name si message. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>048 · Erori JavaScript</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="048_erori.js" defer></script>
+  </head>
+  <body>
+    <h1>Erori JavaScript</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Introdu un număr între 5 și 10:
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; id="nr" =
+           identificator unic al elementului in pagina -->
+      <input id="nr">
+      <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la
+           clic -> apeleaza verifica() -->
+      <button onclick="verifica()">Verifică</button>
+    </p>
+    <p id="msg"></p>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+/* 073 - Selectori de atribut: [atr] are atributul; [atr="v"] valoare exacta; [atr~="v"] contine cuvantul; [atr|="v"] incepe cu v sau v-; [atr^="v"] incepe cu; [atr$="v"] se termina cu; [atr*="v"] contine. */
+
+/* selectorul "a[target]": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+   sectiune); [target] = selector de atribut (elementele care au atributul indicat) */
+a[target] {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     yellow = nume de culoare predefinit */
+  background: yellow;
+}
+/* selectorul "a[href$=".pdf"]": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+   sectiune); [href$=".pdf"] = selector de atribut (elementele care au atributul indicat) */
+a[href$=".pdf"] {
+  /* color = culoarea textului */
+  color: red;
+}
+/* selectorul "a[href^="http:"]": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+   sectiune); [href^="http:"] = selector de atribut (elementele care au atributul indicat) */
+a[href^="http:"] {
+  /* text-decoration = decorarea textului (subliniere, taiere, linie deasupra); line-through = linie
+     prin mijlocul textului */
+  text-decoration: line-through;
+}
+/* selectorul "[title~="floare"]": [title~="floare"] = selector de atribut (elementele care au
+   atributul indicat) */
+[title~="floare"] {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 3px: px = pixel,
+     unitate absoluta pentru ecran; solid = linie continua */
+  border: 3px solid yellow;
+}
+/* selectorul "[lang|="en"]": [lang|="en"] = selector de atribut (elementele care au atributul
+   indicat) */
+[lang|="en"] {
+  background: lightblue;
+}
+/* selectorul "input[type="text"]": input = elementele <input> (camp de introducere date; tipul se
+   alege cu atributul type); [type="text"] = selector de atribut (elementele care au atributul
+   indicat) */
+input[type="text"] {
+  /* width = latimea elementului */
+  width: 150px;
+  background: lightyellow;
+}
+/* selectorul "input[type="button"]": input = elementele <input> (camp de introducere date; tipul se
+   alege cu atributul type); [type="button"] = selector de atribut (elementele care au atributul
+   indicat) */
+input[type="button"] {
+  background: lightblue;
+}

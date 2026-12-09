@@ -1,0 +1,12 @@
+/* 046 - Pictograme CSS: Pictogramele pot veni dintr-o biblioteca (Google Icons, Font Awesome - necesita internet) sau din SVG local. Ambele se stilizeaza cu CSS (color, font-size). */
+
+.icon {
+  /* width = latimea elementului; 48px: px = pixel, unitate absoluta pentru ecran */
+  width: 48px;
+  /* height = inaltimea elementului */
+  height: 48px;
+  /* fill = culoarea de umplere a formelor SVG; crimson = nume de culoare predefinit */
+  fill: crimson;
+  /* vertical-align = alinierea verticala (in linie sau in celula de tabel); middle = la mijloc */
+  vertical-align: middle;
+}

@@ -1,0 +1,12 @@
+/* 140 - Referinta culori: Referinta culorilor: alegi o culoare, iar pagina o afiseaza in HEX, RGB, HSL si alege culoarea textului cu contrast bun. */
+
+#mostra {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 30px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 30px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 10px 0;
+  /* font-size = marimea textului; 1.5rem = 1.5 x 16px = 24px (rem = relativ la fontul de baza al
+     paginii; 1rem = 16px) */
+  font-size: 1.5rem;
+}

@@ -1,0 +1,76 @@
+/* 117 - Design responsiv - vedere in grila: Grila de 12 coloane: fiecare clasa .col-N are latimea N x 8.33%. Coloanele plutesc una langa alta; box-sizing: border-box include padding-ul in latime. */
+
+/* selectorul "*": * = toate elementele */
+* {
+  /* box-sizing = cum se calculeaza latimea si inaltimea (border-box include padding si bordura);
+     border-box = latimea include padding-ul si bordura */
+  box-sizing: border-box;
+}
+/* selectorul ".rand::after": .rand = elementele cu class="rand"; ::after = pseudo-element care
+   insereaza continut dupa continutul elementului */
+.rand::after {
+  /* content = continutul inserat de pseudo-elementele ::before si ::after; "" = text (nume de font,
+     continut sau adresa) */
+  content: "";
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); table = afisat ca
+     tabel */
+  display: table;
+  /* clear = nu permite elemente flotante pe partea indicata; both = ambele parti */
+  clear: both;
+}
+/* selectorul "[class*="col-"]": [class*="col-"] = selector de atribut (elementele care au atributul
+   indicat) */
+[class*="col-"] {
+  /* float = elementul pluteste la stanga sau la dreapta, iar textul il inconjoara; left = stanga */
+  float: left;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 15px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 15px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ccc = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border: 1px solid #ccc;
+}
+.col-1 {
+  /* width = latimea elementului; 8.33%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 8.33%;
+}
+.col-2 {
+  width: 16.66%;
+}
+.col-3 {
+  width: 25%;
+}
+.col-4 {
+  width: 33.33%;
+}
+.col-5 {
+  width: 41.66%;
+}
+.col-6 {
+  width: 50%;
+}
+.col-7 {
+  width: 58.33%;
+}
+.col-8 {
+  width: 66.66%;
+}
+.col-9 {
+  width: 75%;
+}
+.col-10 {
+  width: 83.33%;
+}
+.col-11 {
+  width: 91.66%;
+}
+.col-12 {
+  width: 100%;
+}
+.meniu {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie) */
+  background: #33b5e5;
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+}

@@ -1,0 +1,34 @@
+/* 002 - Introducere in CSS: O singura foaie de stil poate controla aspectul mai multor pagini. Aici aceleasi elemente isi schimba complet aspectul prin comutarea unei clase pe <body>. */
+
+h1 {
+  /* color = culoarea textului; navy = nume de culoare predefinit */
+  color: navy;
+}
+p {
+  color: #333;
+}
+/* Al doilea set de reguli, pentru elementele din interiorul clasei tema2 */
+.tema2 {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); #222
+     = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #222;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 10px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 10px;
+}
+/* selectorul ".tema2 h1": .tema2 = elementele cu class="tema2"; h1 = elementele <h1> (titlu de
+   nivelul 1 (cel mai important)); spatiu intre selectori = descendent (element aflat oriunde in
+   interior) */
+.tema2 h1 {
+  color: gold;
+  /* font-family = familia de fonturi (prima disponibila este folosita); Georgia = numele unui font;
+     serif = familie generica de fonturi cu serife */
+  font-family: Georgia, serif;
+}
+/* selectorul ".tema2 p": .tema2 = elementele cu class="tema2"; p = elementele <p> (paragraf de
+   text); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.tema2 p {
+  color: #ddd;
+  /* font-style = stilul fontului (normal, italic, oblique); italic = text inclinat */
+  font-style: italic;
+}

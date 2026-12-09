@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- 042 - Marimea fontului: font-size: absolut (px) sau relativ (em, rem, %, vw). em depinde de parinte, rem de elementul <html> (implicit 16px), vw de latimea ferestrei. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>042 · Marimea fontului</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="042_marimea_fontului.css">
+  </head>
+  <body>
+    <h1>Marimea fontului</h1>
+
+    <!-- <p> = paragraf de text; class="px" = numele clasei CSS; poate fi folosit de mai multe
+         elemente -->
+    <p class="px">30px</p>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare -->
+    <div class="parinte">
+      Părinte 20px
+      <!-- <span> = container generic inline, pentru o portiune de text -->
+      <span class="em">1.5em = 30px</span>
+    </div>
+    <p class="rem">2rem = 32px</p>
+    <p class="vw">5vw (se schimbă cu fereastra)</p>
+  </body>
+</html>

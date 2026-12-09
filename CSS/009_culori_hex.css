@@ -1,0 +1,9 @@
+/* 009 - Culori HEX: #rrggbb in hexazecimal (00-ff). Forma scurta #rgb. #rrggbbaa adauga transparenta. */
+
+div {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 10px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 10px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 4px 0;
+}

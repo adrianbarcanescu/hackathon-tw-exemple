@@ -1,0 +1,37 @@
+/* 052 - Stilul tabelului: Stilizare: padding in celule, borduri orizontale, randuri alternante (nth-child), efect hover si antet colorat. */
+
+table {
+  /* border-collapse = bordurile celulelor se unesc intr-una singura (collapse) sau raman separate;
+     collapse = bordurile se unesc */
+  border-collapse: collapse;
+  /* width = latimea elementului; 100%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 100%;
+}
+th,
+td {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 8px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 8px;
+  /* text-align = alinierea orizontala a textului; left = stanga */
+  text-align: left;
+  /* border-bottom = bordura de jos (grosime, stil, culoare); #ddd = culoare in format hexazecimal
+     (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border-bottom: 1px solid #ddd;
+}
+th {
+  /* background-color = culoarea de fundal a elementului */
+  background-color: #04aa6d;
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+}
+/* selectorul "tr:nth-child(even)": tr = elementele <tr> (rand de tabel); :nth-child(even) =
+   pseudo-clasa: al n-lea copil (ex. odd = impar, even = par) */
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+} /* randuri pare */
+/* selectorul "tr:hover": tr = elementele <tr> (rand de tabel); :hover = pseudo-clasa: cand mouse-ul
+   este deasupra elementului */
+tr:hover {
+  background-color: #ddd;
+} /* evidentiere la hover */

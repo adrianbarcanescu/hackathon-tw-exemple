@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- 035 - Cai catre fisiere: Calea unui fisier poate fi: absoluta (URL complet), relativa la folderul curent, la folderul parinte (../) sau la radacina site-ului (/). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>035 · Cai catre fisiere</title>
+  </head>
+  <body>
+    <h1>Cai catre fisiere</h1>
+
+    <!-- Acelasi folder -->
+    <p><a href="001_tutorial_html.html">001_tutorial_html.html – același folder</a></p>
+
+    <!-- Folderul parinte: ../ urca un nivel -->
+    <p>
+      <!-- <img> = imagine (tag fara inchidere); src="../assets/img_smallflower.jpg" = adresa
+           (calea) fisierului folosit; alt="Floare" = text alternativ, afisat daca imaginea nu se
+           incarca si citit de cititoarele de ecran; width="80" = latimea, in pixeli -->
+      <img src="../assets/img_smallflower.jpg" alt="Floare" width="80">
+      ../assets/img_smallflower.jpg
+    </p>
+
+    <!-- URL absolut -->
+    <p><a href="https://www.w3schools.com/images/picture.jpg">https://... – cale absolută</a></p>
+
+    <!-- /images/x.jpg = de la radacina site-ului (functioneaza doar pe un server web) -->
+  </body>
+</html>

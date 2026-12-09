@@ -1,0 +1,17 @@
+/* 049 - Tabele CSS: border pe table/th/td; border-collapse: collapse uneste bordurile duble intr-una singura. */
+
+table {
+  /* border-collapse = bordurile celulelor se unesc intr-una singura (collapse) sau raman separate;
+     collapse = bordurile se unesc */
+  border-collapse: collapse;
+  /* width = latimea elementului; 100%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 100%;
+}
+table,
+th,
+td {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 1px: px = pixel,
+     unitate absoluta pentru ecran; solid = linie continua; black = nume de culoare predefinit */
+  border: 1px solid black;
+}

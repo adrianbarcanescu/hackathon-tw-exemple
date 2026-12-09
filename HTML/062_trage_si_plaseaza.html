@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- 062 - Trage si plaseaza (drag and drop): draggable="true" face un element tragabil. Evenimente: dragstart (salveaza datele), dragover (preventDefault permite plasarea), drop (preia datele si muta elementul). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>062 · Trage si plaseaza (drag and drop)</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      .cutie {
+        /* width = latimea elementului; 100px: px = pixel, unitate absoluta pentru ecran */
+        width: 100px;
+        /* height = inaltimea elementului */
+        height: 100px;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+        padding: 6px;
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #aaa = culoare
+           in format hexazecimal (#RRGGBB: rosu, verde, albastru); dashed = linie intrerupta */
+        border: 2px dashed #aaa;
+        /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); inline-block
+           = in linie, dar accepta latime si inaltime */
+        display: inline-block;
+        /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+        margin: 4px;
+      }
+    </style>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="062_trage_si_plaseaza.js" defer></script>
+  </head>
+  <body>
+    <h1>Trage si plaseaza (drag and drop)</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>Trage imaginea dintr-o cutie în alta:</p>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="cutie" =
+         numele clasei CSS; poate fi folosit de mai multe elemente; ondrop = cod rulat cand
+         elementul tras este eliberat aici -> apeleaza plaseaza(); ondragover = cod rulat cand un
+         element tras trece peste acesta -> apeleaza preventDefault() -->
+    <div class="cutie" ondrop="plaseaza(event)" ondragover="event.preventDefault()">
+      <img
+        src="../assets/img_smallflower.jpg"
+        id="img1"
+        draggable="true"
+        ondragstart="trage(event)"
+        width="88"
+        alt="Floare">
+    </div>
+    <div class="cutie" ondrop="plaseaza(event)" ondragover="event.preventDefault()"></div>
+  </body>
+</html>

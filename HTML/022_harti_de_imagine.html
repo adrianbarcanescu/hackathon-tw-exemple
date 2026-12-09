@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- 022 - Harti de imagine: <map> defineste zone clicabile pe o imagine; <area> descrie fiecare zona. Legatura se face prin usemap="#nume" pe <img>. Coordonatele sunt in pixeli. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>022 · Harti de imagine</title>
+  </head>
+  <body>
+    <h1>Harti de imagine</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>Dă clic pe computer, telefon sau cana de cafea (pagina sare la descrierea lor):</p>
+    <!-- <img> = imagine (tag fara inchidere); src="../assets/workplace.jpg" = adresa (calea)
+         fisierului folosit; alt="Birou" = text alternativ, afisat daca imaginea nu se incarca si
+         citit de cititoarele de ecran; usemap="#birou" = harta de imagine folosita (#nume);
+         width="400" = latimea, in pixeli; height="379" = inaltimea, in pixeli -->
+    <img src="../assets/workplace.jpg" alt="Birou" usemap="#birou" width="400" height="379">
+
+    <!-- <map> = harta de imagine: contine zonele <area>; name="birou" = numele campului, trimis
+         impreuna cu valoarea -->
+    <map name="birou">
+      <!-- rect: x1,y1,x2,y2 (colturile dreptunghiului) -->
+      <area shape="rect" coords="34,44,270,350" alt="Computer" href="#computer">
+      <!-- <area> = zona cu clic dintr-o harta de imagine (in interiorul <map>); shape="rect" =
+           forma zonei de clic (rect, circle, poly) -> zona dreptunghiulara; coords = coordonatele
+           zonei de clic; href="#telefon" = adresa (URL) catre care duce legatura sau resursa -->
+      <area shape="rect" coords="290,172,333,250" alt="Telefon" href="#telefon">
+      <!-- circle: x,y,raza -->
+      <area shape="circle" coords="337,300,44" alt="Cafea" href="#cafea">
+    </map>
+    <!-- id="computer" = identificator unic al elementului in pagina -->
+    <p id="computer">
+      <!-- <b> = text ingrosat, fara importanta suplimentara -->
+      <b>Computer</b>
+      : zona dreptunghiulara din stanga.
+    </p>
+    <p id="telefon">
+      <b>Telefon</b>
+      : zona dreptunghiulara mica.
+    </p>
+    <p id="cafea">
+      <b>Cafea</b>
+      : zona circulara.
+    </p>
+  </body>
+</html>

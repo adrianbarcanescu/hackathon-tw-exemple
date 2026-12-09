@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- 130 - Exercitii CSS: Exercitiu interactiv: scrie declaratii CSS in caseta; ele se aplica imediat pe cutia de test. Obiectiv: fundal galben, colturi rotunjite 10px si text centrat. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>130 · Exercitii CSS</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="130_exercitii.css">
+  </head>
+  <body>
+    <h1>Exercitii CSS</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Exercițiu: scrie CSS pentru o cutie cu fundal galben, colțuri rotunjite de 10px și text centrat.
+    </p>
+    <p>Soluție:</p>
+    <!-- <pre> = text preformatat: pastreaza spatiile si randurile noi -->
+    <pre>
+background: yellow;
+border-radius: 10px;
+text-align: center;</pre>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="tinta" =
+         numele clasei CSS; poate fi folosit de mai multe elemente; style = reguli CSS aplicate
+         direct elementului (stil inline): background = proprietate prescurtata pentru fundal
+         (culoare, imagine, repetare, pozitie) (yellow = nume de culoare predefinit); border-radius
+         = rotunjeste colturile elementului (10px: px = pixel, unitate absoluta pentru ecran);
+         text-align = alinierea orizontala a textului (center = centrat) -->
+    <div class="tinta" style="background: yellow; border-radius: 10px; text-align: center">
+      Cutie de test
+    </div>
+  </body>
+</html>

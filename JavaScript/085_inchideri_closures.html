@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- 085 - Inchideri (closures): O closure este o functie care "tine minte" variabilele din domeniul in care a fost creata, chiar dupa ce acel domeniu s-a incheiat. Permite variabile private. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>085 · Inchideri (closures)</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="085_inchideri_closures.js" defer></script>
+  </head>
+  <body>
+    <h1>Inchideri (closures)</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la
+           clic -> apeleaza apasa() -->
+      <button onclick="apasa()">+1</button>
+      <button onclick="reset()">Reset</button>
+      Valoare:
+      <!-- <b> = text ingrosat, fara importanta suplimentara; id="v" = identificator unic al
+           elementului in pagina -->
+      <b id="v">0</b>
+    </p>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

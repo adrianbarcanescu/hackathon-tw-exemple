@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- 081 - Seturi de caractere: Seturi de caractere: ASCII (128 caractere), Windows-1252, ISO-8859-1, UTF-8 (standardul actual). Exemplul afiseaza codul Unicode al caracterelor si reprezentarea lor UTF-8 in octeti. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>081 · Seturi de caractere</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      td,
+      th {
+        /* padding = spatiul dintre continut si bordura (spatiere interioara); 4px: px = pixel,
+           unitate absoluta pentru ecran */
+        padding: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Seturi de caractere</h1>
+
+    <!-- <table> = tabel; border="1" = grosimea bordurii (atribut vechi de prezentare) -->
+    <table border="1">
+      <!-- <tbody> = ?? tag fara explicatie -->
+      <tbody>
+        <!-- <tr> = rand de tabel -->
+        <tr>
+          <!-- <th> = celula de antet dintr-un tabel (ingrosata si centrata) -->
+          <th>Caracter</th>
+          <th>Cod Unicode</th>
+          <th>Octeți UTF-8</th>
+          <th>Entitate</th>
+        </tr>
+        <tr>
+          <!-- <td> = celula de date dintr-un tabel -->
+          <td>A</td>
+          <td>U+41</td>
+          <td>41</td>
+          <td>&amp;#65;</td>
+        </tr>
+        <tr>
+          <td>ă</td>
+          <td>U+103</td>
+          <td>C4 83</td>
+          <td>&amp;#259;</td>
+        </tr>
+        <tr>
+          <td>€</td>
+          <td>U+20AC</td>
+          <td>E2 82 AC</td>
+          <td>&amp;#8364;</td>
+        </tr>
+        <tr>
+          <td>😀</td>
+          <td>U+1F600</td>
+          <td>F0 9F 98 80</td>
+          <td>&amp;#128512;</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

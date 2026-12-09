@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- 146 - Stiluri CSS - jQuery si JavaScript: Modificarea stilurilor. jQuery: $("#demo").css("color","red"), .css("font-size","35px"). JavaScript: element.style.proprietate (cu numele in camelCase), plus classList pentru clase. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>146 · Stiluri CSS - jQuery si JavaScript</title>
+    <!-- <style> = cateva reguli CSS minime, necesare ca exemplul sa fie vizibil -->
+    <style>
+      .evidentiat {
+        /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+           yellow = nume de culoare predefinit */
+        background: yellow;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara); 4px: px = pixel,
+           unitate absoluta pentru ecran */
+        padding: 4px;
+      }
+    </style>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="146_css_jquery.js" defer></script>
+  </head>
+  <body>
+    <h1>Stiluri CSS - jQuery si JavaScript</h1>
+
+    <!-- <p> = paragraf de text; id="demo" = identificator unic al elementului in pagina -->
+    <p id="demo">Stilizează-mă</p>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza culoare() -->
+    <button onclick="culoare()">Culoare</button>
+    <button onclick="marime()">Mărime</button>
+    <button onclick="clasa()">Comută clasa</button>
+    <button onclick="reseteaza()">Resetează</button>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- 014 - Atasarea fundalului: background-attachment: scroll (se misca odata cu pagina) sau fixed (ramane fix). Deruleaza pagina pentru a vedea diferenta. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>014 · Atasarea fundalului</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="014_atasarea_fundalului.css">
+  </head>
+  <body>
+    <h1>Atasarea fundalului</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="fix" =
+         numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="fix">fixed</div>
+    <!-- <p> = paragraf de text; style = reguli CSS aplicate direct elementului (stil inline):
+         height = inaltimea elementului (600px: px = pixel, unitate absoluta pentru ecran) -->
+    <p style="height: 600px">Derulează...</p>
+    <div class="scroll">scroll</div>
+    <p style="height: 600px"></p>
+  </body>
+</html>

@@ -1,0 +1,83 @@
+/* 074 - Formulare CSS: Stilizarea formularelor: latime, padding, borduri, colturi, focus, campuri cu pictograma, textarea, select si butoane. */
+
+/* selectorul "input[type="text"]": input = elementele <input> (camp de introducere date; tipul se
+   alege cu atributul type); [type="text"] = selector de atribut (elementele care au atributul
+   indicat) */
+input[type="text"],
+/* selectorul "input[type="search"]": input = elementele <input> (camp de introducere date; tipul se
+   alege cu atributul type); [type="search"] = selector de atribut (elementele care au atributul
+   indicat) */
+input[type="search"],
+select,
+textarea {
+  /* width = latimea elementului; 100%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 100%;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 12px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 12px 20px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 8px 0;
+  /* box-sizing = cum se calculeaza latimea si inaltimea (border-box include padding si bordura);
+     border-box = latimea include padding-ul si bordura */
+  box-sizing: border-box;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ccc = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border: 2px solid #ccc;
+  /* border-radius = rotunjeste colturile elementului */
+  border-radius: 4px;
+  /* font = proprietate prescurtata pentru stil, grosime, marime si familie de font; inherit = preia
+     valoarea de la elementul parinte */
+  font: inherit;
+}
+/* selectorul "input:focus": input = elementele <input> (camp de introducere date; tipul se alege cu
+   atributul type); :focus = pseudo-clasa: elementul care are focus */
+input:focus,
+/* selectorul "select:focus": select = elementele <select> (lista derulanta de optiuni); :focus =
+   pseudo-clasa: elementul care are focus */
+select:focus,
+/* selectorul "textarea:focus": textarea = elementele <textarea> (camp de text pe mai multe
+   randuri); :focus = pseudo-clasa: elementul care are focus */
+textarea:focus {
+  /* border-color = culoarea bordurii */
+  border-color: #555;
+  /* outline = contur desenat in afara bordurii: grosime, stil, culoare; none = niciunul /
+     dezactivat */
+  outline: none;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie) */
+  background: #f8f8ff;
+}
+textarea {
+  /* height = inaltimea elementului */
+  height: 100px;
+  /* resize = permite utilizatorului sa redimensioneze elementul; vertical = pe verticala */
+  resize: vertical;
+}
+.cauta {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' viewBox='0 0 24 24'%3E%3Ccircle cx='10' cy='10' r='7' fill='none' stroke='gray' stroke-width='2'/%3E%3Cpath d='M15 15l6 6' stroke='gray' stroke-width='2'/%3E%3C/svg%3E")
+    no-repeat 10px center;
+  /* padding-left = spatierea interioara din stanga; !important = regula are prioritate fata de
+     celelalte reguli */
+  padding-left: 40px !important;
+}
+/* selectorul "input[type="submit"]": input = elementele <input> (camp de introducere date; tipul se
+   alege cu atributul type); [type="submit"] = selector de atribut (elementele care au atributul
+   indicat) */
+input[type="submit"] {
+  width: 100%;
+  background: #04aa6d;
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 4px;
+  /* cursor = forma cursorului mouse-ului deasupra elementului; pointer = cursor de tip mana (ca la
+     legaturi) */
+  cursor: pointer;
+}
+/* selectorul "input[type="submit"]:hover": input = elementele <input> (camp de introducere date;
+   tipul se alege cu atributul type); [type="submit"] = selector de atribut (elementele care au
+   atributul indicat); :hover = pseudo-clasa: cand mouse-ul este deasupra elementului */
+input[type="submit"]:hover {
+  background: #45a049;
+}

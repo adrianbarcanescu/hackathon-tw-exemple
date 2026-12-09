@@ -1,0 +1,18 @@
+/* 106 - Schimbarea variabilelor din JavaScript: JavaScript poate citi variabilele cu getComputedStyle(...).getPropertyValue("--x") si le poate modifica cu style.setProperty("--x", valoare). */
+
+/* selectorul ":root": :root = pseudo-clasa: elementul radacina al documentului (<html>) */
+:root {
+  /* --culoare = variabila CSS (proprietate personalizata), citita mai jos cu var(--culoare);
+     #1e90ff = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  --culoare: #1e90ff;
+}
+.cutie {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     var(--nume) = valoarea variabilei CSS */
+  background: var(--culoare);
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 20px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 20px;
+}

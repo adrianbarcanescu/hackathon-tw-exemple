@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- 025 - Tabele HTML: Tabel: <table>, randuri <tr>, celule de date <td>, celule-antet <th>. colspan/rowspan unesc celule; <caption> da titlul tabelului. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>025 · Tabele HTML</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      table {
+        /* border-collapse = bordurile celulelor se unesc intr-una singura (collapse) sau raman
+           separate; collapse = bordurile se unesc */
+        border-collapse: collapse;
+        /* margin-bottom = marginea exterioara de jos; 1rem = 1 x 16px = 16px (rem = relativ la
+           fontul de baza al paginii; 1rem = 16px) */
+        margin-bottom: 1rem;
+      }
+      th,
+      td {
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #999 = culoare
+           in format hexazecimal (#RRGGBB: rosu, verde, albastru); 1px: px = pixel, unitate absoluta
+           pentru ecran; solid = linie continua */
+        border: 1px solid #999;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+        padding: 6px 12px;
+        /* text-align = alinierea orizontala a textului; left = stanga */
+        text-align: left;
+      }
+      th {
+        /* background-color = culoarea de fundal a elementului */
+        background-color: #eee;
+      }
+      /* selectorul "tr:nth-child(even) td": tr = elementele <tr> (rand de tabel); :nth-child(even)
+         = pseudo-clasa: al n-lea copil (ex. odd = impar, even = par); td = elementele <td> (celula
+         de date dintr-un tabel); spatiu intre selectori = descendent (element aflat oriunde in
+         interior) */
+      tr:nth-child(even) td {
+        background-color: #f9f9f9;
+      } /* randuri alternante */
+    </style>
+  </head>
+  <body>
+    <h1>Tabele HTML</h1>
+
+    <!-- <table> = tabel -->
+    <table>
+      <!-- <caption> = titlul (legenda) unui tabel -->
+      <caption>Angajați</caption>
+      <!-- <tr> = rand de tabel -->
+      <tr>
+        <!-- <th> = celula de antet dintr-un tabel (ingrosata si centrata) -->
+        <th>Nume</th>
+        <th>Oraș</th>
+        <th>Vârstă</th>
+      </tr>
+      <tr>
+        <!-- <td> = celula de date dintr-un tabel -->
+        <td>Ana</td>
+        <td>Iași</td>
+        <td>28</td>
+      </tr>
+      <tr>
+        <td>Mihai</td>
+        <td>Cluj</td>
+        <td>34</td>
+      </tr>
+      <!-- colspan: celula ocupa doua coloane -->
+      <tr>
+        <!-- colspan="2" = numarul de coloane pe care se intinde celula -->
+        <td colspan="2">Total angajați</td>
+        <td>2</td>
+      </tr>
+    </table>
+
+    <!-- <h2> = titlu de nivelul 2 -->
+    <h2>rowspan</h2>
+    <table>
+      <tr>
+        <th>Nume</th>
+        <td>Ion</td>
+      </tr>
+      <!-- rowspan: antetul ocupa doua randuri -->
+      <tr>
+        <!-- rowspan="2" = numarul de randuri pe care se intinde celula -->
+        <th rowspan="2">Telefon</th>
+        <td>0711 111 111</td>
+      </tr>
+      <!-- <td> = celula de date dintr-un tabel -->
+      <tr><td>0722 222 222</td></tr>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+/* 139 - Conversie PX in EM: em = px / marimea fontului parintelui (implicit 16px). Tabel de conversie generat automat. */
+
+td,
+th {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 2px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 2px 12px;
+  /* border-bottom = bordura de jos (grosime, stil, culoare); #ddd = culoare in format hexazecimal
+     (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border-bottom: 1px solid #ddd;
+  /* text-align = alinierea orizontala a textului; right = dreapta */
+  text-align: right;
+}

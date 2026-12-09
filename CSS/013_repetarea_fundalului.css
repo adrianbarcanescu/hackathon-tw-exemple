@@ -1,0 +1,30 @@
+/* 013 - Repetarea fundalului: background-repeat: repeat (implicit), repeat-x, repeat-y, no-repeat. background-position stabileste pozitia imaginii. */
+
+div {
+  /* height = inaltimea elementului; 150px: px = pixel, unitate absoluta pentru ecran */
+  height: 150px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ccc = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border: 1px solid #ccc;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 6px 0;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 8px;
+}
+.a {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     url(cale) = adresa unui fisier (imagine, font); repeat-x = imaginea se repeta doar pe
+     orizontala; "../assets/img_tree.png" = text (nume de font, continut sau adresa) */
+  background: url("../assets/img_tree.png") repeat-x;
+  /* background-size = dimensiunea imaginii de fundal */
+  background-size: 40px;
+}
+.b {
+  /* background-image = imaginea de fundal a elementului */
+  background-image: url("../assets/img_tree.png");
+  /* background-repeat = cum se repeta imaginea de fundal; no-repeat = imaginea apare o singura data */
+  background-repeat: no-repeat;
+  /* background-position = pozitia de pornire a imaginii de fundal; right = dreapta; top = sus */
+  background-position: right top;
+  background-size: 70px;
+}

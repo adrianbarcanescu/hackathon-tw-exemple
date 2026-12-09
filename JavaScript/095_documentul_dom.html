@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- 095 - Obiectul document: document este radacina paginii: gaseste elemente (getElementById, querySelectorAll), le creeaza (createElement) si ofera colectii (forms, images, links) si informatii (title, URL). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>095 · Obiectul document</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="095_documentul_dom.js" defer></script>
+  </head>
+  <body>
+    <h1>Obiectul document</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Paragraf 1 cu
+      <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; href="#" = adresa (URL)
+           catre care duce legatura sau resursa -->
+      <a href="#">link</a>
+    </p>
+    <p>
+      Paragraf 2
+      <!-- <img> = imagine (tag fara inchidere); src="../assets/img_smallflower.jpg" = adresa
+           (calea) fisierului folosit; width="30" = latimea, in pixeli; alt = text alternativ,
+           afisat daca imaginea nu se incarca si citit de cititoarele de ecran -->
+      <img src="../assets/img_smallflower.jpg" width="30" alt="">
+    </p>
+    <!-- <form> = formular care colecteaza date de la utilizator; <input> = camp de introducere
+         date; tipul se alege cu atributul type; name="x" = numele campului, trimis impreuna cu
+         valoarea -->
+    <form><input name="x"></form>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

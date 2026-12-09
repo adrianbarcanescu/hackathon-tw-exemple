@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- 079 - Referinta DOM audio si video: Obiectele audio/video au metode (play, pause, load), proprietati (currentTime, duration, volume, muted, playbackRate, paused) si evenimente (play, pause, timeupdate, ended). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>079 · Referinta DOM audio si video</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="079_referinta_dom_audio_video.js" defer></script>
+  </head>
+  <body>
+    <h1>Referinta DOM audio si video</h1>
+
+    <!-- <video> = reda un fisier video in pagina; id="v" = identificator unic al elementului in
+         pagina; width="320" = latimea, in pixeli; src="../assets/mov_bbb.mp4" = adresa (calea)
+         fisierului folosit; muted = porneste fara sunet -->
+    <video id="v" width="320" src="../assets/mov_bbb.mp4" muted></video>
+    <!-- <br> = trecere fortata la randul urmator (tag fara inchidere) -->
+    <br>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza play() -->
+    <button onclick="v.play()">Play</button>
+    <button onclick="v.pause()">Pauză</button>
+    <button onclick="v.currentTime = 0">Început</button>
+    <button onclick="v.playbackRate = v.playbackRate === 1 ? 2 : 1">Viteză 1x/2x</button>
+    <button onclick="v.muted = !v.muted">Sunet on/off</button>
+    <!-- <p> = paragraf de text -->
+    <p id="info"></p>
+  </body>
+</html>

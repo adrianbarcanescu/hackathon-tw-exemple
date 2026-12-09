@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- 126 - Introducere in Sass: Sass este un preprocesor: scrii SCSS (variabile $, imbricare, mixin-uri, @extend), iar compilatorul (ex. comanda: sass stil.scss stil.css) produce CSS obisnuit. Mai jos: sursa SCSS (doar afisata) si CSS-ul compilat din ea, aplicat pe pagina. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>126 · Introducere in Sass</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="126_sass.css">
+  </head>
+  <body>
+    <h1>Introducere in Sass</h1>
+
+    <!-- <nav> = grup de legaturi de navigare; class="meniu" = numele clasei CSS; poate fi folosit
+         de mai multe elemente -->
+    <nav class="meniu">
+      <!-- <ul> = lista neordonata (cu buline) -->
+      <ul>
+        <!-- <li> = element (rand) al unei liste; <a> = legatura (link) catre alta pagina, fisier
+             sau sectiune; href="#" = adresa (URL) catre care duce legatura sau resursa -->
+        <li><a href="#">Acasă</a></li>
+        <li><a href="#">Despre</a></li>
+      </ul>
+    </nav>
+    <!-- <button> = buton pe care utilizatorul poate da clic -->
+    <button class="btn">Buton</button>
+    <button class="btn-alert">Alertă</button>
+    <!-- <h2> = titlu de nivelul 2 -->
+    <h2>Sursa SCSS</h2>
+    <!-- <pre> = text preformatat: pastreaza spatiile si randurile noi; <code> = fragment de cod de
+         calculator (font monospatiat) -->
+    <pre><code>$culoare: #04aa6d;          // variabilă
+  @mixin rotunjit($r) {       // mixin cu parametru
+    border-radius: $r;
+  }
+  .meniu {                    // imbricare
+    ul { list-style: none; padding: 0; display: flex; }
+    a  { color: $culoare; padding: 8px; }
+  }
+  .btn { background: $culoare; color: white; @include rotunjit(6px); }
+  .btn-alert { @extend .btn; background: red; }</code></pre>
+  </body>
+</html>

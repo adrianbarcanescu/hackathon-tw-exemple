@@ -1,0 +1,45 @@
+/* 047 - Legaturi CSS: Starile linkului: a:link, a:visited, a:hover, a:active (in aceasta ordine). Linkurile pot fi stilizate si ca butoane. */
+
+/* selectorul "a:link": a = elementele <a> (legatura (link) catre alta pagina, fisier sau sectiune);
+   :link = pseudo-clasa: legatura nevizitata */
+a:link {
+  /* color = culoarea textului; red = nume de culoare predefinit */
+  color: red;
+}
+/* selectorul "a:visited": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+   sectiune); :visited = pseudo-clasa: legatura vizitata */
+a:visited {
+  color: green;
+}
+/* selectorul "a:hover": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+   sectiune); :hover = pseudo-clasa: cand mouse-ul este deasupra elementului */
+a:hover {
+  color: hotpink;
+  /* text-decoration = decorarea textului (subliniere, taiere, linie deasupra); underline = linie
+     sub text */
+  text-decoration: underline;
+}
+/* selectorul "a:active": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+   sectiune); :active = pseudo-clasa: in momentul clicului */
+a:active {
+  color: blue;
+}
+
+a.buton {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     #04aa6d = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #04aa6d;
+  color: white;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 12px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 12px 24px;
+  text-decoration: none;
+  /* border-radius = rotunjeste colturile elementului */
+  border-radius: 4px;
+}
+/* selectorul "a.buton:hover": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+   sectiune); .buton = elementele cu class="buton"; :hover = pseudo-clasa: cand mouse-ul este
+   deasupra elementului */
+a.buton:hover {
+  background: #037a4e;
+}

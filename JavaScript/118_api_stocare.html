@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- 118 - API de stocare: localStorage (permanent) si sessionStorage (pana la inchiderea tab-ului): setItem, getItem, removeItem, clear, key, length. Obiectele se salveaza ca JSON. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>118 · API de stocare</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="118_api_stocare.js" defer></script>
+  </head>
+  <body>
+    <h1>API de stocare</h1>
+
+    <!-- <input> = camp de introducere date; tipul se alege cu atributul type; id="s" =
+         identificator unic al elementului in pagina; value="Invat Web Storage" = valoarea
+         elementului -->
+    <input id="s" value="Învăț Web Storage">
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza salveaza() -->
+    <button onclick="salveaza()">Adaugă</button>
+    <button onclick="goleste()">Golește</button>
+    <!-- <ul> = lista neordonata (cu buline) -->
+    <ul id="lista"></ul>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

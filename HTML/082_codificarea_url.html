@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- 082 - Codificarea URL: URL-urile pot contine doar caractere ASCII; restul se codifica: % + valoare hex (spatiu -> %20 sau +). encodeURIComponent / decodeURIComponent fac conversia in JavaScript. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>082 · Codificarea URL</title>
+  </head>
+  <body>
+    <h1>Codificarea URL</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Text:
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>Bună ziua &amp; salut!</code>
+    </p>
+    <p>
+      Codificat:
+      <code>Bun%C4%83%20ziua%20%26%20salut!</code>
+    </p>
+    <p>
+      Decodificat:
+      <code>Bună ziua &amp; salut!</code>
+    </p>
+  </body>
+</html>

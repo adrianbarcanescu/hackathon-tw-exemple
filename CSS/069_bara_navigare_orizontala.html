@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- 069 - Bara de navigare orizontala: Meniu orizontal: linkuri in linie (Flexbox), link activ, link aliniat la dreapta, bara fixa (sticky) la derulare. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>069 · Bara de navigare orizontala</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="069_bara_navigare_orizontala.css">
+  </head>
+  <body>
+    <h1>Bara de navigare orizontala</h1>
+
+    <!-- <ul> = lista neordonata (cu buline); class="meniu" = numele clasei CSS; poate fi folosit de
+         mai multe elemente -->
+    <ul class="meniu">
+      <!-- <li> = element (rand) al unei liste; <a> = legatura (link) catre alta pagina, fisier sau
+           sectiune; href="#" = adresa (URL) catre care duce legatura sau resursa -->
+      <li><a class="activ" href="#">Acasă</a></li>
+      <li><a href="#">Știri</a></li>
+      <li><a href="#">Contact</a></li>
+      <li class="dreapta"><a href="#">Despre</a></li>
+    </ul>
+    <!-- <p> = paragraf de text; style = reguli CSS aplicate direct elementului (stil inline):
+         height = inaltimea elementului (1000px: px = pixel, unitate absoluta pentru ecran) -->
+    <p style="height: 1000px">Derulează: bara rămâne sus (position: sticky).</p>
+  </body>
+</html>

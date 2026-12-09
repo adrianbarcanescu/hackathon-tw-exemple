@@ -1,0 +1,18 @@
+/* 020 - Proprietatea prescurtata border: border: latime stil culoare; (stilul este obligatoriu). Exista si forme pe latura: border-left, border-bottom etc. */
+
+p {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 8px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 8px;
+}
+.a {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie
+     continua; red = nume de culoare predefinit */
+  border: 5px solid red;
+}
+.b {
+  /* border-left = bordura din stanga (grosime, stil, culoare) */
+  border-left: 6px solid red;
+  /* background-color = culoarea de fundal a elementului */
+  background-color: lightgrey;
+}

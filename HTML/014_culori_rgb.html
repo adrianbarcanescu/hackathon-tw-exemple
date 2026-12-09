@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- 014 - Culori RGB si RGBA: rgb(rosu, verde, albastru): fiecare valoare 0-255. rgba(..., alfa): alfa = opacitatea, de la 0.0 (transparent) la 1.0 (opac). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>014 · Culori RGB si RGBA</title>
+  </head>
+  <body>
+    <h1>Culori RGB si RGBA</h1>
+
+    <!-- <p> = paragraf de text; style = reguli CSS aplicate direct elementului (stil inline):
+         background-color = culoarea de fundal a elementului (rgb(rosu, verde, albastru) = culoare
+         din componente 0-255) -->
+    <p style="background-color: rgb(255, 0, 0)">rgb(255, 0, 0) – roșu</p>
+    <p style="background-color: rgb(0, 255, 0)">rgb(0, 255, 0) – verde</p>
+    <!-- color = culoarea textului (white = nume de culoare predefinit) -->
+    <p style="background-color: rgb(0, 0, 255); color: white">rgb(0, 0, 255) – albastru</p>
+
+    <!-- Valori egale pentru R, G, B = nuante de gri -->
+    <p style="background-color: rgb(60, 60, 60); color: white">rgb(60, 60, 60)</p>
+
+    <!-- Aceeasi culoare cu alfa diferit -->
+    <p style="background-color: rgba(255, 99, 71, 0.2)">alfa 0.2</p>
+    <p style="background-color: rgba(255, 99, 71, 0.6)">alfa 0.6</p>
+    <p style="background-color: rgba(255, 99, 71, 1)">alfa 1</p>
+  </body>
+</html>

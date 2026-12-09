@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- 138 - Referinta unitati: Referinta unitatilor: aceeasi valoare numerica (5) in unitati diferite si latimea rezultata in pixeli. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>138 · Referinta unitati</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="138_referinta_unitati.css">
+  </head>
+  <body>
+    <h1>Referinta unitati</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare -->
+    <div>
+      <!-- class="rand" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+      <div class="rand">
+        <!-- style = reguli CSS aplicate direct elementului (stil inline): width = latimea
+             elementului (5px: px = pixel, unitate absoluta pentru ecran) -->
+        <div class="bara" style="width: 5px"></div>
+        <!-- <span> = container generic inline, pentru o portiune de text -->
+        <span>5px</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5pt"></div>
+        <span>5pt ≈ 6.67px</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5pc"></div>
+        <span>5pc = 80px</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5mm"></div>
+        <span>5mm ≈ 18.9px</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5cm"></div>
+        <span>5cm ≈ 189px</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5em"></div>
+        <span>5em = 5 × mărimea fontului</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5rem"></div>
+        <span>5rem = 80px</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5ch"></div>
+        <span>5ch = 5 × lățimea cifrei 0</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5ex"></div>
+        <span>5ex = 5 × înălțimea literei x</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5vw"></div>
+        <span>5vw = 5% din lățimea ferestrei</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5vmin"></div>
+        <span>5vmin = 5% din latura mică a ferestrei</span>
+      </div>
+      <div class="rand">
+        <div class="bara" style="width: 5%"></div>
+        <span>5% din lățimea părintelui</span>
+      </div>
+    </div>
+  </body>
+</html>

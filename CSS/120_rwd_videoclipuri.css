@@ -1,0 +1,21 @@
+/* 120 - Design responsiv - videoclipuri: Video responsive: width: 100% (sau max-width: 100%) si height: auto. Pentru iframe-uri (ex. YouTube) se foloseste width: 100% si o inaltime fixa. */
+
+video {
+  /* max-width = latimea maxima a elementului; 100%: % = procent (din dimensiunea parintelui sau din
+     valoarea maxima, dupa proprietate) */
+  max-width: 100%;
+  /* height = inaltimea elementului; auto = valoare calculata automat de browser */
+  height: auto;
+}
+/* selectorul ".iframe iframe": .iframe = elementele cu class="iframe"; iframe = elementele <iframe>
+   (cadru inline: afiseaza o alta pagina in interiorul paginii curente); spatiu intre selectori =
+   descendent (element aflat oriunde in interior) */
+.iframe iframe {
+  /* width = latimea elementului */
+  width: 100%;
+  height: 300px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ccc = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); 1px: px = pixel, unitate absoluta pentru
+     ecran; solid = linie continua */
+  border: 1px solid #ccc;
+}

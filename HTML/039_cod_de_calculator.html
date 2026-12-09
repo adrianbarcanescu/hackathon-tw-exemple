@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- 039 - Elemente pentru cod de calculator: Elemente pentru cod: <code> (cod), <kbd> (tastatura), <samp> (iesire program), <var> (variabila), <pre> (text preformatat). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>039 · Elemente pentru cod de calculator</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      kbd {
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #999 = culoare
+           in format hexazecimal (#RRGGBB: rosu, verde, albastru); 1px: px = pixel, unitate absoluta
+           pentru ecran; solid = linie continua */
+        border: 1px solid #999;
+        /* border-radius = rotunjeste colturile elementului */
+        border-radius: 3px;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+        padding: 0 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Elemente pentru cod de calculator</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Salvează cu
+      <!-- <kbd> = tasta sau combinatie de taste -->
+      <kbd>Ctrl</kbd>
+      +
+      <kbd>S</kbd>
+      .
+    </p>
+    <p>
+      Mesaj:
+      <!-- <samp> = iesire (rezultat) afisata de un program -->
+      <samp>Fișier negăsit.</samp>
+    </p>
+    <p>
+      Aria:
+      <!-- <var> = variabila matematica sau de program -->
+      <var>A</var>
+      =
+      <var>l</var>
+      ×
+      <var>h</var>
+    </p>
+    <!-- <pre> = text preformatat: pastreaza spatiile si randurile noi; <code> = fragment de cod de
+         calculator (font monospatiat) -->
+    <pre><code>x = 5;
+  y = 6;
+  z = x + y;</code></pre>
+  </body>
+</html>

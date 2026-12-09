@@ -1,0 +1,39 @@
+/* 109 - Interogari media: @media tip and (conditie) { reguli } aplica stiluri doar cand conditia este adevarata (latime, orientare, print, prefers-color-scheme etc.). */
+
+body {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); pink
+     = nume de culoare predefinit */
+  background: pink;
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media screen and (min-width: 480px) {
+  body {
+    background: lightgreen;
+  }
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media screen and (min-width: 800px) {
+  body {
+    background: lightblue;
+  }
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media (orientation: landscape) {
+  .info {
+    /* font-weight = grosimea fontului (normal, bold); bold = text ingrosat */
+    font-weight: bold;
+  }
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media print {
+  body {
+    background: white;
+  }
+  /* selectorul ".info::after": .info = elementele cu class="info"; ::after = pseudo-element care
+     insereaza continut dupa continutul elementului */
+  .info::after {
+    /* content = continutul inserat de pseudo-elementele ::before si ::after; " (versiune tiparita)"
+       = text (nume de font, continut sau adresa) */
+    content: " (versiune tipărită)";
+  }
+}

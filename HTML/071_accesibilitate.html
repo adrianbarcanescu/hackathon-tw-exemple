@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!-- 071 - Accesibilitate HTML: Accesibilitate: HTML semantic, text alternativ, etichete pentru campuri, limba paginii, titluri ordonate, linkuri descriptive, contrast suficient si navigare din tastatura. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>071 · Accesibilitate HTML</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      .sari {
+        /* position = metoda de pozitionare (static, relative, absolute, fixed, sticky); absolute =
+           pozitionat fata de cel mai apropiat stramos pozitionat */
+        position: absolute;
+        /* left = distanta fata de marginea din stanga (pentru elemente pozitionate); -999px: px =
+           pixel, unitate absoluta pentru ecran */
+        left: -999px;
+      }
+      /* selectorul ".sari:focus": .sari = elementele cu class="sari"; :focus = pseudo-clasa:
+         elementul care are focus */
+      .sari:focus {
+        left: 8px;
+        /* top = distanta fata de marginea de sus (pentru elemente pozitionate) */
+        top: 8px;
+        /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+           #ff0 = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+        background: #ff0;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+        padding: 4px;
+      } /* apare la Tab */
+      /* selectorul ":focus": :focus = pseudo-clasa: elementul care are focus */
+      :focus {
+        /* outline = contur desenat in afara bordurii: grosime, stil, culoare; solid = linie
+           continua */
+        outline: 3px solid #1a73e8;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Accesibilitate HTML</h1>
+
+    <!-- Link pentru sarirea navigarii (vizibil la focus cu Tab) -->
+    <a class="sari" href="#continut">Sari la conținut</a>
+    <!-- <nav> = grup de legaturi de navigare -->
+    <nav>
+      <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; href="#" = adresa (URL)
+           catre care duce legatura sau resursa -->
+      <a href="#">Acasă</a>
+      |
+      <a href="#">Despre</a>
+    </nav>
+
+    <!-- <main> = continutul principal, unic, al paginii; id="continut" = identificator unic al
+         elementului in pagina -->
+    <main id="continut">
+      <!-- <h1> = titlu de nivelul 1 (cel mai important) -->
+      <h1>Pagină accesibilă</h1>
+      <!-- alt descrie imaginea pentru cititoarele de ecran -->
+      <img src="../assets/pic_trulli.jpg" alt="Case trulli cu acoperiș conic, în Italia" width="250">
+
+      <!-- label legat de camp prin for/id -->
+      <form>
+        <!-- <label> = eticheta pentru un camp de formular; for="email" = id-ul campului caruia ii
+             apartine eticheta -->
+        <label for="email">Adresa de email</label>
+        <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="email" =
+             tipul elementului sau al campului -> camp pentru adresa de e-mail (validata automat);
+             autocomplete="email" = activeaza sau dezactiveaza completarea automata -->
+        <input type="email" id="email" autocomplete="email">
+        <!-- <button> = buton pe care utilizatorul poate da clic -->
+        <button type="submit">Abonează-te</button>
+      </form>
+
+      <!-- Link descriptiv, nu "clic aici" -->
+      <p>
+        Citește
+        <a href="https://www.w3.org/WAI/">ghidul W3C pentru accesibilitate</a>
+        .
+      </p>
+    </main>
+  </body>
+</html>

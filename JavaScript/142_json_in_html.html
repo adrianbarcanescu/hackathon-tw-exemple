@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- 142 - JSON in HTML: Generarea de HTML din date JSON: tabele si liste derulante construite dinamic. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>142 · JSON in HTML</title>
+    <!-- <style> = cateva reguli CSS minime, necesare ca exemplul sa fie vizibil -->
+    <style>
+      table {
+        /* border-collapse = bordurile celulelor se unesc intr-una singura (collapse) sau raman
+           separate; collapse = bordurile se unesc */
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ccc = culoare
+           in format hexazecimal (#RRGGBB: rosu, verde, albastru); 1px: px = pixel, unitate absoluta
+           pentru ecran; solid = linie continua */
+        border: 1px solid #ccc;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+        padding: 4px 10px;
+      }
+    </style>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="142_json_in_html.js" defer></script>
+  </head>
+  <body>
+    <h1>JSON in HTML</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; id="tabel" =
+         identificator unic al elementului in pagina -->
+    <div id="tabel"></div>
+    <!-- <p> = paragraf de text -->
+    <p>
+      Listă derulantă:
+      <!-- <select> = lista derulanta de optiuni -->
+      <select id="select"></select>
+    </p>
+  </body>
+</html>

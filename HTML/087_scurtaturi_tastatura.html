@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- 087 - Scurtaturi de tastatura: Scurtaturi de tastatura: browserul are propriile scurtaturi (Ctrl+C, Ctrl+V, Ctrl+Z...). O pagina poate defini scurtaturi cu accesskey sau cu evenimentul keydown. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>087 · Scurtaturi de tastatura</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      kbd {
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #999 = culoare
+           in format hexazecimal (#RRGGBB: rosu, verde, albastru); 1px: px = pixel, unitate absoluta
+           pentru ecran; solid = linie continua */
+        border: 1px solid #999;
+        /* border-radius = rotunjeste colturile elementului */
+        border-radius: 3px;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+        padding: 0 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Scurtaturi de tastatura</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Scurtături uzuale:
+      <!-- <kbd> = tasta sau combinatie de taste -->
+      <kbd>Ctrl</kbd>
+      +
+      <kbd>C</kbd>
+      copiază,
+      <kbd>Ctrl</kbd>
+      +
+      <kbd>V</kbd>
+      lipește,
+      <kbd>Ctrl</kbd>
+      +
+      <kbd>Z</kbd>
+      anulează,
+      <kbd>Esc</kbd>
+      închide.
+    </p>
+  </body>
+</html>

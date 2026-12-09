@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- 063 - Stocare web: localStorage pastreaza date fara data de expirare; sessionStorage pana la inchiderea tab-ului. Metode: setItem(cheie, valoare), getItem(cheie), removeItem(cheie). Valorile sunt siruri. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>063 · Stocare web</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="063_stocare_web.js" defer></script>
+  </head>
+  <body>
+    <h1>Stocare web</h1>
+
+    <!-- <p> = paragraf de text; <button> = buton pe care utilizatorul poate da clic; onclick = cod
+         JavaScript rulat la clic -> apeleaza numara() -->
+    <p><button onclick="numara()">Apasă-mă</button></p>
+    <!-- id="local" = identificator unic al elementului in pagina -->
+    <p id="local"></p>
+    <p id="sesiune"></p>
+    <button
+      onclick="
+        localStorage.removeItem('clicuri');
+        afiseaza();
+      "
+    >
+      Resetează localStorage
+    </button>
+  </body>
+</html>

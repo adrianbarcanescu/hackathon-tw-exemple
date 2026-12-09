@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- 128 - Exemplu AJAX cu ASP: Acelasi exemplu de sugestii, cu un server ASP (gethint.asp). Clientul JavaScript este identic: doar adresa cererii difera. Aici cererea catre gethint.asp esueaza fara server, deci se foloseste o lista locala. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>128 · Exemplu AJAX cu ASP</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="128_exemplu_asp.js" defer></script>
+  </head>
+  <body>
+    <h1>Exemplu AJAX cu ASP</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Scrie un prenume:
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; onkeyup = cod rulat
+           cand se elibereaza o tasta -> apeleaza arataSugestii() -->
+      <input onkeyup="arataSugestii(this.value)">
+    </p>
+    <p>
+      Sugestii:
+      <!-- <span> = container generic inline, pentru o portiune de text; id="sugestii" =
+           identificator unic al elementului in pagina -->
+      <span id="sugestii"></span>
+    </p>
+  </body>
+</html>

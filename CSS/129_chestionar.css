@@ -1,0 +1,6 @@
+/* 129 - Chestionar CSS: Test-grila scurt despre CSS; corectarea se face cu JavaScript, iar rezultatul coloreaza raspunsurile. */
+
+fieldset {
+  /* margin-bottom = marginea exterioara de jos; 8px: px = pixel, unitate absoluta pentru ecran */
+  margin-bottom: 8px;
+}

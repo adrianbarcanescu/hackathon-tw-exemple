@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- 070 - Meniuri derulante: Meniul derulant: continutul este ascuns (display: none) si apare la :hover pe container. Containerul are position: relative, iar continutul position: absolute. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>070 · Meniuri derulante</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="070_meniuri_derulante.css">
+  </head>
+  <body>
+    <h1>Meniuri derulante</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare;
+         class="dropdown" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="dropdown">
+      <!-- <button> = buton pe care utilizatorul poate da clic -->
+      <button class="btn">Meniu ▾</button>
+      <div class="continut">
+        <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; href="#" = adresa (URL)
+             catre care duce legatura sau resursa -->
+        <a href="#">Link 1</a>
+        <a href="#">Link 2</a>
+        <a href="#">Link 3</a>
+      </div>
+    </div>
+  </body>
+</html>

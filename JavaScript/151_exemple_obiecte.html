@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- 151 - Exemple cu obiecte: Fiecare element HTML este un obiect DOM cu proprietati si metode proprii: anchor (href), button (disabled), image (width), video (play/pause), table (rows, insertRow). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>151 · Exemple cu obiecte</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="151_exemple_obiecte.js" defer></script>
+  </head>
+  <body>
+    <h1>Exemple cu obiecte</h1>
+
+    <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; id="a" = identificator unic
+         al elementului in pagina; href="001_tutorial_javascript.html" = adresa (URL) catre care
+         duce legatura sau resursa -->
+    <a id="a" href="001_tutorial_javascript.html">Link</a>
+    <!-- <img> = imagine (tag fara inchidere); src="../assets/img_smallflower.jpg" = adresa (calea)
+         fisierului folosit; width="60" = latimea, in pixeli; alt="floare" = text alternativ, afisat
+         daca imaginea nu se incarca si citit de cititoarele de ecran -->
+    <img id="img" src="../assets/img_smallflower.jpg" width="60" alt="floare">
+    <!-- <table> = tabel; border="1" = grosimea bordurii (atribut vechi de prezentare) -->
+    <table id="t" border="1">
+      <!-- <tr> = rand de tabel; <td> = celula de date dintr-un tabel -->
+      <tr><td>Rând 1</td></tr>
+    </table>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza adaugaRand() -->
+    <button onclick="adaugaRand()">Adaugă rând</button>
+    <!-- <p> = paragraf de text -->
+    <p>
+      <!-- <video> = reda un fisier video in pagina; muted = porneste fara sunet; <source> = sursa
+           alternativa pentru <video>, <audio> sau <picture>; type="video/mp4" = tipul elementului
+           sau al campului -> fisier video MP4 -->
+      <video id="v" width="240" muted><source src="../assets/mov_bbb.mp4" type="video/mp4"></video>
+      <!-- <br> = trecere fortata la randul urmator (tag fara inchidere) -->
+      <br>
+      <button onclick="joaca()">play()/pause()</button>
+    </p>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

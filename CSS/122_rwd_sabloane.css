@@ -1,0 +1,69 @@
+/* 122 - Design responsiv - sabloane: Sablon responsive complet: antet, meniu, continut cu carduri, subsol - doar CSS (Grid + media queries). */
+
+body {
+  /* max-width = latimea maxima a elementului; 1100px: px = pixel, unitate absoluta pentru ecran */
+  max-width: 1100px;
+}
+header {
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+}
+nav {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+  /* justify-content = aliniaza elementele pe axa principala a containerului */
+  justify-content: center;
+  /* gap = spatiul dintre randuri si coloane (flex/grid) */
+  gap: 20px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); #333
+     = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #333;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 10px;
+}
+/* selectorul "nav a": nav = elementele <nav> (grup de legaturi de navigare); a = elementele <a>
+   (legatura (link) catre alta pagina, fisier sau sectiune); spatiu intre selectori = descendent
+   (element aflat oriunde in interior) */
+nav a {
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+  /* text-decoration = decorarea textului (subliniere, taiere, linie deasupra); none = niciunul /
+     dezactivat */
+  text-decoration: none;
+}
+.grila {
+  display: grid;
+  /* grid-template-columns = numarul si latimea coloanelor grilei; repeat(n, dim) = repeta definitia
+     coloanelor de n ori (grid); minmax(min, max) = dimensiune intre minim si maxim (grid); 1fr: fr
+     = fractiune din spatiul liber al grilei */
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 16px 0;
+}
+article {
+  /* box-shadow = umbra elementului: deplasare x, deplasare y, estompare, culoare; rgba(rosu, verde,
+     albastru, alfa) = culoare RGB cu transparenta (alfa 0-1) */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+/* selectorul "article img": article = elementele <article> (continut independent, care are sens si
+   singur (articol, postare)); img = elementele <img> (imagine (tag fara inchidere)); spatiu intre
+   selectori = descendent (element aflat oriunde in interior) */
+article img {
+  /* width = latimea elementului; 100%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 100%;
+  display: block;
+}
+/* selectorul "article h3": article = elementele <article> (continut independent, care are sens si
+   singur (articol, postare)); h3 = elementele <h3> (titlu de nivelul 3); spatiu intre selectori =
+   descendent (element aflat oriunde in interior) */
+article h3 {
+  padding: 0 10px;
+}
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #eee;
+}

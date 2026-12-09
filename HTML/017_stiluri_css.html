@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- 017 - Stiluri HTML - CSS: CSS se poate adauga in trei moduri: inline (atributul style), intern (<style> in <head>), extern (<link> spre fisier .css). Aici folosim stilul intern; regulile se aplica tuturor elementelor potrivite. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>017 · Stiluri HTML - CSS</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      /* Selector de element: se aplica tuturor <h1> */
+      h1 {
+        /* color = culoarea textului; blue = nume de culoare predefinit */
+        color: blue;
+        /* font-family = familia de fonturi (prima disponibila este folosita); verdana = numele unui
+           font */
+        font-family: verdana;
+      }
+      p {
+        color: red;
+        /* font-size = marimea textului; 120%: % = procent (din dimensiunea parintelui sau din
+           valoarea maxima, dupa proprietate) */
+        font-size: 120%;
+      }
+      /* Selector de clasa */
+      .nota {
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 2px: px = pixel,
+           unitate absoluta pentru ecran; solid = linie continua */
+        border: 2px solid powderblue;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+        padding: 10px;
+        /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+        margin: 20px 0;
+      }
+
+      /* Varianta externa: <link rel="stylesheet" href="styles.css"> in <head> */
+    </style>
+  </head>
+  <body>
+    <h1>Stiluri HTML - CSS</h1>
+
+    <!-- <h1> = titlu de nivelul 1 (cel mai important) -->
+    <h1>Titlu stilizat din &lt;style&gt;</h1>
+    <!-- <p> = paragraf de text -->
+    <p>Paragraf stilizat intern.</p>
+    <!-- class="nota" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <p class="nota">Paragraf cu clasă.</p>
+
+    <!-- Stilul inline are prioritate fata de cel intern -->
+    <p style="color: green">Inline: verde, chiar dacă regula p spune altceva.</p>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- 055 - SVG HTML: SVG (Scalable Vector Graphics) descrie grafica vectoriala direct in HTML. Nu pierde calitatea la marire; elementele (circle, rect, polygon, text) pot fi stilizate cu CSS. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>055 · SVG HTML</title>
+  </head>
+  <body>
+    <h1>SVG HTML</h1>
+
+    <!-- <svg> = container pentru grafica vectoriala (Scalable Vector Graphics); width="420" =
+         latimea, in pixeli; height="200" = inaltimea, in pixeli; role="img" = rolul elementului
+         pentru tehnologiile de asistare -> elementul este tratat ca o imagine -->
+    <svg width="420" height="200" role="img">
+      <!-- Gradient definit in <defs> si folosit prin url(#id) -->
+      <defs>
+        <!-- <linearGradient> = degrade liniar definit in SVG; id="grad" = identificator unic al
+             elementului in pagina -->
+        <linearGradient id="grad">
+          <!-- <stop> = punct de culoare intr-un degrade SVG; offset="0%" = pozitia opririi de
+               culoare in degrade (SVG); stop-color="orange" = culoarea opririi din degrade (SVG) -->
+          <stop offset="0%" stop-color="orange">
+          <stop offset="100%" stop-color="red">
+        </linearGradient>
+      </defs>
+      <!-- Cerc: cx, cy = centrul, r = raza -->
+      <circle cx="60" cy="60" r="40" stroke="green" stroke-width="4" fill="yellow">
+      <!-- Dreptunghi cu colturi rotunjite -->
+      <rect x="120" y="20" rx="15" ry="15" width="140" height="80" fill="red" opacity="0.6">
+      <!-- Stea (poligon) -->
+      <polygon
+        points="340,10 360,70 410,70 370,105 385,165 340,130 295,165 310,105 270,70 320,70"
+        fill="lime"
+        stroke="purple"
+        stroke-width="3">
+      <!-- <ellipse> = elipsa desenata in SVG; cx="160" = coordonata x a centrului (SVG); cy="160" =
+           coordonata y a centrului (SVG); rx="120" = raza orizontala (SVG); ry="30" = raza
+           verticala (SVG); fill="url(#grad)" = culoarea de umplere (SVG) -->
+      <ellipse cx="160" cy="160" rx="120" ry="30" fill="url(#grad)">
+      <!-- <text> = text desenat in SVG; x="135" = coordonata x (SVG); y="167" = coordonata y (SVG);
+           font-size="20" = marimea fontului (SVG) -->
+      <text x="135" y="167" fill="white" font-size="20">SVG</text>
+    </svg>
+  </body>
+</html>

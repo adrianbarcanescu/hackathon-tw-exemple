@@ -1,0 +1,44 @@
+/* 051 - Alinierea in tabel: text-align aliniaza orizontal continutul celulelor; vertical-align (top, middle, bottom) vertical. */
+
+table,
+th,
+td {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 1px: px = pixel,
+     unitate absoluta pentru ecran; solid = linie continua */
+  border: 1px solid;
+  /* border-collapse = bordurile celulelor se unesc intr-una singura (collapse) sau raman separate;
+     collapse = bordurile se unesc */
+  border-collapse: collapse;
+}
+table {
+  /* width = latimea elementului; 100%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 100%;
+}
+td {
+  /* height = inaltimea elementului */
+  height: 80px;
+}
+/* selectorul "th:nth-child(1)": th = elementele <th> (celula de antet dintr-un tabel (ingrosata si
+   centrata)); :nth-child(1) = pseudo-clasa: al n-lea copil (ex. odd = impar, even = par) */
+th:nth-child(1) {
+  /* text-align = alinierea orizontala a textului; left = stanga */
+  text-align: left;
+}
+/* selectorul "th:nth-child(3)": th = elementele <th> (celula de antet dintr-un tabel (ingrosata si
+   centrata)); :nth-child(3) = pseudo-clasa: al n-lea copil (ex. odd = impar, even = par) */
+th:nth-child(3) {
+  text-align: right;
+}
+.st {
+  /* vertical-align = alinierea verticala (in linie sau in celula de tabel); top = sus */
+  vertical-align: top;
+}
+.ce {
+  vertical-align: middle;
+  text-align: center;
+}
+.dr {
+  vertical-align: bottom;
+  text-align: right;
+}

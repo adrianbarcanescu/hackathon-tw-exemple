@@ -1,0 +1,15 @@
+/* 078 - Specificitate CSS: Specificitatea decide ce regula castiga: inline (1000) > id (100) > clasa/atribut/pseudo-clasa (10) > element (1). La egalitate castiga regula scrisa ultima. */
+
+p {
+  /* color = culoarea textului; green = nume de culoare predefinit */
+  color: green;
+} /* 0-0-1 */
+.test {
+  color: blue;
+} /* 0-1-0 */
+#demo {
+  color: red;
+} /* 1-0-0 -> castiga */
+p.test {
+  color: orange;
+} /* 0-1-1 */

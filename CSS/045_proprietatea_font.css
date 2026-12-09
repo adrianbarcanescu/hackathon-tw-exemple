@@ -1,0 +1,18 @@
+/* 045 - Proprietatea font: Forma scurta font: style variant weight size/line-height family; size si family sunt obligatorii. */
+
+.a {
+  /* font = proprietate prescurtata pentru stil, grosime, marime si familie de font */
+  font:
+    /* selectorul "20px Arial": px = ?? selector; Arial = ?? selector; spatiu intre selectori =
+       descendent (element aflat oriunde in interior) */
+    20px Arial,
+    sans-serif;
+}
+.b {
+  font:
+    /* selectorul "italic small-caps bold 12px/30px Georgia": italic = ?? selector; small-caps = ??
+       selector; bold = ?? selector; px = ?? selector; px = ?? selector; Georgia = ?? selector;
+       spatiu intre selectori = descendent (element aflat oriunde in interior) */
+    italic small-caps bold 12px/30px Georgia,
+    serif;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- 049 - Atributele formularului: Atributele lui <form>: action (destinatia), method (get/post), target (_self/_blank), autocomplete (on/off), novalidate (fara validare HTML). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>049 · Atributele formularului</title>
+  </head>
+  <body>
+    <h1>Atributele formularului</h1>
+
+    <!-- method="get": datele apar in URL; post le trimite in corpul cererii -->
+    <form action="" method="get" target="_self" autocomplete="on">
+      <!-- <label> = eticheta pentru un camp de formular; for="em" = id-ul campului caruia ii
+           apartine eticheta -->
+      <label for="em">Email:</label>
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="email" =
+           tipul elementului sau al campului -> camp pentru adresa de e-mail (validata automat);
+           id="em" = identificator unic al elementului in pagina; name="email" = numele campului,
+           trimis impreuna cu valoarea; required = campul este obligatoriu -->
+      <input type="email" id="em" name="email" required>
+      <!-- value="Trimite (cu validare)" = valoarea elementului -->
+      <input type="submit" value="Trimite (cu validare)">
+    </form>
+    <!-- <br> = trecere fortata la randul urmator (tag fara inchidere) -->
+    <br>
+    <!-- novalidate: formularul se trimite chiar daca emailul e invalid -->
+    <form action="" method="get" novalidate>
+      <label for="em2">Email:</label>
+      <input type="email" id="em2" name="email_nevalidat" value="nu-e-email">
+      <input type="submit" value="Trimite (novalidate)">
+    </form>
+    <!-- <p> = paragraf de text -->
+    <p>
+      După trimitere, datele apar în bara de adrese, după semnul
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>?</code>
+      .
+    </p>
+  </body>
+</html>

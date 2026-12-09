@@ -1,0 +1,28 @@
+/* 057 - Depasirea continutului (overflow): overflow controleaza continutul care nu incape: visible (implicit), hidden, scroll, auto. overflow-x / overflow-y lucreaza pe o singura axa. */
+
+div {
+  /* width = latimea elementului; 220px: px = pixel, unitate absoluta pentru ecran */
+  width: 220px;
+  /* height = inaltimea elementului */
+  height: 70px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie continua */
+  border: 1px solid;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 0 0 50px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); #eef
+     = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #eef;
+}
+.visible {
+  /* overflow = ce se intampla cu continutul care nu incape in element; visible = vizibil */
+  overflow: visible;
+}
+.hidden {
+  overflow: hidden;
+}
+.scroll {
+  overflow: scroll;
+}
+.auto {
+  overflow: auto;
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- 117 - API pentru istoric: History API: pushState(stare, titlu, url) adauga o intrare in istoric fara reincarcare, replaceState o inlocuieste, iar evenimentul popstate anunta navigarea inapoi/inainte. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>117 · API pentru istoric</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="117_api_istoric.js" defer></script>
+  </head>
+  <body>
+    <h1>API pentru istoric</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza mergiLa() -->
+    <button onclick="mergiLa('produse')">Produse</button>
+    <button onclick="mergiLa('contact')">Contact</button>
+    <button onclick="history.back()">Înapoi</button>
+    <!-- <p> = paragraf de text; id="continut" = identificator unic al elementului in pagina -->
+    <p id="continut"></p>
+  </body>
+</html>

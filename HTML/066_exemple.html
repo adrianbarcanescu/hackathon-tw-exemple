@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- 066 - Exemple HTML: Exemplu recapitulativ: o pagina completa care combina cele mai folosite elemente HTML. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>066 · Exemple HTML</title>
+  </head>
+  <body>
+    <h1>Exemple HTML</h1>
+
+    <!-- <header> = antetul unei pagini sau al unei sectiuni -->
+    <header>
+      <!-- <h1> = titlu de nivelul 1 (cel mai important) -->
+      <h1>Cafeneaua „Boabe”</h1>
+      <!-- <nav> = grup de legaturi de navigare -->
+      <nav>
+        <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; href="#meniu" = adresa
+             (URL) catre care duce legatura sau resursa -->
+        <a href="#meniu">Meniu</a>
+        |
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <!-- <main> = continutul principal, unic, al paginii -->
+    <main>
+      <!-- <section> = sectiune tematica a documentului; id="meniu" = identificator unic al
+           elementului in pagina -->
+      <section id="meniu">
+        <!-- <h2> = titlu de nivelul 2 -->
+        <h2>Meniu</h2>
+        <!-- <table> = tabel; border="1" = grosimea bordurii (atribut vechi de prezentare) -->
+        <table border="1">
+          <!-- <tr> = rand de tabel -->
+          <tr>
+            <!-- <th> = celula de antet dintr-un tabel (ingrosata si centrata) -->
+            <th>Produs</th>
+            <th>Preț</th>
+          </tr>
+          <tr>
+            <!-- <td> = celula de date dintr-un tabel -->
+            <td>Espresso</td>
+            <td>8 lei</td>
+          </tr>
+          <tr>
+            <td>Cappuccino</td>
+            <td>12 lei</td>
+          </tr>
+        </table>
+        <!-- <figure> = continut autonom (imagine, diagrama, cod) cu legenda optionala -->
+        <figure>
+          <!-- <img> = imagine (tag fara inchidere); src="../assets/img_chania.jpg" = adresa (calea)
+               fisierului folosit; alt="Terasa" = text alternativ, afisat daca imaginea nu se
+               incarca si citit de cititoarele de ecran; width="300" = latimea, in pixeli -->
+          <img src="../assets/img_chania.jpg" alt="Terasă" width="300">
+          <!-- <figcaption> = legenda pentru elementul <figure> -->
+          <figcaption>Terasa noastră</figcaption>
+        </figure>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <!-- <form> = formular care colecteaza date de la utilizator; action = adresa la care se
+             trimit datele formularului; method="get" = metoda HTTP folosita la trimitere (get sau
+             post) -> datele se trimit in adresa URL (dupa ?) -->
+        <form action="" method="get">
+          <!-- <label> = eticheta pentru un camp de formular; for="n" = id-ul campului caruia ii
+               apartine eticheta -->
+          <label for="n">Nume:</label>
+          <!-- <input> = camp de introducere date; tipul se alege cu atributul type; name="nume" =
+               numele campului, trimis impreuna cu valoarea; required = campul este obligatoriu -->
+          <input id="n" name="nume" required>
+          <label for="m">Mesaj:</label>
+          <!-- <textarea> = camp de text pe mai multe randuri -->
+          <textarea id="m" name="mesaj"></textarea>
+          <!-- <button> = buton pe care utilizatorul poate da clic -->
+          <button>Trimite</button>
+        </form>
+      </section>
+    </main>
+    <!-- <footer> = subsolul unei pagini sau al unei sectiuni; <small> = text mai mic -->
+    <footer><small>&copy; 2026 Boabe</small></footer>
+  </body>
+</html>

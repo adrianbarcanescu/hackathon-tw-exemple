@@ -1,0 +1,41 @@
+/* 075 - Contoare CSS: Contoare CSS: counter-reset (creeaza/reseteaza), counter-increment (mareste), counter() / counters() (afiseaza valoarea, de obicei in ::before). */
+
+body {
+  /* counter-reset = creeaza sau reseteaza un contor CSS */
+  counter-reset: sectiune;
+}
+h2 {
+  counter-reset: subsectiune;
+}
+/* selectorul "h2::before": h2 = elementele <h2> (titlu de nivelul 2); ::before = pseudo-element
+   care insereaza continut inaintea continutului elementului */
+h2::before {
+  /* counter-increment = creste valoarea unui contor CSS */
+  counter-increment: sectiune;
+  /* content = continutul inserat de pseudo-elementele ::before si ::after; counter(nume) = valoarea
+     curenta a contorului; "Sectiunea " = text (nume de font, continut sau adresa); ": " = text
+     (nume de font, continut sau adresa) */
+  content: "Secțiunea " counter(sectiune) ": ";
+}
+/* selectorul "h3::before": h3 = elementele <h3> (titlu de nivelul 3); ::before = pseudo-element
+   care insereaza continut inaintea continutului elementului */
+h3::before {
+  counter-increment: subsectiune;
+  content: counter(sectiune) "." counter(subsectiune) " ";
+}
+/* counters() pentru liste imbricate: 1, 1.1, 1.2 ... */
+.imb,
+/* selectorul ".imb ol": .imb = elementele cu class="imb"; ol = elementele <ol> (lista ordonata
+   (numerotata)); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.imb ol {
+  counter-reset: item;
+  /* list-style = proprietate prescurtata pentru stilul listei; none = niciunul / dezactivat */
+  list-style: none;
+}
+/* selectorul ".imb li::before": .imb = elementele cu class="imb"; li = elementele <li> (element
+   (rand) al unei liste); ::before = pseudo-element care insereaza continut inaintea continutului
+   elementului; spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.imb li::before {
+  counter-increment: item;
+  content: counters(item, ".") " ";
+}

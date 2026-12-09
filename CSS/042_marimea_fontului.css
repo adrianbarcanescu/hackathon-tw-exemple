@@ -1,0 +1,18 @@
+/* 042 - Marimea fontului: font-size: absolut (px) sau relativ (em, rem, %, vw). em depinde de parinte, rem de elementul <html> (implicit 16px), vw de latimea ferestrei. */
+
+.px {
+  /* font-size = marimea textului; 30px: px = pixel, unitate absoluta pentru ecran */
+  font-size: 30px;
+}
+.parinte {
+  font-size: 20px;
+}
+.em {
+  font-size: 1.5em;
+}
+.rem {
+  font-size: 2rem;
+}
+.vw {
+  font-size: 5vw;
+}

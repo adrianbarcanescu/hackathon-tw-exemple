@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 098 - Formulare si validare: Validarea formularelor cu JavaScript: citim valoarea campului la submit si oprim trimiterea (return false / preventDefault) daca datele sunt gresite. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>098 · Formulare si validare</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="098_formulare.js" defer></script>
+  </head>
+  <body>
+    <h1>Formulare si validare</h1>
+
+    <!-- <form> = formular care colecteaza date de la utilizator; name="formular" = numele campului,
+         trimis impreuna cu valoarea -->
+    <form name="formular">
+      <!-- <label> = eticheta pentru un camp de formular -->
+      <label>
+        Nume:
+        <!-- <input> = camp de introducere date; tipul se alege cu atributul type -->
+        <input name="nume">
+      </label>
+      <label>
+        Vârstă:
+        <input name="varsta">
+      </label>
+      <!-- <button> = buton pe care utilizatorul poate da clic -->
+      <button>Trimite</button>
+    </form>
+    <!-- <p> = paragraf de text; id="msg" = identificator unic al elementului in pagina -->
+    <p id="msg"></p>
+  </body>
+</html>

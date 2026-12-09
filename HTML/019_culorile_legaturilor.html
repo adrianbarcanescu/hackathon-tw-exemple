@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!-- 019 - Legaturi - culori diferite: Un link are 4 stari: :link (nevizitat), :visited, :hover, :active. Ordinea in CSS conteaza: link -> visited -> hover -> active. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>019 · Legaturi - culori diferite</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      /* selectorul "a:link": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+         sectiune); :link = pseudo-clasa: legatura nevizitata */
+      a:link {
+        /* color = culoarea textului; green = nume de culoare predefinit */
+        color: green;
+        /* text-decoration = decorarea textului (subliniere, taiere, linie deasupra); none =
+           niciunul / dezactivat */
+        text-decoration: none;
+      }
+      /* selectorul "a:visited": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+         sectiune); :visited = pseudo-clasa: legatura vizitata */
+      a:visited {
+        color: pink;
+      }
+      /* selectorul "a:hover": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+         sectiune); :hover = pseudo-clasa: cand mouse-ul este deasupra elementului */
+      a:hover {
+        color: red;
+        text-decoration: underline;
+      }
+      /* selectorul "a:active": a = elementele <a> (legatura (link) catre alta pagina, fisier sau
+         sectiune); :active = pseudo-clasa: in momentul clicului */
+      a:active {
+        color: yellow;
+      }
+
+      /* Link afisat ca buton */
+      /* selectorul "a.buton:link": a = elementele <a> (legatura (link) catre alta pagina, fisier
+         sau sectiune); .buton = elementele cu class="buton"; :link = pseudo-clasa: legatura
+         nevizitata */
+      a.buton:link,
+      /* selectorul "a.buton:visited": a = elementele <a> (legatura (link) catre alta pagina, fisier
+         sau sectiune); .buton = elementele cu class="buton"; :visited = pseudo-clasa: legatura
+         vizitata */
+      a.buton:visited {
+        /* background-color = culoarea de fundal a elementului; #f44336 = culoare in format
+           hexazecimal (#RRGGBB: rosu, verde, albastru) */
+        background-color: #f44336;
+        color: white;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara); 14px: px = pixel,
+           unitate absoluta pentru ecran */
+        padding: 14px 25px;
+        /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); inline-block
+           = in linie, dar accepta latime si inaltime */
+        display: inline-block;
+      }
+      /* selectorul "a.buton:hover": a = elementele <a> (legatura (link) catre alta pagina, fisier
+         sau sectiune); .buton = elementele cu class="buton"; :hover = pseudo-clasa: cand mouse-ul
+         este deasupra elementului */
+      a.buton:hover,
+      /* selectorul "a.buton:active": a = elementele <a> (legatura (link) catre alta pagina, fisier
+         sau sectiune); .buton = elementele cu class="buton"; :active = pseudo-clasa: in momentul
+         clicului */
+      a.buton:active {
+        background-color: #d32f2f;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Legaturi - culori diferite</h1>
+
+    <!-- <p> = paragraf de text; <a> = legatura (link) catre alta pagina, fisier sau sectiune;
+         href="https://www.w3schools.com/" = adresa (URL) catre care duce legatura sau resursa;
+         target="_blank" = unde se deschide legatura (_blank = tab nou) -> se deschide intr-un
+         tab/fereastra noua -->
+    <p><a href="https://www.w3schools.com/" target="_blank">Link stilizat</a></p>
+    <!-- class="buton" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <p><a class="buton" href="https://www.w3schools.com/" target="_blank">Link ca buton</a></p>
+  </body>
+</html>

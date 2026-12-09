@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 061 - Valoarea inline-block: inline-block: elementul sta pe rand ca un inline, dar accepta width, height, margin si padding ca un bloc. Util pentru butoane sau meniuri orizontale. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>061 · Valoarea inline-block</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="061_inline_block.css">
+  </head>
+  <body>
+    <h1>Valoarea inline-block</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Text cu
+      <!-- <span> = container generic inline, pentru o portiune de text; class="ib" = numele clasei
+           CSS; poate fi folosit de mai multe elemente -->
+      <span class="ib">inline-block</span>
+      și
+      <span class="ib">altul</span>
+      pe același rând.
+    </p>
+    <!-- <ul> = lista neordonata (cu buline) -->
+    <ul class="meniu">
+      <!-- <li> = element (rand) al unei liste; <a> = legatura (link) catre alta pagina, fisier sau
+           sectiune; href="#" = adresa (URL) catre care duce legatura sau resursa -->
+      <li><a href="#">Acasă</a></li>
+      <li><a href="#">Despre</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </body>
+</html>

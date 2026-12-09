@@ -1,0 +1,15 @@
+/* 023 - Comasarea marginilor: Marginile verticale ale elementelor vecine se "comprima": ramane doar cea mai mare. Aici distanta dintre titluri este 50px, nu 50 + 20 = 70px. */
+
+h2 {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); #ddd
+     = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #ddd;
+}
+.sus {
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara); 50px: px = pixel, unitate
+     absoluta pentru ecran */
+  margin: 0 0 50px 0;
+}
+.jos {
+  margin: 20px 0 0 0;
+}

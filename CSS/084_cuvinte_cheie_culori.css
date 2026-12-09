@@ -1,0 +1,34 @@
+/* 084 - Cuvinte cheie pentru culori: Cuvinte-cheie: transparent, currentcolor (culoarea textului curent), inherit (mostenita de la parinte). */
+
+body {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     url(cale) = adresa unui fisier (imagine, font); "../assets/paper.gif" = text (nume de font,
+     continut sau adresa) */
+  background: url("../assets/paper.gif");
+}
+div {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 10px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 10px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 6px 0;
+}
+.cc {
+  /* color = culoarea textului; blue = nume de culoare predefinit */
+  color: blue;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie
+     continua; currentcolor = valoarea proprietatii color a elementului */
+  border: 5px solid currentcolor;
+}
+.parinte {
+  color: red;
+}
+.inh {
+  color: green;
+  color: inherit;
+} /* inherit castiga (scris ultimul) */
+.tr {
+  /* background-color = culoarea de fundal a elementului; transparent = complet transparent */
+  background-color: transparent;
+  border: 2px solid;
+}

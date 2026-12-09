@@ -1,0 +1,28 @@
+/* 028 - Latimea conturului: outline-width: thin, medium, thick sau o lungime (ex. 4px). */
+
+p {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 1px: px = pixel,
+     unitate absoluta pentru ecran; solid = linie continua; black = nume de culoare predefinit */
+  border: 1px solid black;
+  /* outline-style = stilul conturului */
+  outline-style: solid;
+  /* outline-color = culoarea conturului */
+  outline-color: red;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 6px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 14px 0;
+}
+.a {
+  /* outline-width = grosimea conturului; thin = grosime mica */
+  outline-width: thin;
+}
+.b {
+  outline-width: medium;
+}
+.c {
+  outline-width: thick;
+}
+.d {
+  outline-width: 4px;
+}

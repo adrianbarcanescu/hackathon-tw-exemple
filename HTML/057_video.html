@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- 057 - Video HTML: <video> reda video. controls = butoane de control; autoplay functioneaza doar cu muted. Mai multe <source> = formate alternative; browserul il alege pe primul suportat. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>057 · Video HTML</title>
+  </head>
+  <body>
+    <h1>Video HTML</h1>
+
+    <!-- <video> = reda un fisier video in pagina; id="clip" = identificator unic al elementului in
+         pagina; width="320" = latimea, in pixeli; height="240" = inaltimea, in pixeli; controls =
+         afiseaza butoanele de control (play, pauza, volum); muted = porneste fara sunet -->
+    <video id="clip" width="320" height="240" controls muted>
+      <!-- <source> = sursa alternativa pentru <video>, <audio> sau <picture>;
+           src="../assets/mov_bbb.mp4" = adresa (calea) fisierului folosit; type="video/mp4" = tipul
+           elementului sau al campului -> fisier video MP4 -->
+      <source src="../assets/mov_bbb.mp4" type="video/mp4">
+      <source src="../assets/mov_bbb.ogg" type="video/ogg">
+      Browserul nu suportă elementul video.
+    </video>
+  </body>
+</html>

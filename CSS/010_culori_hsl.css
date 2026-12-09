@@ -1,0 +1,9 @@
+/* 010 - Culori HSL: hsl(nuanta 0-360, saturatie %, luminozitate %); hsla adauga alfa. Misca glisorul ca sa vezi cum variaza nuanta. */
+
+div {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 10px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 10px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 4px 0;
+}

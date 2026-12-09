@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- 115 - Introducere in API-uri web: Un API (Application Programming Interface) web ofera functionalitati ale browserului sau ale unor servicii: Geolocation, Storage, Fetch, Clipboard, Notifications etc. Exemplu: Clipboard API si Vibration API. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>115 · Introducere in API-uri web</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="115_introducere_api_web.js" defer></script>
+  </head>
+  <body>
+    <h1>Introducere in API-uri web</h1>
+
+    <!-- <input> = camp de introducere date; tipul se alege cu atributul type; id="text" =
+         identificator unic al elementului in pagina; value="Text de copiat" = valoarea elementului -->
+    <input id="text" value="Text de copiat">
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza copiaza() -->
+    <button onclick="copiaza()">Copiază</button>
+    <button onclick="vibreaza()">Vibrează</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

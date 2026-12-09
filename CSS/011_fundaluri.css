@@ -1,0 +1,27 @@
+/* 011 - Fundaluri CSS: background-color seteaza culoarea de fundal; opacity face tot elementul transparent, pe cand rgba() face transparent doar fundalul. */
+
+body {
+  /* background-color = culoarea de fundal a elementului; lightblue = nume de culoare predefinit */
+  background-color: lightblue;
+}
+div {
+  background-color: green;
+  /* color = culoarea textului */
+  color: white;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 20px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 20px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 6px 0;
+  /* font-weight = grosimea fontului (normal, bold); bold = text ingrosat */
+  font-weight: bold;
+}
+.opac {
+  /* opacity = opacitatea elementului (0 = transparent, 1 = opac) */
+  opacity: 0.4;
+}
+.rgba {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     rgba(rosu, verde, albastru, alfa) = culoare RGB cu transparenta (alfa 0-1) */
+  background: rgba(0, 128, 0, 0.4);
+}

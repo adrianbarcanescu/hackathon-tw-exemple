@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- 095 - Indicii (tooltip): Tooltip: un element ascuns (visibility: hidden) pozitionat absolut, care apare la :hover pe container. Sageata se face cu ::after si borduri. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>095 · Indicii (tooltip)</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="095_indicii_tooltip.css">
+  </head>
+  <body>
+    <h1>Indicii (tooltip)</h1>
+
+    <!-- <p> = paragraf de text; style = reguli CSS aplicate direct elementului (stil inline):
+         margin-top = marginea exterioara de sus (80px: px = pixel, unitate absoluta pentru ecran) -->
+    <p style="margin-top: 80px">
+      <!-- <span> = container generic inline, pentru o portiune de text; class="tooltip" = numele
+           clasei CSS; poate fi folosit de mai multe elemente -->
+      <span class="tooltip">
+        Treci cu mouse-ul
+        <span class="text">Text tooltip</span>
+      </span>
+    </p>
+  </body>
+</html>

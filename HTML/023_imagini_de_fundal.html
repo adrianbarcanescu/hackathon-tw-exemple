@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- 023 - Imagini de fundal: Imaginea de fundal se seteaza cu proprietatea CSS background-image. background-repeat, background-size si background-attachment controleaza afisarea. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>023 · Imagini de fundal</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      /* Fundal pe toata pagina, repetat (model) */
+      body {
+        /* background-image = imaginea de fundal a elementului; url(cale) = adresa unui fisier
+           (imagine, font); "../assets/paper.gif" = text (nume de font, continut sau adresa) */
+        background-image: url("../assets/paper.gif");
+      }
+
+      .cutie {
+        background-image: url("../assets/img_girl.jpg");
+        /* background-repeat = cum se repeta imaginea de fundal; no-repeat = imaginea apare o
+           singura data */
+        background-repeat: no-repeat; /* fara repetare */
+        /* height = inaltimea elementului; 200px: px = pixel, unitate absoluta pentru ecran */
+        height: 200px;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara); 1rem = 1 x 16px =
+           16px (rem = relativ la fontul de baza al paginii; 1rem = 16px) */
+        padding: 1rem;
+        /* color = culoarea textului; white = nume de culoare predefinit */
+        color: white;
+        /* font-weight = grosimea fontului (normal, bold); bold = text ingrosat */
+        font-weight: bold;
+      }
+      .cover {
+        background-image: url("../assets/img_chania.jpg");
+        /* background-size = dimensiunea imaginii de fundal; cover = imaginea acopera tot
+           containerul, cu proportiile pastrate */
+        background-size: cover; /* scalare ca sa umple elementul */
+        /* background-attachment = fundalul se deruleaza cu pagina sau ramane fix; fixed = fix fata
+           de fereastra browserului */
+        background-attachment: fixed; /* fundalul ramane fix la derulare */
+        height: 250px;
+        /* margin-top = marginea exterioara de sus */
+        margin-top: 1rem;
+        padding: 1rem;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Imagini de fundal</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="cutie" =
+         numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="cutie">Fundal pe un element (div)</div>
+    <div class="cover">background-size: cover – acoperă tot elementul</div>
+  </body>
+</html>

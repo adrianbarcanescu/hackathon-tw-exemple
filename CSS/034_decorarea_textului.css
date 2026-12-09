@@ -1,0 +1,16 @@
+/* 034 - Decorarea textului: text-decoration-line (underline, overline, line-through), -color, -style, -thickness sau forma scurta text-decoration. */
+
+.a {
+  /* text-decoration = decorarea textului (subliniere, taiere, linie deasupra); overline = linie
+     deasupra textului */
+  text-decoration: overline;
+}
+.b {
+  text-decoration: line-through;
+}
+.c {
+  text-decoration: underline dotted red;
+}
+.d {
+  text-decoration: none;
+}

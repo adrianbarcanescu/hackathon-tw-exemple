@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!-- 040 - Elemente semantice: Elementele semantice isi descriu sensul: <header>, <nav>, <main>, <article>, <section>, <aside>, <figure>, <figcaption>, <time>, <details>, <summary>, <footer>. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>040 · Elemente semantice</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      header,
+      nav,
+      footer {
+        /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+           #eee = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+        background: #eee;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara); 0.5rem = 0.5 x 16px =
+           8px (rem = relativ la fontul de baza al paginii; 1rem = 16px) */
+        padding: 0.5rem;
+      }
+      aside {
+        /* border-left = bordura din stanga (grosime, stil, culoare); 4px: px = pixel, unitate
+           absoluta pentru ecran; solid = linie continua */
+        border-left: 4px solid #ccc;
+        /* padding-left = spatierea interioara din stanga */
+        padding-left: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Elemente semantice</h1>
+
+    <!-- <header> = antetul unei pagini sau al unei sectiuni; <h1> = titlu de nivelul 1 (cel mai
+         important) -->
+    <header><h1>Blogul meu</h1></header>
+    <!-- <nav> = grup de legaturi de navigare -->
+    <nav>
+      <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; href="#" = adresa (URL)
+           catre care duce legatura sau resursa -->
+      <a href="#">Acasă</a>
+      |
+      <a href="#">Articole</a>
+    </nav>
+    <!-- <main> = continutul principal, unic, al paginii -->
+    <main>
+      <!-- <article> = continut independent, care are sens si singur (articol, postare) -->
+      <article>
+        <!-- <h2> = titlu de nivelul 2 -->
+        <h2>Articol</h2>
+        <!-- <p> = paragraf de text -->
+        <p>
+          Publicat pe
+          <!-- <time> = data sau ora, intr-un format citibil de masina; datetime="2026-12-04" =
+               data/ora in format citibil de masina -->
+          <time datetime="2026-12-04">4 decembrie 2026</time>
+          .
+        </p>
+        <!-- <figure> = continut autonom (imagine, diagrama, cod) cu legenda optionala -->
+        <figure>
+          <!-- <img> = imagine (tag fara inchidere); src="../assets/pic_trulli.jpg" = adresa (calea)
+               fisierului folosit; alt="Trulli" = text alternativ, afisat daca imaginea nu se
+               incarca si citit de cititoarele de ecran; width="250" = latimea, in pixeli -->
+          <img src="../assets/pic_trulli.jpg" alt="Trulli" width="250">
+          <!-- <figcaption> = legenda pentru elementul <figure> -->
+          <figcaption>Fig.1 – Trulli, Italia.</figcaption>
+        </figure>
+        <!-- <details> = bloc care se poate deschide si inchide de utilizator -->
+        <details>
+          <!-- <summary> = titlul vizibil al unui bloc <details> -->
+          <summary>Detalii (clic)</summary>
+          <p>Conținut ascuns până la deschidere.</p>
+        </details>
+      </article>
+      <!-- <aside> = continut lateral, legat indirect de continutul principal -->
+      <aside>Notă laterală.</aside>
+    </main>
+    <!-- <footer> = subsolul unei pagini sau al unei sectiuni -->
+    <footer>&copy; 2026</footer>
+  </body>
+</html>

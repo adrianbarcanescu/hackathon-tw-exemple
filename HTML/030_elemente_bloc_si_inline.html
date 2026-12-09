@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- 030 - Elemente bloc si inline: Elementele bloc (ex. <div>, <p>, <h1>) incep pe linie noua si ocupa toata latimea. Elementele inline (ex. <span>, <a>, <strong>) ocupa doar cat le trebuie. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>030 · Elemente bloc si inline</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      .bloc {
+        /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+           #cde = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+        background: #cde;
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 1px: px = pixel,
+           unitate absoluta pentru ecran; solid = linie continua */
+        border: 1px solid #579;
+        /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+        margin: 4px 0;
+      }
+      .inline {
+        background: #fd7;
+        border: 1px solid #c90;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Elemente bloc si inline</h1>
+
+    <!-- <div>: container bloc generic -->
+    <div class="bloc">Eu sunt un &lt;div&gt; (bloc)</div>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="bloc" =
+         numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="bloc">Și eu încep pe linie nouă</div>
+
+    <!-- <span>: container inline generic -->
+    <p>
+      Am ochi
+      <!-- <span> = container generic inline, pentru o portiune de text -->
+      <span class="inline">albaștri</span>
+      și păr
+      <span class="inline">șaten</span>
+      .
+    </p>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- 031 - Atributul class: class grupeaza elemente care primesc acelasi stil sau sunt selectate in JavaScript. Un element poate avea mai multe clase, separate prin spatiu. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>031 · Atributul class</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      .oras {
+        /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+           tomato = nume de culoare predefinit */
+        background: tomato;
+        /* color = culoarea textului */
+        color: white;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara); 10px: px = pixel,
+           unitate absoluta pentru ecran */
+        padding: 10px;
+        /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+        margin: 6px 0;
+      }
+      .principal {
+        /* text-align = alinierea orizontala a textului; center = centrat */
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Atributul class</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="oras" =
+         numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="oras">
+      <!-- <h2> = titlu de nivelul 2 -->
+      <h2>Londra</h2>
+      <!-- <p> = paragraf de text -->
+      <p>Capitala Angliei.</p>
+    </div>
+    <div class="oras">
+      <h2>Paris</h2>
+      <p>Capitala Franței.</p>
+    </div>
+    <!-- Doua clase: oras si principal -->
+    <div class="oras principal">
+      <h2>Tokyo</h2>
+      <p>Capitala Japoniei.</p>
+    </div>
+  </body>
+</html>

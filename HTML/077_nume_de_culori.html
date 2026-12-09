@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!-- 077 - Nume de culori: Browserele suporta 140 de nume de culori standard (ex. Tomato, DodgerBlue). Exemplul afiseaza o paleta cu cateva nume si valoarea lor HEX, calculata de browser. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>077 · Nume de culori</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      /* selectorul "#paleta div": #paleta = elementul cu id="paleta"; div = elementele <div>
+         (container generic de tip bloc, folosit pentru grupare si stilizare); spatiu intre
+         selectori = descendent (element aflat oriunde in interior) */
+      #paleta div {
+        /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); inline-block
+           = in linie, dar accepta latime si inaltime */
+        display: inline-block;
+        /* width = latimea elementului; 140px: px = pixel, unitate absoluta pentru ecran */
+        width: 140px;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+        padding: 20px 4px;
+        /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+        margin: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Nume de culori</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; id="paleta" =
+         identificator unic al elementului in pagina -->
+    <div id="paleta">
+      <!-- class="c" = numele clasei CSS; poate fi folosit de mai multe elemente; style = reguli CSS
+           aplicate direct elementului (stil inline): background-color = culoarea de fundal a
+           elementului (aliceblue = nume de culoare predefinit) -->
+      <div class="c" style="background-color: aliceblue">AliceBlue #f0f8ff</div>
+      <div class="c" style="background-color: aqua">Aqua #00ffff</div>
+      <div class="c" style="background-color: coral">Coral #ff7f50</div>
+      <div class="c" style="background-color: crimson">Crimson #dc143c</div>
+      <div class="c" style="background-color: dodgerblue">DodgerBlue #1e90ff</div>
+      <div class="c" style="background-color: gold">Gold #ffd700</div>
+      <div class="c" style="background-color: hotpink">HotPink #ff69b4</div>
+      <div class="c" style="background-color: indigo">Indigo #4b0082</div>
+      <div class="c" style="background-color: lightgreen">LightGreen #90ee90</div>
+      <div class="c" style="background-color: mediumseagreen">MediumSeaGreen #3cb371</div>
+      <div class="c" style="background-color: orange">Orange #ffa500</div>
+      <div class="c" style="background-color: orchid">Orchid #da70d6</div>
+      <div class="c" style="background-color: slateblue">SlateBlue #6a5acd</div>
+      <div class="c" style="background-color: tomato">Tomato #ff6347</div>
+      <div class="c" style="background-color: turquoise">Turquoise #40e0d0</div>
+      <div class="c" style="background-color: violet">Violet #ee82ee</div>
+    </div>
+  </body>
+</html>

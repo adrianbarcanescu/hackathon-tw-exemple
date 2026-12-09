@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- 005 - Cum adaugi CSS: Trei moduri: extern (<link rel="stylesheet" href="...">), intern (<style>), inline (style="..."). Prioritate (cascada): inline > intern/extern (ultimul definit castiga) > stilul implicit al browserului. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>005 · Cum adaugi CSS</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="005_cum_adaugi_css.css">
+  </head>
+  <body>
+    <h1>Cum adaugi CSS</h1>
+
+    <!-- <h1> = titlu de nivelul 1 (cel mai important) -->
+    <h1>Intern: albastru</h1>
+    <!-- style = reguli CSS aplicate direct elementului (stil inline): color = culoarea textului
+         (red = nume de culoare predefinit) -->
+    <h1 style="color: red">Inline: roșu (câștigă)</h1>
+    <!-- <p> = paragraf de text -->
+    <p>
+      Foaie externă (în &lt;head&gt;):
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>&lt;link rel="stylesheet" href="stil.css"&gt;</code>
+    </p>
+  </body>
+</html>

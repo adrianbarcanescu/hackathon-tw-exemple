@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- 114 - Cookie-uri: Cookie-urile sunt mici siruri salvate de browser: document.cookie = "nume=valoare; expires=...; path=/". Citirea intoarce toate cookie-urile ca un singur sir. Pe file:// unele browsere nu le salveaza. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>114 · Cookie-uri</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="114_cookie_uri.js" defer></script>
+  </head>
+  <body>
+    <h1>Cookie-uri</h1>
+
+    <!-- <p> = paragraf de text; id="salut" = identificator unic al elementului in pagina -->
+    <p id="salut"></p>
+    <!-- <input> = camp de introducere date; tipul se alege cu atributul type; placeholder="Numele
+         tau" = text indicativ afisat cand campul este gol -->
+    <input id="nume" placeholder="Numele tău">
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza salveaza() -->
+    <button onclick="salveaza()">Salvează cookie</button>
+    <button onclick="sterge()">Șterge</button>
+  </body>
+</html>

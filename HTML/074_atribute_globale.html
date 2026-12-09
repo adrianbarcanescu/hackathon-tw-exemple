@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- 074 - Atribute globale: Atributele globale pot fi folosite pe ORICE element: id, class, style, title, lang, dir, hidden, tabindex, contenteditable, draggable, spellcheck, translate, accesskey, data-*. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>074 · Atribute globale</title>
+  </head>
+  <body>
+    <h1>Atribute globale</h1>
+
+    <!-- <p> = paragraf de text; title="Tooltip" = informatie suplimentara afisata la trecerea
+         mouse-ului -->
+    <p title="Tooltip">title: treci cu mouse-ul</p>
+    <!-- contenteditable="true" = continutul elementului poate fi editat de utilizator -> continut
+         editabil; spellcheck="true" = verifica ortografia textului -> verificare ortografica
+         activa; style = reguli CSS aplicate direct elementului (stil inline): border = proprietate
+         prescurtata pentru bordura: grosime, stil, culoare (#999 = culoare in format hexazecimal
+         (#RRGGBB: rosu, verde, albastru); 1px: px = pixel, unitate absoluta pentru ecran; dashed =
+         linie intrerupta) -->
+    <p contenteditable="true" spellcheck="true" style="border: 1px dashed #999">
+      contenteditable: poți edita acest text
+    </p>
+    <!-- hidden = elementul este ascuns -->
+    <p hidden>hidden: acest paragraf este ascuns</p>
+    <!-- dir="rtl" = directia textului (ltr = stanga-dreapta, rtl = dreapta-stanga) -> text de la
+         dreapta la stanga -->
+    <p dir="rtl">dir="rtl": aliniat la dreapta</p>
+    <!-- lang="fr" = limba continutului -->
+    <p lang="fr">lang="fr": Bonjour !</p>
+    <!-- data-*: date personalizate, pastrate in element (pot fi citite din JavaScript) -->
+    <ul>
+      <!-- <li> = element (rand) al unei liste; data-tip = atribut data-* : date proprii salvate pe
+           element (aici "mamifer") -->
+      <li data-tip="mamifer">Pisică</li>
+      <li data-tip="pește">Păstrăv</li>
+    </ul>
+    <!-- tabindex: ordinea la navigarea cu Tab; accesskey: Alt+(Shift+)tasta -->
+    <button tabindex="2">Al doilea</button>
+    <!-- <button> = buton pe care utilizatorul poate da clic; tabindex="1" = ordinea elementului la
+         navigarea cu tasta Tab; accesskey="b" = tasta de acces rapid catre element -->
+    <button tabindex="1" accesskey="b">Primul (accesskey b)</button>
+  </body>
+</html>

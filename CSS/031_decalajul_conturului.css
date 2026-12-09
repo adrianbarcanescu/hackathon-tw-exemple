@@ -1,0 +1,16 @@
+/* 031 - Decalajul conturului: outline-offset adauga spatiu intre bordura si outline; spatiul este transparent. */
+
+p {
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara); 30px: px = pixel, unitate
+     absoluta pentru ecran */
+  margin: 30px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie
+     continua; black = nume de culoare predefinit */
+  border: 1px solid black;
+  /* outline = contur desenat in afara bordurii: grosime, stil, culoare */
+  outline: 1px solid red;
+  /* outline-offset = distanta dintre contur si bordura */
+  outline-offset: 15px;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 6px;
+}

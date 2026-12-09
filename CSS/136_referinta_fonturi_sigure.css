@@ -1,0 +1,10 @@
+/* 136 - Referinta fonturi sigure: Combinatii sigure de font-family (font principal + rezerve + familie generica), verificate cu document.fonts.check() pentru a vedea ce fonturi exista pe acest sistem. */
+
+td {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 4px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 4px 10px;
+  /* border-bottom = bordura de jos (grosime, stil, culoare); #eee = culoare in format hexazecimal
+     (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border-bottom: 1px solid #eee;
+}

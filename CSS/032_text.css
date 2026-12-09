@@ -1,0 +1,11 @@
+/* 032 - Text CSS: color seteaza culoarea textului; contrastul cu fundalul trebuie sa fie bun pentru lizibilitate. */
+
+body {
+  /* background-color = culoarea de fundal a elementului; black = nume de culoare predefinit */
+  background-color: black;
+  /* color = culoarea textului */
+  color: white;
+}
+h1 {
+  color: lightgreen;
+}

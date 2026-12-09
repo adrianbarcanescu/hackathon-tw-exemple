@@ -1,0 +1,27 @@
+/* 033 - Alinierea textului: text-align: left, right, center, justify; direction schimba directia textului, iar vertical-align aliniaza vertical elementele inline (ex. imagini). */
+
+.c {
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+}
+.r {
+  text-align: right;
+}
+.j {
+  text-align: justify;
+  /* width = latimea elementului; 300px: px = pixel, unitate absoluta pentru ecran */
+  width: 300px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie continua */
+  border: 1px solid;
+}
+.sus {
+  /* vertical-align = alinierea verticala (in linie sau in celula de tabel); top = sus */
+  vertical-align: top;
+}
+.rtl {
+  /* direction = directia textului (ltr sau rtl); rtl = de la dreapta la stanga */
+  direction: rtl;
+  /* unicode-bidi = folosit impreuna cu direction pentru a suprascrie directia textului;
+     bidi-override = suprascrie algoritmul bidirectional */
+  unicode-bidi: bidi-override;
+}

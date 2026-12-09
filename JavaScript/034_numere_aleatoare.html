@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- 034 - Numere aleatoare: Math.random() da un numar in [0, 1). Pentru un intreg intre min si max (inclusiv): Math.floor(Math.random() * (max - min + 1)) + min. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>034 · Numere aleatoare</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="034_numere_aleatoare.js" defer></script>
+  </head>
+  <body>
+    <h1>Numere aleatoare</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la
+           clic -> apeleaza arunca() -->
+      <button onclick="arunca()">Aruncă zarul</button>
+      <!-- <b> = text ingrosat, fara importanta suplimentara; id="zar" = identificator unic al
+           elementului in pagina -->
+      <b id="zar"></b>
+    </p>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

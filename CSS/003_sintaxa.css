@@ -1,0 +1,9 @@
+/* 003 - Sintaxa CSS: O regula CSS = selector + bloc de declaratii. Fiecare declaratie: proprietate: valoare; (terminata cu punct si virgula). */
+
+/* selector { proprietate: valoare; proprietate: valoare; } */
+p {
+  /* color = culoarea textului; red = nume de culoare predefinit */
+  color: red;
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+}

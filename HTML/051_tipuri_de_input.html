@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<!-- 051 - Tipuri de input: Tipuri de <input>: text, password, email, number, range, date, time, color, file, tel, url, search, checkbox, radio, hidden, submit, reset, button. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>051 · Tipuri de input</title>
+  </head>
+  <body>
+    <h1>Tipuri de input</h1>
+
+    <!-- <form> = formular care colecteaza date de la utilizator; action = adresa la care se trimit
+         datele formularului; method="get" = metoda HTTP folosita la trimitere (get sau post) ->
+         datele se trimit in adresa URL (dupa ?) -->
+    <form action="" method="get">
+      <!-- <p> = paragraf de text -->
+      <p>
+        <!-- <label> = eticheta pentru un camp de formular -->
+        <label>
+          Text:
+          <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="text" =
+               tipul elementului sau al campului -> camp de text pe un rand; name="text" = numele
+               campului, trimis impreuna cu valoarea -->
+          <input type="text" name="text">
+        </label>
+      </p>
+      <p>
+        <label>
+          Parolă:
+          <input type="password" name="parola">
+        </label>
+      </p>
+      <p>
+        <label>
+          Email:
+          <input type="email" name="email">
+        </label>
+      </p>
+      <p>
+        <label>
+          Număr (1–5):
+          <!-- min="1" = valoarea minima permisa; max="5" = valoarea maxima permisa -->
+          <input type="number" name="numar" min="1" max="5">
+        </label>
+      </p>
+      <p>
+        <label>
+          Interval:
+          <input type="range" name="volum" min="0" max="10">
+        </label>
+      </p>
+      <p>
+        <label>
+          Dată:
+          <input type="date" name="data">
+        </label>
+      </p>
+      <p>
+        <label>
+          Oră:
+          <input type="time" name="ora">
+        </label>
+      </p>
+      <p>
+        <label>
+          Culoare:
+          <!-- value="#ff0000" = valoarea elementului -->
+          <input type="color" name="culoare" value="#ff0000">
+        </label>
+      </p>
+      <p>
+        <label>
+          Telefon:
+          <!-- pattern="[0-9]{10}" = expresie regulata pe care trebuie sa o respecte valoarea;
+               placeholder="0712345678" = text indicativ afisat cand campul este gol -->
+          <input type="tel" name="tel" pattern="[0-9]{10}" placeholder="0712345678">
+        </label>
+      </p>
+      <p>
+        <label>
+          URL:
+          <input type="url" name="adresa">
+        </label>
+      </p>
+      <p>
+        <label>
+          Caută:
+          <input type="search" name="cautare">
+        </label>
+      </p>
+      <p>
+        <label>
+          Fișier:
+          <input type="file" name="fisier">
+        </label>
+      </p>
+      <!-- hidden: trimis, dar invizibil -->
+      <input type="hidden" name="id_client" value="3487">
+      <input type="submit" value="Trimite">
+      <input type="reset" value="Resetează">
+    </form>
+    <p>
+      După trimitere, datele apar în bara de adrese, după semnul
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>?</code>
+      .
+    </p>
+  </body>
+</html>

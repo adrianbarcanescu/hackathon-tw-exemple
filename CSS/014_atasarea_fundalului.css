@@ -1,0 +1,28 @@
+/* 014 - Atasarea fundalului: background-attachment: scroll (se misca odata cu pagina) sau fixed (ramane fix). Deruleaza pagina pentru a vedea diferenta. */
+
+div {
+  /* height = inaltimea elementului; 200px: px = pixel, unitate absoluta pentru ecran */
+  height: 200px;
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+  /* font-size = marimea textului; 2rem = 2 x 16px = 32px (rem = relativ la fontul de baza al
+     paginii; 1rem = 16px) */
+  font-size: 2rem;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 1rem = 1 x 16px = 16px (rem
+     = relativ la fontul de baza al paginii; 1rem = 16px) */
+  padding: 1rem;
+  /* background-image = imaginea de fundal a elementului; url(cale) = adresa unui fisier (imagine,
+     font); "../assets/img_mountains.jpg" = text (nume de font, continut sau adresa) */
+  background-image: url("../assets/img_mountains.jpg");
+  /* background-size = dimensiunea imaginii de fundal; cover = imaginea acopera tot containerul, cu
+     proportiile pastrate */
+  background-size: cover;
+}
+.fix {
+  /* background-attachment = fundalul se deruleaza cu pagina sau ramane fix; fixed = fix fata de
+     fereastra browserului */
+  background-attachment: fixed;
+}
+.scroll {
+  background-attachment: scroll;
+}

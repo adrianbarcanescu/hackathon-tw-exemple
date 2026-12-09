@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- 024 - Elementul picture: <picture> permite surse diferite in functie de conditii (latimea ecranului, formatul suportat). Browserul alege primul <source> potrivit; <img> este varianta implicita, obligatorie. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>024 · Elementul picture</title>
+  </head>
+  <body>
+    <h1>Elementul picture</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>Redimensionează fereastra: imaginea se schimbă la 650px și 465px.</p>
+    <!-- <picture> = ofera mai multe surse de imagine; browserul o alege pe cea potrivita -->
+    <picture>
+      <!-- <source> = sursa alternativa pentru <video>, <audio> sau <picture>; media="(min-width:
+           650px)" = conditia media in care se foloseste sursa; srcset="../assets/img_chania.jpg" =
+           lista de imagini; browserul o alege pe cea potrivita -->
+      <source media="(min-width: 650px)" srcset="../assets/img_chania.jpg">
+      <source media="(min-width: 465px)" srcset="../assets/flowers.jpg">
+      <!-- Rezerva: folosita cand nicio sursa nu se potriveste -->
+      <img src="../assets/img_smallflower.jpg" alt="Flori" style="max-width: 100%">
+    </picture>
+  </body>
+</html>

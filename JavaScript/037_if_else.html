@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- 037 - Instructiunea if else: if (conditie) { ... } else if (alta conditie) { ... } else { ... } executa blocul corespunzator primei conditii adevarate. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>037 · Instructiunea if else</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="037_if_else.js" defer></script>
+  </head>
+  <body>
+    <h1>Instructiunea if else</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      <!-- <label> = eticheta pentru un camp de formular -->
+      <label>
+        Ora:
+        <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="number" =
+             tipul elementului sau al campului -> camp numeric; id="ora" = identificator unic al
+             elementului in pagina; min="0" = valoarea minima permisa; max="23" = valoarea maxima
+             permisa; oninput = cod rulat la fiecare modificare a valorii -> apeleaza salut() -->
+        <input type="number" id="ora" min="0" max="23" oninput="salut()">
+      </label>
+      <!-- <b> = text ingrosat, fara importanta suplimentara -->
+      <b id="mesaj"></b>
+    </p>
+  </body>
+</html>

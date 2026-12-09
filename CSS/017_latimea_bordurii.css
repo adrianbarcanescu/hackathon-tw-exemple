@@ -1,0 +1,20 @@
+/* 017 - Latimea bordurii: border-width: valori in px/em sau cuvinte-cheie thin, medium, thick. Se pot da 1-4 valori (sus, dreapta, jos, stanga). */
+
+p {
+  /* border-style = stilul bordurii (solid, dotted, dashed etc.); fara el bordura nu se vede; solid
+     = linie continua */
+  border-style: solid;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 6px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 6px;
+}
+.a {
+  /* border-width = grosimea bordurii */
+  border-width: 5px;
+}
+.b {
+  border-width: medium;
+}
+.c {
+  border-width: 2px 10px 4px 20px;
+}

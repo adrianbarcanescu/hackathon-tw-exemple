@@ -1,0 +1,73 @@
+/* 095 - Indicii (tooltip): Tooltip: un element ascuns (visibility: hidden) pozitionat absolut, care apare la :hover pe container. Sageata se face cu ::after si borduri. */
+
+.tooltip {
+  /* position = metoda de pozitionare (static, relative, absolute, fixed, sticky); relative =
+     pozitionat fata de pozitia sa normala */
+  position: relative;
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); inline-block = in
+     linie, dar accepta latime si inaltime */
+  display: inline-block;
+  /* border-bottom = bordura de jos (grosime, stil, culoare); 1px: px = pixel, unitate absoluta
+     pentru ecran; dotted = linie punctata; black = nume de culoare predefinit */
+  border-bottom: 1px dotted black;
+}
+/* selectorul ".tooltip .text": .tooltip = elementele cu class="tooltip"; .text = elementele cu
+   class="text"; spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.tooltip .text {
+  /* visibility = elementul este vizibil sau ascuns (ocupa in continuare spatiu); hidden = ascuns */
+  visibility: hidden;
+  /* opacity = opacitatea elementului (0 = transparent, 1 = opac) */
+  opacity: 0;
+  /* transition = trecere lina intre doua valori: proprietate, durata, functie de timp; 0.3s: s =
+     secunde */
+  transition: opacity 0.3s;
+  /* width = latimea elementului */
+  width: 140px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); #333
+     = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #333;
+  /* color = culoarea textului */
+  color: #fff;
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 5px;
+  /* border-radius = rotunjeste colturile elementului */
+  border-radius: 6px;
+  position: absolute;
+  /* bottom = distanta fata de marginea de jos (pentru elemente pozitionate); 125%: % = procent (din
+     dimensiunea parintelui sau din valoarea maxima, dupa proprietate) */
+  bottom: 125%;
+  /* left = distanta fata de marginea din stanga (pentru elemente pozitionate) */
+  left: 50%;
+  /* margin-left = marginea exterioara din stanga */
+  margin-left: -70px;
+  /* z-index = ordinea pe verticala a elementelor suprapuse (mai mare = deasupra) */
+  z-index: 1;
+}
+/* Sageata de sub tooltip */
+/* selectorul ".tooltip .text::after": .tooltip = elementele cu class="tooltip"; .text = elementele
+   cu class="text"; ::after = pseudo-element care insereaza continut dupa continutul elementului;
+   spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.tooltip .text::after {
+  /* content = continutul inserat de pseudo-elementele ::before si ::after; "" = text (nume de font,
+     continut sau adresa) */
+  content: "";
+  position: absolute;
+  /* top = distanta fata de marginea de sus (pentru elemente pozitionate) */
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie
+     continua; transparent = complet transparent */
+  border: 5px solid transparent;
+  /* border-top-color = culoarea bordurii de sus */
+  border-top-color: #333;
+}
+/* selectorul ".tooltip:hover .text": .tooltip = elementele cu class="tooltip"; :hover =
+   pseudo-clasa: cand mouse-ul este deasupra elementului; .text = elementele cu class="text"; spatiu
+   intre selectori = descendent (element aflat oriunde in interior) */
+.tooltip:hover .text {
+  visibility: visible;
+  opacity: 1;
+}

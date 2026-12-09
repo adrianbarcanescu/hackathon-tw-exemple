@@ -1,0 +1,28 @@
+/* 024 - Spatierea interioara (padding): padding = spatiul din INTERIORUL bordurii, in jurul continutului. Fara box-sizing: border-box, padding-ul mareste latimea totala. */
+
+div {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 1px: px = pixel,
+     unitate absoluta pentru ecran; solid = linie continua; black = nume de culoare predefinit */
+  border: 1px solid black;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); #def
+     = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #def;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 6px 0;
+}
+.a {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 25px 50px;
+}
+.b {
+  /* width = latimea elementului */
+  width: 300px;
+  padding: 25px;
+}
+.c {
+  width: 300px;
+  padding: 25px;
+  /* box-sizing = cum se calculeaza latimea si inaltimea (border-box include padding si bordura);
+     border-box = latimea include padding-ul si bordura */
+  box-sizing: border-box;
+}

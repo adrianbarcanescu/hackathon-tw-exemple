@@ -1,0 +1,49 @@
+/* 115 - Design web responsiv - introducere: Responsive Web Design = aceeasi pagina arata bine pe telefon, tableta si desktop, folosind doar HTML si CSS: viewport, grila fluida, media queries, imagini flexibile. */
+
+/* selectorul "*": * = toate elementele */
+* {
+  /* box-sizing = cum se calculeaza latimea si inaltimea (border-box include padding si bordura);
+     border-box = latimea include padding-ul si bordura */
+  box-sizing: border-box;
+}
+header {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     #9933cc = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #9933cc;
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 15px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 15px;
+}
+.rand {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+  /* gap = spatiul dintre randuri si coloane (flex/grid) */
+  gap: 10px;
+  /* margin-top = marginea exterioara de sus */
+  margin-top: 10px;
+}
+.col {
+  /* flex = proprietate prescurtata pentru flex-grow, flex-shrink si flex-basis */
+  flex: 1;
+  padding: 15px;
+  background: #33b5e5;
+  color: white;
+}
+.principal {
+  flex: 2;
+  background: #fff;
+  color: #000;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie continua */
+  border: 1px solid #ccc;
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media (max-width: 600px) {
+  .rand {
+    /* flex-direction = directia axei principale a containerului flex; column = pe coloana
+       (vertical) */
+    flex-direction: column;
+  }
+}

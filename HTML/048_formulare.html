@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- 048 - Formulare HTML: <form> colecteaza date de la utilizator. <input> are mai multe tipuri (text, radio, checkbox, submit). <label for="id"> leaga eticheta de camp. Fiecare camp trimis are nevoie de atributul name. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>048 · Formulare HTML</title>
+  </head>
+  <body>
+    <h1>Formulare HTML</h1>
+
+    <!-- action = unde se trimit datele (aici: aceeasi pagina), method = GET/POST -->
+    <form action="" method="get">
+      <!-- <label> = eticheta pentru un camp de formular; for="pnume" = id-ul campului caruia ii
+           apartine eticheta -->
+      <label for="pnume">Prenume:</label>
+      <!-- <br> = trecere fortata la randul urmator (tag fara inchidere) -->
+      <br>
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="text" = tipul
+           elementului sau al campului -> camp de text pe un rand; id="pnume" = identificator unic
+           al elementului in pagina; name="prenume" = numele campului, trimis impreuna cu valoarea;
+           value="Ana" = valoarea elementului -->
+      <input type="text" id="pnume" name="prenume" value="Ana">
+      <br>
+      <label for="nume">Nume:</label>
+      <br>
+      <input type="text" id="nume" name="nume" value="Pop">
+      <br>
+      <br>
+
+      <!-- radio: o singura optiune din grup (acelasi name) -->
+      <input type="radio" id="html" name="limbaj" value="HTML" checked>
+      <label for="html">HTML</label>
+      <input type="radio" id="css" name="limbaj" value="CSS">
+      <label for="css">CSS</label>
+      <br>
+
+      <!-- checkbox: zero sau mai multe optiuni -->
+      <input type="checkbox" id="v1" name="vehicul" value="Bicicletă">
+      <label for="v1">Am bicicletă</label>
+      <br>
+      <br>
+
+      <input type="submit" value="Trimite">
+    </form>
+    <!-- <p> = paragraf de text -->
+    <p>
+      După trimitere, datele apar în bara de adrese, după semnul
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>?</code>
+      .
+    </p>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- 011 - Citate si referinte: Elemente pentru citate, abrevieri, adrese si titluri de opere. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>011 · Citate si referinte</title>
+  </head>
+  <body>
+    <h1>Citate si referinte</h1>
+
+    <!-- <blockquote>: citat lung, cu sursa in cite -->
+    <blockquote cite="https://www.worldwildlife.org/who/index.html">
+      WWF lucrează de peste 50 de ani pentru protejarea naturii.
+    </blockquote>
+
+    <!-- <q>: citat scurt (ghilimelele sunt adaugate automat) -->
+    <p>
+      Scopul WWF:
+      <!-- <q> = citat scurt, afisat intre ghilimele -->
+      <q>Să construim un viitor în armonie cu natura.</q>
+    </p>
+
+    <!-- <abbr>: abreviere, explicata in title -->
+    <p>
+      <!-- <abbr> = abreviere; textul complet se pune in atributul title; title="World Health
+           Organization" = informatie suplimentara afisata la trecerea mouse-ului -->
+      <abbr title="World Health Organization">WHO</abbr>
+      a fost fondată în 1948.
+    </p>
+
+    <!-- <address>: date de contact -->
+    <address>
+      Scris de Ion Popescu
+      <!-- <br> = trecere fortata la randul urmator (tag fara inchidere) -->
+      <br>
+      Str. Exemplu 1, Iași
+    </address>
+
+    <!-- <cite>: titlul unei opere; <bdo>: directia textului -->
+    <p>
+      <!-- <cite> = titlul unei lucrari (carte, film, pictura) -->
+      <cite>Țipătul</cite>
+      de Edvard Munch.
+    </p>
+    <!-- <bdo> = suprascrie directia textului (bi-directional override); dir="rtl" = directia
+         textului (ltr = stanga-dreapta, rtl = dreapta-stanga) -> text de la dreapta la stanga -->
+    <bdo dir="rtl">Text scris de la dreapta la stânga</bdo>
+  </body>
+</html>

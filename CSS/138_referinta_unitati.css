@@ -1,0 +1,24 @@
+/* 138 - Referinta unitati: Referinta unitatilor: aceeasi valoare numerica (5) in unitati diferite si latimea rezultata in pixeli. */
+
+.bara {
+  /* height = inaltimea elementului; 20px: px = pixel, unitate absoluta pentru ecran */
+  height: 20px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     #2196f3 = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #2196f3;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 2px 0;
+}
+.rand {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+  /* align-items = aliniaza elementele pe axa transversala a containerului flex/grid; center =
+     centrat */
+  align-items: center;
+  /* gap = spatiul dintre randuri si coloane (flex/grid) */
+  gap: 10px;
+  /* font-family = familia de fonturi (prima disponibila este folosita); monospace = familie
+     generica de fonturi cu litere de latime egala */
+  font-family: monospace;
+}

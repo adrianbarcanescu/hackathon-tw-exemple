@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- 071 - Galerie de imagini: Galerie responsive: fiecare element are imagine + descriere; latimea se schimba cu media queries (4 -> 2 -> 1 coloane). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>071 · Galerie de imagini</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="071_galerie_de_imagini.css">
+  </head>
+  <body>
+    <h1>Galerie de imagini</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="galerie"
+         = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="galerie">
+      <!-- <figure> = continut autonom (imagine, diagrama, cod) cu legenda optionala -->
+      <figure>
+        <!-- <img> = imagine (tag fara inchidere); src="../assets/img_5terre.jpg" = adresa (calea)
+             fisierului folosit; alt="Cinque Terre" = text alternativ, afisat daca imaginea nu se
+             incarca si citit de cititoarele de ecran -->
+        <img src="../assets/img_5terre.jpg" alt="Cinque Terre">
+        <!-- <figcaption> = legenda pentru elementul <figure> -->
+        <figcaption>Cinque Terre</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img_forest.jpg" alt="Pădure">
+        <figcaption>Pădure</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img_lights.jpg" alt="Aurora">
+        <figcaption>Aurora boreală</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img_mountains.jpg" alt="Munți">
+        <figcaption>Munți</figcaption>
+      </figure>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+/* 099 - Proprietatea object-position: object-position alege ce parte a imaginii se vede cand folosim object-fit: cover (sau none). */
+
+img {
+  /* width = latimea elementului; 150px: px = pixel, unitate absoluta pentru ecran */
+  width: 150px;
+  /* height = inaltimea elementului */
+  height: 250px;
+  /* object-fit = cum se incadreaza imaginea/videoclipul in containerul sau; cover = imaginea
+     acopera tot containerul, cu proportiile pastrate */
+  object-fit: cover;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie continua */
+  border: 1px solid;
+}
+.a {
+  /* object-position = pozitia imaginii in interiorul containerului; left = stanga */
+  object-position: left;
+}
+.b {
+  object-position: 80% 100%;
+}
+.c {
+  object-position: right;
+}

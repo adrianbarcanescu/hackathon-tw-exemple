@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- 104 - Noduri DOM: Creare si manipulare de noduri: createElement, createTextNode, appendChild, append, insertBefore, remove, removeChild, replaceChild. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>104 · Noduri DOM</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="104_noduri_dom.js" defer></script>
+  </head>
+  <body>
+    <h1>Noduri DOM</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza adauga() -->
+    <button onclick="adauga()">appendChild</button>
+    <button onclick="insereazaPrimul()">insertBefore</button>
+    <button onclick="stergeUltimul()">remove</button>
+    <button onclick="inlocuiestePrimul()">replaceChild</button>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; id="div1" =
+         identificator unic al elementului in pagina; <p> = paragraf de text -->
+    <div id="div1"><p>Paragraf existent</p></div>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- 085 - Metode HTTP: GET cere date (parametrii stau in URL, pot fi salvati ca semn de carte); POST trimite date in corpul cererii (nu apar in URL). Alte metode: PUT, DELETE, PATCH, HEAD. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>085 · Metode HTTP</title>
+  </head>
+  <body>
+    <h1>Metode HTTP</h1>
+
+    <!-- <form> = formular care colecteaza date de la utilizator; action = adresa la care se trimit
+         datele formularului; method="get" = metoda HTTP folosita la trimitere (get sau post) ->
+         datele se trimit in adresa URL (dupa ?) -->
+    <form action="" method="get">
+      <!-- <label> = eticheta pentru un camp de formular -->
+      <label>
+        Căutare (GET):
+        <!-- <input> = camp de introducere date; tipul se alege cu atributul type; name="q" = numele
+             campului, trimis impreuna cu valoarea; value="carte" = valoarea elementului -->
+        <input name="q" value="carte">
+      </label>
+      <!-- <button> = buton pe care utilizatorul poate da clic -->
+      <button>Trimite cu GET</button>
+    </form>
+    <!-- <p> = paragraf de text -->
+    <p>
+      URL după trimitere:
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>085_metode_http.html?q=carte</code>
+    </p>
+
+    <!-- <h2> = titlu de nivelul 2 -->
+    <h2>Cum arată o cerere POST</h2>
+    <!-- <pre> = text preformatat: pastreaza spatiile si randurile noi -->
+    <pre>
+POST https://example.com/salveaza
+Content-Type: application/x-www-form-urlencoded
+
+nume=Ana&amp;varsta=20</pre>
+  </body>
+</html>

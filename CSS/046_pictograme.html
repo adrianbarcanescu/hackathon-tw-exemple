@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- 046 - Pictograme CSS: Pictogramele pot veni dintr-o biblioteca (Google Icons, Font Awesome - necesita internet) sau din SVG local. Ambele se stilizeaza cu CSS (color, font-size). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>046 · Pictograme CSS</title>
+    <!-- <link> = leaga documentul de o resursa externa (de obicei o foaie de stil CSS);
+         rel="stylesheet" = relatia dintre document si resursa legata -> resursa legata este o foaie
+         de stil CSS; href="https://fonts.googleapis.com/icon?family=Material+Icons" = adresa (URL)
+         catre care duce legatura sau resursa -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="046_pictograme.css">
+  </head>
+  <body>
+    <h1>Pictograme CSS</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Google Material Icons (online):
+      <!-- <i> = text intr-o voce diferita (afisat inclinat); class="material-icons" = numele clasei
+           CSS; poate fi folosit de mai multe elemente -->
+      <i class="material-icons">cloud</i>
+      <!-- style = reguli CSS aplicate direct elementului (stil inline): color = culoarea textului
+           (red = nume de culoare predefinit) -->
+      <i class="material-icons" style="color: red">favorite</i>
+      <!-- font-size = marimea textului (48px: px = pixel, unitate absoluta pentru ecran) -->
+      <i class="material-icons" style="font-size: 48px">attachment</i>
+    </p>
+    <p>
+      SVG local (offline):
+      <!-- <svg> = container pentru grafica vectoriala (Scalable Vector Graphics); width="24" =
+           latimea, in pixeli; height="24" = inaltimea, in pixeli -->
+      <svg class="icon" width="24" height="24">
+        <!-- <polygon> = poligon SVG (forma inchisa din linii drepte); points = lista punctelor
+             poligonului (SVG) -->
+        <polygon points="12,2 15,9 22,9 16,14 18,22 12,17 6,22 8,14 2,9 9,9"></polygon>
+      </svg>
+    </p>
+  </body>
+</html>

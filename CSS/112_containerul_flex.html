@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- 112 - Containerul flex: Proprietatile containerului: flex-direction, flex-wrap, flex-flow, justify-content (axa principala), align-items (axa secundara), align-content (randuri multiple), gap. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>112 · Containerul flex</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="112_containerul_flex.css">
+  </head>
+  <body>
+    <h1>Containerul flex</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>justify-content: center; align-items: center</p>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare;
+         class="container" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="container">
+      <div>1</div>
+      <div>2</div>
+      <div>3</div>
+    </div>
+    <p>justify-content: space-between</p>
+    <!-- style = reguli CSS aplicate direct elementului (stil inline): justify-content = aliniaza
+         elementele pe axa principala a containerului (space-between = spatiu egal intre elemente) -->
+    <div class="container" style="justify-content: space-between">
+      <div>1</div>
+      <div>2</div>
+      <div>3</div>
+    </div>
+    <p>flex-direction: column</p>
+    <!-- flex-direction = directia axei principale a containerului flex (column = pe coloana
+         (vertical)) -->
+    <div class="container" style="flex-direction: column">
+      <div>1</div>
+      <div>2</div>
+      <div>3</div>
+    </div>
+  </body>
+</html>

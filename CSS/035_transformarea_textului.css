@@ -1,0 +1,13 @@
+/* 035 - Transformarea textului: text-transform: uppercase, lowercase, capitalize. */
+
+.u {
+  /* text-transform = transforma literele (majuscule, minuscule, capitalizare); uppercase = toate
+     literele mari */
+  text-transform: uppercase;
+}
+.l {
+  text-transform: lowercase;
+}
+.c {
+  text-transform: capitalize;
+}

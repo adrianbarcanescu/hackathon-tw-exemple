@@ -1,0 +1,35 @@
+/* 066 - Opacitate CSS: opacity (0-1) face transparent intregul element, inclusiv copiii. Pentru transparenta doar pe fundal se foloseste rgba(). */
+
+.o5 {
+  /* opacity = opacitatea elementului (0 = transparent, 1 = opac) */
+  opacity: 0.5;
+}
+.hover {
+  opacity: 0.5;
+  /* transition = trecere lina intre doua valori: proprietate, durata, functie de timp; 0.3s: s =
+     secunde */
+  transition: opacity 0.3s;
+}
+/* selectorul ".hover:hover": .hover = elementele cu class="hover"; :hover = pseudo-clasa: cand
+   mouse-ul este deasupra elementului */
+.hover:hover {
+  opacity: 1;
+}
+.fundal {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     url(cale) = adresa unui fisier (imagine, font); center = centrat; cover = imaginea acopera tot
+     containerul, cu proportiile pastrate; "../assets/img_forest.jpg" = text (nume de font, continut
+     sau adresa) */
+  background: url("../assets/img_forest.jpg") center / cover;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 30px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 30px;
+  /* margin-top = marginea exterioara de sus */
+  margin-top: 8px;
+}
+.caseta {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 16px;
+  /* font-weight = grosimea fontului (normal, bold); bold = text ingrosat */
+  font-weight: bold;
+}

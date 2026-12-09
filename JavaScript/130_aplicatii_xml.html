@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- 130 - Aplicatii XML: Aplicatie XML: catalogul de CD-uri se incarca o data, apoi navighezi prin el (anterior/urmator) si afisezi detaliile CD-ului ales, fara alte cereri la server. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>130 · Aplicatii XML</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="130_aplicatii_xml.js" defer></script>
+  </head>
+  <body>
+    <h1>Aplicatii XML</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; id="detalii" =
+         identificator unic al elementului in pagina -->
+    <div id="detalii">Se încarcă...</div>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza anterior() -->
+    <button onclick="anterior()">&lt; Anterior</button>
+    <button onclick="urmator()">Următor &gt;</button>
+  </body>
+</html>

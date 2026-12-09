@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- 109 - Obiectul location: window.location contine adresa paginii: href, hostname, pathname, protocol, port, search, hash. assign(url) incarca alta pagina; reload() o reincarca. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>109 · Obiectul location</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="109_locatia.js" defer></script>
+  </head>
+  <body>
+    <h1>Obiectul location</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza navigheaza() -->
+    <button onclick="navigheaza()">location.assign</button>
+    <button onclick="adaugaHash()">Setează hash</button>
+    <button onclick="location.reload()">reload</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

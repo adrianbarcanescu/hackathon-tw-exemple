@@ -1,0 +1,10 @@
+/* 012 - Imagine de fundal: background-image: url(...) pune o imagine pe fundalul unui element. Implicit, imaginea se repeta pe orizontala si verticala. */
+
+.cutie {
+  /* background-image = imaginea de fundal a elementului; url(cale) = adresa unui fisier (imagine,
+     font); "../assets/paper.gif" = text (nume de font, continut sau adresa) */
+  background-image: url("../assets/paper.gif");
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 20px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 20px;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- 002 - Introducere in JavaScript: JavaScript poate schimba continutul HTML, atributele, stilurile si poate ascunde/afisa elemente. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>002 · Introducere in JavaScript</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="002_introducere.js" defer></script>
+  </head>
+  <body>
+    <h1>Introducere in JavaScript</h1>
+
+    <!-- <p> = paragraf de text; id="demo" = identificator unic al elementului in pagina -->
+    <p id="demo">Text inițial.</p>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza continut() -->
+    <button onclick="continut()">Conținut</button>
+    <button onclick="stil()">Stil</button>
+    <button onclick="ascunde()">Ascunde</button>
+    <button onclick="arata()">Arată</button>
+    <p>
+      <!-- <img> = imagine (tag fara inchidere); src="../assets/pic_bulboff.gif" = adresa (calea)
+           fisierului folosit; alt="Bec" = text alternativ, afisat daca imaginea nu se incarca si
+           citit de cititoarele de ecran; width="50" = latimea, in pixeli -->
+      <img id="bec" src="../assets/pic_bulboff.gif" alt="Bec" width="50">
+      <button onclick="aprinde()">Aprinde becul</button>
+    </p>
+  </body>
+</html>

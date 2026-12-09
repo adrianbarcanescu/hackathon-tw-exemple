@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!-- 142 - Valori implicite: Fiecare element are stiluri implicite date de browser (h1 mare si bold, p cu margini, a subliniat). Exemplul afiseaza cateva valori implicite citite din pagina. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>142 · Valori implicite</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="142_valori_implicite.css">
+  </head>
+  <body>
+    <h1>Valori implicite</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare -->
+    <div>
+      <!-- <h1> = titlu de nivelul 1 (cel mai important) -->
+      <h1>h1</h1>
+      <!-- <p> = paragraf de text -->
+      <p>p</p>
+      <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; href="#" = adresa (URL)
+           catre care duce legatura sau resursa -->
+      <a href="#">a</a>
+      <!-- <ul> = lista neordonata (cu buline) -->
+      <ul>
+        <!-- <li> = element (rand) al unei liste -->
+        <li>li</li>
+      </ul>
+      <!-- <button> = buton pe care utilizatorul poate da clic -->
+      <button>button</button>
+      <!-- <strong> = text important (afisat ingrosat) -->
+      <strong>strong</strong>
+    </div>
+    <p>Valorile implicite (stilul browserului):</p>
+    <!-- <table> = tabel -->
+    <table>
+      <!-- <tbody> = ?? tag fara explicatie -->
+      <tbody>
+        <!-- <tr> = rand de tabel -->
+        <tr>
+          <!-- <th> = celula de antet dintr-un tabel (ingrosata si centrata) -->
+          <th>element</th>
+          <th>display</th>
+          <th>font-size</th>
+          <th>font-weight</th>
+          <th>margin-top</th>
+          <th>color</th>
+          <th>text-decoration-line</th>
+        </tr>
+        <tr>
+          <!-- <td> = celula de date dintr-un tabel -->
+          <td>h1</td>
+          <td>block</td>
+          <td>32px</td>
+          <td>700</td>
+          <td>21.44px</td>
+          <td>rgb(0, 0, 0)</td>
+          <td>none</td>
+        </tr>
+        <tr>
+          <td>p</td>
+          <td>block</td>
+          <td>16px</td>
+          <td>400</td>
+          <td>16px</td>
+          <td>rgb(0, 0, 0)</td>
+          <td>none</td>
+        </tr>
+        <tr>
+          <td>a</td>
+          <td>inline</td>
+          <td>16px</td>
+          <td>400</td>
+          <td>0px</td>
+          <td>rgb(0, 0, 238)</td>
+          <td>underline</td>
+        </tr>
+        <tr>
+          <td>ul</td>
+          <td>block</td>
+          <td>16px</td>
+          <td>400</td>
+          <td>16px</td>
+          <td>rgb(0, 0, 0)</td>
+          <td>none</td>
+        </tr>
+        <tr>
+          <td>li</td>
+          <td>list-item</td>
+          <td>16px</td>
+          <td>400</td>
+          <td>0px</td>
+          <td>rgb(0, 0, 0)</td>
+          <td>none</td>
+        </tr>
+        <tr>
+          <td>button</td>
+          <td>inline-block</td>
+          <td>13.3333px</td>
+          <td>400</td>
+          <td>0px</td>
+          <td>rgb(0, 0, 0)</td>
+          <td>none</td>
+        </tr>
+        <tr>
+          <td>strong</td>
+          <td>inline</td>
+          <td>16px</td>
+          <td>700</td>
+          <td>0px</td>
+          <td>rgb(0, 0, 0)</td>
+          <td>none</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- 110 - Obiectul history: window.history pastreaza paginile vizitate in tab: back() (inapoi), forward() (inainte), go(n), length. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>110 · Obiectul history</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="110_istoricul.js" defer></script>
+  </head>
+  <body>
+    <h1>Obiectul history</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza back() -->
+    <button onclick="history.back()">Înapoi</button>
+    <button onclick="history.forward()">Înainte</button>
+    <button onclick="history.go(-2)">go(-2)</button>
+    <!-- <p> = paragraf de text -->
+    <p>
+      <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune;
+           href="001_tutorial_javascript.html" = adresa (URL) catre care duce legatura sau resursa -->
+      <a href="001_tutorial_javascript.html">Mergi la alt capitol</a>
+      , apoi revino cu „Înapoi”.
+    </p>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

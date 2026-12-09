@@ -1,0 +1,32 @@
+/* 085 - Degradeuri CSS: linear-gradient(directie, culoare1, culoare2, ...): tranzitie lina intre culori. Directia: to right, to bottom right sau unghi (ex. 45deg); se pot adauga transparente si repetari. */
+
+div {
+  /* height = inaltimea elementului; 60px: px = pixel, unitate absoluta pentru ecran */
+  height: 60px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 6px 0;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 6px;
+}
+.a {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     linear-gradient(directie, culori) = degrade liniar; yellow = nume de culoare predefinit */
+  background: linear-gradient(red, yellow);
+}
+.b {
+  background: linear-gradient(to right, red, yellow);
+}
+.c {
+  background: linear-gradient(to bottom right, red, yellow);
+}
+.d {
+  background: linear-gradient(45deg, red, orange, yellow, green, blue, indigo, violet);
+  /* color = culoarea textului */
+  color: white;
+}
+.e {
+  background: linear-gradient(to right, rgba(255, 0, 0, 0), rgba(255, 0, 0, 1));
+}
+.f {
+  background: repeating-linear-gradient(45deg, red, yellow 10%, green 20%);
+}

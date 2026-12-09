@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- 063 - Combinatori CSS: Combinatori: descendent (spatiu), copil direct (>), frate imediat urmator (+), frati urmatori (~). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>063 · Combinatori CSS</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="063_combinatori.css">
+  </head>
+  <body>
+    <h1>Combinatori CSS</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="parinte"
+         = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="parinte">
+      <!-- <p> = paragraf de text -->
+      <p>1. Copil direct al lui div</p>
+      <!-- <section> = sectiune tematica a documentului; <p> = paragraf de text -->
+      <section><p>2. Descendent (nepot) al lui div</p></section>
+      <p>3. Copil direct al lui div</p>
+    </div>
+    <p>4. Primul frate după div (+)</p>
+    <p>5. Alt frate după div (~)</p>
+  </body>
+</html>

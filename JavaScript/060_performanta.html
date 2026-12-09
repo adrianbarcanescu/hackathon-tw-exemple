@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- 060 - Performanta JavaScript: Performanta: scoate din bucle calculele repetate, acceseaza DOM-ul cat mai rar, construieste HTML-ul o singura data, evita variabilele inutile. Exemplul masoara diferenta. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>060 · Performanta JavaScript</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="060_performanta.js" defer></script>
+  </head>
+  <body>
+    <h1>Performanta JavaScript</h1>
+
+    <!-- <ul> = lista neordonata (cu buline); id="lista" = identificator unic al elementului in
+         pagina; style = reguli CSS aplicate direct elementului (stil inline): height = inaltimea
+         elementului (80px: px = pixel, unitate absoluta pentru ecran); overflow = ce se intampla cu
+         continutul care nu incape in element (auto = valoare calculata automat de browser) -->
+    <ul id="lista" style="height: 80px; overflow: auto"></ul>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

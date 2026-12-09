@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- 112 - Ferestre popup: Ferestre de dialog: alert() (mesaj), confirm() (OK/Anulare -> true/false), prompt() (cere un text). Blocheaza pagina pana la raspuns. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>112 · Ferestre popup</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="112_ferestre_popup.js" defer></script>
+  </head>
+  <body>
+    <h1>Ferestre popup</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza alerta() -->
+    <button onclick="alerta()">alert</button>
+    <button onclick="confirma()">confirm</button>
+    <button onclick="intreaba()">prompt</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

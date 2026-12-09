@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- 028 - Liste ordonate: <ol> numeroteaza elementele. type = 1, A, a, I, i; start = numarul de inceput; reversed = numarare inversa. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>028 · Liste ordonate</title>
+  </head>
+  <body>
+    <h1>Liste ordonate</h1>
+
+    <!-- <ol> = lista ordonata (numerotata); type="A" = tipul elementului sau al campului ->
+         numerotare cu litere mari -->
+    <ol type="A">
+      <!-- <li> = element (rand) al unei liste -->
+      <li>Litere mari</li>
+      <li>Litere mari</li>
+    </ol>
+    <ol type="i">
+      <li>Cifre romane mici</li>
+      <li>Cifre romane mici</li>
+    </ol>
+    <!-- start="50" = numarul de la care incepe numerotarea -->
+    <ol start="50">
+      <li>Începe de la 50</li>
+      <li>Continuă cu 51</li>
+    </ol>
+    <!-- reversed = numerotarea listei este descrescatoare -->
+    <ol reversed>
+      <li>Trei</li>
+      <li>Doi</li>
+      <li>Unu</li>
+    </ol>
+
+    <!-- Liste imbricate -->
+    <ol>
+      <li>
+        Pregătire
+        <ol type="a">
+          <li>Cumpără</li>
+          <li>Spală</li>
+        </ol>
+      </li>
+      <li>Gătire</li>
+    </ol>
+  </body>
+</html>

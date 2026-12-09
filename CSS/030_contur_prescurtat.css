@@ -1,0 +1,24 @@
+/* 030 - Proprietatea prescurtata outline: outline: latime stil culoare; (stilul este obligatoriu). Exemplu util: focus vizibil pe campuri. */
+
+p {
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara); 14px: px = pixel, unitate
+     absoluta pentru ecran */
+  margin: 14px 0;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 6px;
+}
+.a {
+  /* outline = contur desenat in afara bordurii: grosime, stil, culoare; dashed = linie intrerupta */
+  outline: dashed;
+}
+.b {
+  outline: dotted red;
+}
+.c {
+  outline: 5px solid yellow;
+}
+/* selectorul "input:focus": input = elementele <input> (camp de introducere date; tipul se alege cu
+   atributul type); :focus = pseudo-clasa: elementul care are focus */
+input:focus {
+  outline: 3px solid dodgerblue;
+}

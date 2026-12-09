@@ -1,0 +1,29 @@
+/* 059 - Tehnica clearfix: Daca un element plutitor este mai inalt decat containerul, iese din el. Solutia moderna (clearfix): display: flow-root pe container sau un ::after cu clear: both. */
+
+.cutie {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #4caf50 = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); 3px: px = pixel, unitate absoluta pentru
+     ecran; solid = linie continua */
+  border: 3px solid #4caf50;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 5px;
+}
+/* selectorul ".cutie img": .cutie = elementele cu class="cutie"; img = elementele <img> (imagine
+   (tag fara inchidere)); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.cutie img {
+  /* float = elementul pluteste la stanga sau la dreapta, iar textul il inconjoara; right = dreapta */
+  float: right;
+}
+/* Clearfix: containerul isi cuprinde elementele plutitoare */
+/* selectorul ".clearfix::after": .clearfix = elementele cu class="clearfix"; ::after =
+   pseudo-element care insereaza continut dupa continutul elementului */
+.clearfix::after {
+  /* content = continutul inserat de pseudo-elementele ::before si ::after; "" = text (nume de font,
+     continut sau adresa) */
+  content: "";
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); table = afisat ca
+     tabel */
+  display: table;
+  /* clear = nu permite elemente flotante pe partea indicata; both = ambele parti */
+  clear: both;
+}

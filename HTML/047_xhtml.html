@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- 047 - HTML si XHTML: XHTML = HTML scris dupa regulile stricte XML: DOCTYPE obligatoriu, elemente inchise si corect imbricate, litere mici, atribute cu ghilimele si valoare. Documentul de mai jos respecta aceste reguli (si este HTML valid). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>047 · HTML si XHTML</title>
+  </head>
+  <body>
+    <h1>HTML si XHTML</h1>
+
+    <!-- Elemente vide inchise cu> -->
+    <p>
+      Linie unu
+      <!-- <br> = trecere fortata la randul urmator (tag fara inchidere) -->
+      <br>
+      Linie doi
+    </p>
+    <!-- <hr> = linie orizontala care separa tematic continutul -->
+    <hr>
+    <!-- Atributele au mereu valoare (nu doar "checked") -->
+    <p>
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="checkbox" =
+           tipul elementului sau al campului -> casuta de bifat: zero sau mai multe optiuni;
+           checked="checked" = optiunea este bifata implicit -->
+      <input type="checkbox" checked="checked">
+      Bifat
+    </p>
+    <!-- Imbricare corecta: <b><i>...</i></b> -->
+    <p>
+      <!-- <b> = text ingrosat, fara importanta suplimentara; <i> = text intr-o voce diferita
+           (afisat inclinat) -->
+      <b><i>Text bold și italic</i></b>
+    </p>
+  </body>
+</html>

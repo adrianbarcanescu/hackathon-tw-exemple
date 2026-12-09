@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- 083 - Coduri de limba: Atributul lang indica limba continutului (cod ISO 639-1, optional cu tara: ro, en-US, fr-CA). Ajuta cititoarele de ecran, traducerea si stilizarea cu :lang(). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>083 · Coduri de limba</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      /* selectorul ":lang(fr)": :lang(fr) = pseudo-clasa: elementele cu o anumita limba (atributul
+         lang) */
+      :lang(fr) {
+        /* color = culoarea textului; blue = nume de culoare predefinit */
+        color: blue;
+      } /* stil doar pentru textul in franceza */
+      /* selectorul ":lang(en)": :lang(en) = pseudo-clasa: elementele cu o anumita limba (atributul
+         lang) */
+      :lang(en) {
+        /* font-style = stilul fontului (normal, italic, oblique); italic = text inclinat */
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Coduri de limba</h1>
+
+    <!-- <p> = paragraf de text; lang="ro" = limba continutului -->
+    <p lang="ro">Bună ziua!</p>
+    <p lang="en-US">Hello!</p>
+    <p lang="fr">Bonjour !</p>
+    <p lang="de">Guten Tag!</p>
+    <p lang="ja">こんにちは</p>
+    <!-- <ul> = lista neordonata (cu buline) -->
+    <ul>
+      <!-- <li> = element (rand) al unei liste -->
+      <li>
+        <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+        <code>ro</code>
+        = română
+      </li>
+      <li>
+        <code>en-US</code>
+        = engleză (Statele Unite)
+      </li>
+      <li>
+        <code>fr</code>
+        = franceză
+      </li>
+      <li>
+        <code>de</code>
+        = germană
+      </li>
+      <li>
+        <code>ja</code>
+        = japoneză
+      </li>
+    </ul>
+  </body>
+</html>

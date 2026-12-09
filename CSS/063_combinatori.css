@@ -1,0 +1,27 @@
+/* 063 - Combinatori CSS: Combinatori: descendent (spatiu), copil direct (>), frate imediat urmator (+), frati urmatori (~). */
+
+/* selectorul ".parinte p": .parinte = elementele cu class="parinte"; p = elementele <p> (paragraf
+   de text); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.parinte p {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     yellow = nume de culoare predefinit */
+  background: yellow;
+} /* toti descendentii <p> */
+/* selectorul ".parinte > p": .parinte = elementele cu class="parinte"; > = copil direct; p =
+   elementele <p> (paragraf de text) */
+.parinte > p {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 2px: px = pixel,
+     unitate absoluta pentru ecran; solid = linie continua */
+  border: 2px solid red;
+} /* doar copiii directi */
+/* selectorul ".parinte + p": .parinte = elementele cu class="parinte"; + = fratele imediat urmator;
+   p = elementele <p> (paragraf de text) */
+.parinte + p {
+  background: lightgreen;
+} /* primul <p> imediat dupa div */
+/* selectorul ".parinte ~ p": .parinte = elementele cu class="parinte"; ~ = toti fratii urmatori; p
+   = elementele <p> (paragraf de text) */
+.parinte ~ p {
+  /* color = culoarea textului */
+  color: blue;
+} /* toti <p> frati care urmeaza */

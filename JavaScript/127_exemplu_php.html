@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- 127 - Exemplu AJAX cu PHP: Sugestii la tastare: la fiecare tasta se trimite textul catre server (pe W3Schools, gethint.php?q=...). Fara server PHP, "serverul" este simulat aici de o functie care filtreaza o lista de nume. Codul PHP original este rezumat in comentariul de mai jos. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>127 · Exemplu AJAX cu PHP</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="127_exemplu_php.js" defer></script>
+  </head>
+  <body>
+    <h1>Exemplu AJAX cu PHP</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Scrie un prenume:
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; onkeyup = cod rulat
+           cand se elibereaza o tasta -> apeleaza arataSugestii() -->
+      <input onkeyup="arataSugestii(this.value)">
+    </p>
+    <p>
+      Sugestii:
+      <!-- <span> = container generic inline, pentru o portiune de text; id="sugestii" =
+           identificator unic al elementului in pagina -->
+      <span id="sugestii"></span>
+    </p>
+  </body>
+</html>

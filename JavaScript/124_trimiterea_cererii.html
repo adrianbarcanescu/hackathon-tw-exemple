@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- 124 - Trimiterea cererii: open(metoda, url, async): GET (date in URL, poate fi cache-uit; se adauga ?t= pentru date proaspete) sau POST (date in corp, cu setRequestHeader pentru tipul continutului). Exemplul construieste ambele cereri. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>124 · Trimiterea cererii</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="124_trimiterea_cererii.js" defer></script>
+  </head>
+  <body>
+    <h1>Trimiterea cererii</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza getCuCache() -->
+    <button onclick="getCuCache()">GET</button>
+    <button onclick="postDemo()">POST</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

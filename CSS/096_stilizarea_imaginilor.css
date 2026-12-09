@@ -1,0 +1,90 @@
+/* 096 - Stilizarea imaginilor: Imagini stilizate: rotunjite, miniatura cu bordura, responsive, centrate, card polaroid, filtre (filter) si text peste imagine. */
+
+img {
+  /* max-width = latimea maxima a elementului; 100%: % = procent (din dimensiunea parintelui sau din
+     valoarea maxima, dupa proprietate) */
+  max-width: 100%;
+  /* height = inaltimea elementului; auto = valoare calculata automat de browser */
+  height: auto;
+} /* responsive */
+.rotund {
+  /* width = latimea elementului; 150px: px = pixel, unitate absoluta pentru ecran */
+  width: 150px;
+  height: 150px;
+  /* object-fit = cum se incadreaza imaginea/videoclipul in containerul sau; cover = imaginea
+     acopera tot containerul, cu proportiile pastrate */
+  object-fit: cover;
+  /* border-radius = rotunjeste colturile elementului */
+  border-radius: 50%;
+}
+.mini {
+  width: 150px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #ddd = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 5px;
+}
+/* selectorul ".mini:hover": .mini = elementele cu class="mini"; :hover = pseudo-clasa: cand
+   mouse-ul este deasupra elementului */
+.mini:hover {
+  /* box-shadow = umbra elementului: deplasare x, deplasare y, estompare, culoare; rgba(rosu, verde,
+     albastru, alfa) = culoare RGB cu transparenta (alfa 0-1) */
+  box-shadow: 0 0 4px 2px rgba(0, 140, 186, 0.5);
+}
+.gri {
+  width: 150px;
+  /* filter = aplica efecte grafice (estompare, tonuri de gri etc.); grayscale(p) = transforma in
+     tonuri de gri (p = procent); blur(r) = estompeaza elementul cu raza r */
+  filter: grayscale(100%) blur(1px);
+}
+.polaroid {
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 10px 0;
+}
+/* selectorul ".polaroid img": .polaroid = elementele cu class="polaroid"; img = elementele <img>
+   (imagine (tag fara inchidere)); spatiu intre selectori = descendent (element aflat oriunde in
+   interior) */
+.polaroid img {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); block = element de
+     tip bloc: incepe pe rand nou si ocupa toata latimea */
+  display: block;
+}
+/* selectorul ".polaroid p": .polaroid = elementele cu class="polaroid"; p = elementele <p>
+   (paragraf de text); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.polaroid p {
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+  padding: 8px;
+  margin: 0;
+}
+.cu-text {
+  /* position = metoda de pozitionare (static, relative, absolute, fixed, sticky); relative =
+     pozitionat fata de pozitia sa normala */
+  position: relative;
+  width: 300px;
+}
+/* selectorul ".cu-text img": .cu-text = elementele cu class="cu-text"; img = elementele <img>
+   (imagine (tag fara inchidere)); spatiu intre selectori = descendent (element aflat oriunde in
+   interior) */
+.cu-text img {
+  display: block;
+}
+/* selectorul ".cu-text span": .cu-text = elementele cu class="cu-text"; span = elementele <span>
+   (container generic inline, pentru o portiune de text); spatiu intre selectori = descendent
+   (element aflat oriunde in interior) */
+.cu-text span {
+  position: absolute;
+  /* bottom = distanta fata de marginea de jos (pentru elemente pozitionate) */
+  bottom: 8px;
+  /* left = distanta fata de marginea din stanga (pentru elemente pozitionate) */
+  left: 16px;
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+  /* font-size = marimea textului; 1.3rem = 1.3 x 16px = 20.8px (rem = relativ la fontul de baza al
+     paginii; 1rem = 16px) */
+  font-size: 1.3rem;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- 034 - JavaScript in HTML: <script> contine sau incarca (src="...") cod JavaScript. <noscript> afiseaza continut alternativ daca JavaScript este dezactivat. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>034 · JavaScript in HTML</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="034_javascript_in_html.js" defer></script>
+  </head>
+  <body>
+    <h1>JavaScript in HTML</h1>
+
+    <!-- <p> = paragraf de text; id="demo" = identificator unic al elementului in pagina -->
+    <p id="demo">Text inițial.</p>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza schimba() -->
+    <button onclick="schimba()">Apasă-mă</button>
+    <p>
+      <!-- <img> = imagine (tag fara inchidere); src="../assets/pic_bulboff.gif" = adresa (calea)
+           fisierului folosit; alt="Bec" = text alternativ, afisat daca imaginea nu se incarca si
+           citit de cititoarele de ecran; width="50" = latimea, in pixeli -->
+      <img id="bec" src="../assets/pic_bulboff.gif" alt="Bec" width="50" onclick="aprinde()">
+      (clic pe bec)
+    </p>
+
+    <!-- <noscript> = continut afisat doar cand JavaScript este dezactivat -->
+    <noscript>Browserul tău nu suportă JavaScript!</noscript>
+  </body>
+</html>

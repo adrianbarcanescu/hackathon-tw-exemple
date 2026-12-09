@@ -1,0 +1,53 @@
+/* 114 - Flexbox responsiv: Aspect responsive cu Flexbox: pe ecrane late, rand; sub 800px, coloane una sub alta. flex-wrap: wrap + flex: 1 1 200px creeaza o grila de carduri care se adapteaza singura. */
+
+.rand {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+  /* flex-direction = directia axei principale a containerului flex; row = pe rand (orizontal) */
+  flex-direction: row;
+  /* gap = spatiul dintre randuri si coloane (flex/grid); 10px: px = pixel, unitate absoluta pentru
+     ecran */
+  gap: 10px;
+}
+.lateral {
+  /* flex = proprietate prescurtata pentru flex-grow, flex-shrink si flex-basis; 30%: % = procent
+     (din dimensiunea parintelui sau din valoarea maxima, dupa proprietate) */
+  flex: 30%;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     #f1f1f1 = culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru) */
+  background: #f1f1f1;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 20px;
+}
+.principal {
+  flex: 70%;
+  background: white;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie continua */
+  border: 1px solid #ccc;
+  padding: 20px;
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media (max-width: 800px) {
+  .rand {
+    flex-direction: column;
+  }
+}
+.carduri {
+  display: flex;
+  /* flex-wrap = elementele flex trec sau nu pe randul urmator; wrap = elementele trec pe randul
+     urmator cand nu incap */
+  flex-wrap: wrap;
+  gap: 10px;
+  /* margin-top = marginea exterioara de sus */
+  margin-top: 10px;
+}
+/* selectorul ".carduri > div": .carduri = elementele cu class="carduri"; > = copil direct; div =
+   elementele <div> (container generic de tip bloc, folosit pentru grupare si stilizare) */
+.carduri > div {
+  flex: 1 1 200px;
+  background: DodgerBlue;
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+  padding: 30px;
+}

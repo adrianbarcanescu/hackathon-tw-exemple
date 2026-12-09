@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- 153 - Exemple pentru browser: Exemple BOM: window (dimensiuni), screen, location, history, navigator, timere si dialoguri. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>153 · Exemple pentru browser</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="153_exemple_browser.js" defer></script>
+  </head>
+  <body>
+    <h1>Exemple pentru browser</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Secunde pe pagină (până la 10):
+      <!-- <b> = text ingrosat, fara importanta suplimentara; id="sec" = identificator unic al
+           elementului in pagina -->
+      <b id="sec">0</b>
+    </p>
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza alert() -->
+    <button onclick="alert('Salut din BOM!')">alert</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

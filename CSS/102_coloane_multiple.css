@@ -1,0 +1,19 @@
+/* 102 - Coloane multiple: Text pe coloane ca in ziare: column-count, column-gap, column-rule, column-width, column-span (element care traverseaza toate coloanele). */
+
+.ziar {
+  /* column-count = numarul de coloane in care se imparte textul */
+  column-count: 3;
+  /* column-gap = spatiul dintre coloane; 40px: px = pixel, unitate absoluta pentru ecran */
+  column-gap: 40px;
+  /* column-rule = linia dintre coloane (grosime, stil, culoare); solid = linie continua; lightblue
+     = nume de culoare predefinit */
+  column-rule: 1px solid lightblue;
+  /* column-width = latimea recomandata a unei coloane */
+  column-width: 150px;
+}
+/* selectorul ".ziar h2": .ziar = elementele cu class="ziar"; h2 = elementele <h2> (titlu de nivelul
+   2); spatiu intre selectori = descendent (element aflat oriunde in interior) */
+.ziar h2 {
+  /* column-span = pe cate coloane se intinde elementul; all = toate proprietatile */
+  column-span: all;
+}

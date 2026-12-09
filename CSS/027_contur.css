@@ -1,0 +1,28 @@
+/* 027 - Contur (outline): outline este o linie trasata in afara bordurii; NU ocupa spatiu si nu face parte din box model. Stiluri ca la border: dotted, dashed, solid, double etc. */
+
+p {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 1px: px = pixel,
+     unitate absoluta pentru ecran; solid = linie continua; black = nume de culoare predefinit */
+  border: 1px solid black;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 6px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 16px 0;
+  /* outline-color = culoarea conturului */
+  outline-color: red;
+  /* outline-width = grosimea conturului */
+  outline-width: 3px;
+}
+.dotted {
+  /* outline-style = stilul conturului; dotted = linie punctata */
+  outline-style: dotted;
+}
+.dashed {
+  outline-style: dashed;
+}
+.solid {
+  outline-style: solid;
+}
+.double {
+  outline-style: double;
+}

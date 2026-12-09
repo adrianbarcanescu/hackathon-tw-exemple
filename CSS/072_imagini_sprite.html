@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 072 - Imagini sprite: Un sprite = o singura imagine cu mai multe pictograme; reduce numarul de cereri catre server. Afisam doar o parte din ea cu width/height si background-position. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>072 · Imagini sprite</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="072_imagini_sprite.css">
+  </head>
+  <body>
+    <h1>Imagini sprite</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Imaginea completă:
+      <!-- <img> = imagine (tag fara inchidere); src="../assets/img_navsprites.gif" = adresa (calea)
+           fisierului folosit; alt="sprite" = text alternativ, afisat daca imaginea nu se incarca si
+           citit de cititoarele de ecran -->
+      <img src="../assets/img_navsprites.gif" alt="sprite">
+    </p>
+    <!-- <ul> = lista neordonata (cu buline); class="nav" = numele clasei CSS; poate fi folosit de
+         mai multe elemente -->
+    <ul class="nav">
+      <!-- <li> = element (rand) al unei liste; <a> = legatura (link) catre alta pagina, fisier sau
+           sectiune; href="#" = adresa (URL) catre care duce legatura sau resursa; title="Acasa" =
+           informatie suplimentara afisata la trecerea mouse-ului -->
+      <li><a class="acasa" href="#" title="Acasă"></a></li>
+      <li><a class="inapoi" href="#" title="Înapoi"></a></li>
+      <li><a class="inainte" href="#" title="Înainte"></a></li>
+    </ul>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- 141 - JSON si PHP: PHP foloseste json_encode() (obiect -> JSON) si json_decode() (JSON -> obiect). Clientul JavaScript trimite parametri (ex. x={"limit":10}) si primeste un tablou JSON. Aici serverul PHP este simulat. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>141 · JSON si PHP</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="141_json_si_php.js" defer></script>
+  </head>
+  <body>
+    <h1>JSON si PHP</h1>
+
+    Număr de clienți:
+    <!-- <input> = camp de introducere date; tipul se alege cu atributul type; id="lim" =
+         identificator unic al elementului in pagina; type="number" = tipul elementului sau al
+         campului -> camp numeric; value="3" = valoarea elementului; min="1" = valoarea minima
+         permisa; max="5" = valoarea maxima permisa -->
+    <input id="lim" type="number" value="3" min="1" max="5">
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza cere() -->
+    <button onclick="cere()">Cere</button>
+    <!-- <ul> = lista neordonata (cu buline) -->
+    <ul id="lista"></ul>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

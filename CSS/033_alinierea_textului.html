@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 033 - Alinierea textului: text-align: left, right, center, justify; direction schimba directia textului, iar vertical-align aliniaza vertical elementele inline (ex. imagini). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>033 · Alinierea textului</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="033_alinierea_textului.css">
+  </head>
+  <body>
+    <h1>Alinierea textului</h1>
+
+    <!-- <h2> = titlu de nivelul 2; class="c" = numele clasei CSS; poate fi folosit de mai multe
+         elemente -->
+    <h2 class="c">center</h2>
+    <h2 class="r">right</h2>
+    <!-- <p> = paragraf de text -->
+    <p class="j">
+      justify: fiecare rând are aceeași lățime, iar marginile stânga și dreapta sunt drepte, ca în
+      ziare. Textul se întinde uniform pe toată lățimea paragrafului.
+    </p>
+    <p>
+      Imagine
+      <!-- <img> = imagine (tag fara inchidere); src="../assets/img_smallflower.jpg" = adresa
+           (calea) fisierului folosit; width="40" = latimea, in pixeli; alt = text alternativ,
+           afisat daca imaginea nu se incarca si citit de cititoarele de ecran -->
+      <img src="../assets/img_smallflower.jpg" width="40" class="sus" alt="">
+      vertical-align: top
+    </p>
+    <p class="rtl">direction: rtl</p>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+/* 043 - Fonturi Google: Fonturile Google se incarca cu <link> spre fonts.googleapis.com si se folosesc in font-family. Necesita internet; fara conexiune se aplica fontul de rezerva. */
+
+.sofia {
+  /* font-family = familia de fonturi (prima disponibila este folosita); cursive = familie generica
+     de fonturi caligrafice; "Sofia" = text (nume de font, continut sau adresa) */
+  font-family: "Sofia", cursive;
+  /* font-size = marimea textului; 2.5rem = 2.5 x 16px = 40px (rem = relativ la fontul de baza al
+     paginii; 1rem = 16px) */
+  font-size: 2.5rem;
+}
+.trirong {
+  font-family: "Trirong", serif;
+  font-size: 1.6rem;
+  /* text-shadow = umbra textului: deplasare x, deplasare y, estompare, culoare; #ababab = culoare
+     in format hexazecimal (#RRGGBB: rosu, verde, albastru); 3px: px = pixel, unitate absoluta
+     pentru ecran */
+  text-shadow: 3px 3px 3px #ababab;
+}

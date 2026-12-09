@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- 113 - Evenimente de timp: setTimeout(functie, ms) ruleaza o data dupa o intarziere; setInterval(functie, ms) repeta. clearTimeout / clearInterval le opresc. Exemplu: ceas digital si cronometru cu intarziere. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>113 · Evenimente de timp</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="113_evenimente_de_timp.js" defer></script>
+  </head>
+  <body>
+    <h1>Evenimente de timp</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      Ceas:
+      <!-- <b> = text ingrosat, fara importanta suplimentara; id="ceas" = identificator unic al
+           elementului in pagina -->
+      <b id="ceas"></b>
+      <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la
+           clic -> apeleaza clearInterval() -->
+      <button onclick="clearInterval(ceas)">Oprește ceasul</button>
+    </p>
+    <button onclick="porneste()">Alertă peste 3 s</button>
+    <button onclick="anuleaza()">Anulează</button>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+/* 036 - Spatierea textului: text-indent (indentarea primului rand), letter-spacing, line-height, word-spacing, white-space (nowrap = fara impartire pe randuri). */
+
+p {
+  /* max-width = latimea maxima a elementului; 400px: px = pixel, unitate absoluta pentru ecran */
+  max-width: 400px;
+}
+.i {
+  /* text-indent = indentarea primului rand al textului */
+  text-indent: 50px;
+}
+.l {
+  /* letter-spacing = spatiul dintre litere */
+  letter-spacing: 5px;
+}
+.h {
+  /* line-height = inaltimea liniei de text; 2 = numar fara unitate: de 2 ori marimea fontului */
+  line-height: 2;
+}
+.w {
+  /* word-spacing = spatiul dintre cuvinte */
+  word-spacing: 20px;
+}
+.n {
+  /* white-space = modul in care sunt tratate spatiile albe si randurile noi; nowrap = textul nu
+     trece pe randul urmator */
+  white-space: nowrap;
+  /* overflow = ce se intampla cu continutul care nu incape in element; hidden = ascuns */
+  overflow: hidden;
+  /* text-overflow = cum este semnalat textul care nu incape; ellipsis = textul taiat se termina cu
+     "..." */
+  text-overflow: ellipsis;
+}

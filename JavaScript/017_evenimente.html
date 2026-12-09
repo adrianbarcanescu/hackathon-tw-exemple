@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- 017 - Evenimente JavaScript: Evenimentele sunt lucruri care se intampla in pagina (clic, incarcare, tastare, mouse). JavaScript reactioneaza prin atribute on... sau addEventListener. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>017 · Evenimente JavaScript</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="017_evenimente.js" defer></script>
+  </head>
+  <body>
+    <h1>Evenimente JavaScript</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza afiseazaData() -->
+    <button onclick="afiseazaData()">Ce oră este?</button>
+    <!-- <p> = paragraf de text; id="demo" = identificator unic al elementului in pagina -->
+    <p id="demo"></p>
+    <!-- <input> = camp de introducere date; tipul se alege cu atributul type; placeholder="Scrie
+         ceva..." = text indicativ afisat cand campul este gol -->
+    <input id="camp" placeholder="Scrie ceva...">
+    <!-- <span> = container generic inline, pentru o portiune de text -->
+    <span id="ecou"></span>
+    <!-- onmouseover = cod rulat cand mouse-ul intra peste element; onmouseout = cod rulat cand
+         mouse-ul paraseste elementul -->
+    <p onmouseover="this.style.color = 'red'" onmouseout="this.style.color = ''">Treci cu mouse-ul</p>
+  </body>
+</html>

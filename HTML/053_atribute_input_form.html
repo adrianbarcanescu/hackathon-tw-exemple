@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- 053 - Atributele form pentru input: Atributele form* apartin campurilor, dar suprascriu setarile formularului: form (camp in afara formularului), formaction, formmethod, formtarget, formnovalidate. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>053 · Atributele form pentru input</title>
+  </head>
+  <body>
+    <h1>Atributele form pentru input</h1>
+
+    <!-- <form> = formular care colecteaza date de la utilizator; action = adresa la care se trimit
+         datele formularului; method="get" = metoda HTTP folosita la trimitere (get sau post) ->
+         datele se trimit in adresa URL (dupa ?); id="f1" = identificator unic al elementului in
+         pagina -->
+    <form action="" method="get" id="f1">
+      <!-- <label> = eticheta pentru un camp de formular; for="pn" = id-ul campului caruia ii
+           apartine eticheta -->
+      <label for="pn">Prenume:</label>
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="text" = tipul
+           elementului sau al campului -> camp de text pe un rand; name="prenume" = numele campului,
+           trimis impreuna cu valoarea; required = campul este obligatoriu -->
+      <input type="text" id="pn" name="prenume" required>
+      <!-- value="Trimite normal" = valoarea elementului -->
+      <input type="submit" value="Trimite normal">
+      <!-- formnovalidate: acest buton ignora validarea (required) -->
+      <input type="submit" formnovalidate value="Trimite fără validare">
+      <!-- formtarget: rezultatul se deschide in tab nou -->
+      <input type="submit" formtarget="_blank" value="Trimite în tab nou">
+    </form>
+
+    <!-- form="f1": campul este in afara <form>, dar apartine formularului f1 -->
+    <p>
+      <label for="nm">Nume (în afara formularului):</label>
+      <!-- form="f1" = id-ul formularului caruia ii apartine campul -->
+      <input type="text" id="nm" name="nume" form="f1">
+    </p>
+    <!-- <p> = paragraf de text -->
+    <p>
+      După trimitere, datele apar în bara de adrese, după semnul
+      <!-- <code> = fragment de cod de calculator (font monospatiat) -->
+      <code>?</code>
+      .
+    </p>
+  </body>
+</html>

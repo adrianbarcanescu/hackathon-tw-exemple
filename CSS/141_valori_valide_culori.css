@@ -1,0 +1,9 @@
+/* 141 - Valori valide pentru culori: Toate formele valide de culoare in CSS: nume, HEX (#rgb, #rrggbb, #rrggbbaa), rgb()/rgba(), hsl()/hsla(), currentcolor, transparent. */
+
+div {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 6px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 6px;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 3px 0;
+}

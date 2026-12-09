@@ -1,0 +1,56 @@
+/* 065 - Pseudo-elemente CSS: Un pseudo-element stilizeaza o parte a unui element: ::first-line, ::first-letter, ::before, ::after (insereaza continut), ::marker, ::selection. */
+
+.text {
+  /* max-width = latimea maxima a elementului; 400px: px = pixel, unitate absoluta pentru ecran */
+  max-width: 400px;
+}
+/* selectorul ".text::first-line": .text = elementele cu class="text"; ::first-line =
+   pseudo-element: primul rand al textului */
+.text::first-line {
+  /* color = culoarea textului; #ff0000 = culoare in format hexazecimal (#RRGGBB: rosu, verde,
+     albastru) */
+  color: #ff0000;
+  /* font-variant = varianta fontului (ex. small-caps = majuscule mici); small-caps = majuscule mici */
+  font-variant: small-caps;
+}
+/* selectorul ".text::first-letter": .text = elementele cu class="text"; ::first-letter =
+   pseudo-element: prima litera a textului */
+.text::first-letter {
+  /* font-size = marimea textului; 2.5em: em = relativ la marimea fontului elementului (2em = de 2
+     ori marimea fontului) */
+  font-size: 2.5em;
+  color: navy;
+  /* float = elementul pluteste la stanga sau la dreapta, iar textul il inconjoara; left = stanga */
+  float: left;
+  /* line-height = inaltimea liniei de text; 1 = numar fara unitate: de 1 ori marimea fontului */
+  line-height: 1;
+  /* margin-right = marginea exterioara din dreapta */
+  margin-right: 4px;
+}
+/* selectorul ".nota::before": .nota = elementele cu class="nota"; ::before = pseudo-element care
+   insereaza continut inaintea continutului elementului */
+.nota::before {
+  /* content = continutul inserat de pseudo-elementele ::before si ::after; " " = text (nume de
+     font, continut sau adresa) */
+  content: "★ ";
+  color: gold;
+}
+/* selectorul ".nota::after": .nota = elementele cu class="nota"; ::after = pseudo-element care
+   insereaza continut dupa continutul elementului */
+.nota::after {
+  content: " (nou)";
+  font-size: 0.6em;
+  color: gray;
+}
+/* selectorul "li::marker": li = elementele <li> (element (rand) al unei liste); ::marker =
+   pseudo-element: marcatorul unui element de lista */
+li::marker {
+  color: red;
+}
+/* selectorul "::selection": ::selection = pseudo-element: textul selectat de utilizator */
+::selection {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     yellow = nume de culoare predefinit */
+  background: yellow;
+  color: red;
+}

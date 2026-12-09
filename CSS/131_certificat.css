@@ -1,0 +1,39 @@
+/* 131 - Certificat CSS: Certificat realizat cu CSS: bordura dubla, fonturi serif, gradient si stiluri pentru tiparire (@media print). */
+
+.certificat {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #2196f3 = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); 12px: px = pixel, unitate absoluta pentru
+     ecran; double = linie dubla */
+  border: 12px double #2196f3;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 40px;
+  /* text-align = alinierea orizontala a textului; center = centrat */
+  text-align: center;
+  /* font-family = familia de fonturi (prima disponibila este folosita); Georgia = numele unui font;
+     serif = familie generica de fonturi cu serife */
+  font-family: Georgia, serif;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     linear-gradient(directie, culori) = degrade liniar; 135deg: deg = grade (unitate pentru
+     unghiuri) */
+  background: linear-gradient(135deg, #fff, #e3f2fd);
+}
+/* selectorul ".certificat h1": .certificat = elementele cu class="certificat"; h1 = elementele <h1>
+   (titlu de nivelul 1 (cel mai important)); spatiu intre selectori = descendent (element aflat
+   oriunde in interior) */
+.certificat h1 {
+  /* font-size = marimea textului; 4rem = 4 x 16px = 64px (rem = relativ la fontul de baza al
+     paginii; 1rem = 16px) */
+  font-size: 4rem;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 0;
+  /* color = culoarea textului */
+  color: #2196f3;
+}
+.mic {
+  /* text-transform = transforma literele (majuscule, minuscule, capitalizare); uppercase = toate
+     literele mari */
+  text-transform: uppercase;
+  /* letter-spacing = spatiul dintre litere */
+  letter-spacing: 3px;
+  color: #555;
+}

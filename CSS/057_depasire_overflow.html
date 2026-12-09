@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 057 - Depasirea continutului (overflow): overflow controleaza continutul care nu incape: visible (implicit), hidden, scroll, auto. overflow-x / overflow-y lucreaza pe o singura axa. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>057 · Depasirea continutului (overflow)</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="057_depasire_overflow.css">
+  </head>
+  <body>
+    <h1>Depasirea continutului (overflow)</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="visible"
+         = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="visible">
+      visible: Conținutul iese din cutie dacă este prea mult. Lorem ipsum dolor sit amet, consectetur
+      adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+    </div>
+    <div class="hidden">
+      hidden: Conținutul care nu încape este tăiat. Lorem ipsum dolor sit amet, consectetur adipiscing
+      elit, sed do eiusmod tempor incididunt ut labore.
+    </div>
+    <div class="scroll">
+      scroll: Apar mereu bare de derulare. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+      do eiusmod tempor incididunt ut labore.
+    </div>
+    <div class="auto">
+      auto: Bare de derulare doar la nevoie. Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+      sed do eiusmod tempor incididunt ut labore.
+    </div>
+  </body>
+</html>

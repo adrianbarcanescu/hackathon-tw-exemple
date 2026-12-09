@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- 119 - API Web Workers: Un Web Worker executa calcule grele intr-un fir separat, fara sa blocheze pagina. Comunicare: worker.postMessage() si onmessage. Codul worker-ului este creat aici dintr-un Blob. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>119 · API Web Workers</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="119_api_workers.js" defer></script>
+  </head>
+  <body>
+    <h1>API Web Workers</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; onclick = cod JavaScript rulat la clic
+         -> apeleaza calculeaza() -->
+    <button onclick="calculeaza()">Calculează</button>
+    <!-- <input> = camp de introducere date; tipul se alege cu atributul type; placeholder="Poti
+         scrie in timpul calculului" = text indicativ afisat cand campul este gol -->
+    <input placeholder="Poți scrie în timpul calculului">
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

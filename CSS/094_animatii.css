@@ -1,0 +1,56 @@
+/* 094 - Animatii CSS: @keyframes defineste etapele animatiei; animation o aplica: nume durata functie intarziere numar-repetari directie. */
+
+/* @keyframes = defineste etapele unei animatii */
+@keyframes sari {
+  0% {
+    /* transform = transforma elementul (mutare, rotire, scalare, inclinare); translateY(y) = muta
+       pe verticala */
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-80px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+/* @keyframes = defineste etapele unei animatii */
+@keyframes culori {
+  from {
+    /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie); red
+       = nume de culoare predefinit */
+    background: red;
+  }
+  to {
+    background: yellow;
+  }
+}
+.minge {
+  /* width = latimea elementului; 50px: px = pixel, unitate absoluta pentru ecran */
+  width: 50px;
+  /* height = inaltimea elementului */
+  height: 50px;
+  /* border-radius = rotunjeste colturile elementului; 50%: % = procent (din dimensiunea parintelui
+     sau din valoarea maxima, dupa proprietate) */
+  border-radius: 50%;
+  background: tomato;
+  /* margin-top = marginea exterioara de sus */
+  margin-top: 90px;
+  /* animation = aplica o animatie: nume, durata, functie de timp, repetari, directie; 1s: s =
+     secunde; ease-in-out = pornire si oprire lenta; infinite = se repeta la nesfarsit */
+  animation: sari 1s ease-in-out infinite;
+}
+.culoare {
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 20px;
+  margin-top: 20px;
+  animation: culori 2s linear infinite alternate;
+}
+/* Respectam utilizatorii care prefera mai putina miscare */
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media (prefers-reduced-motion: reduce) {
+  .minge,
+  .culoare {
+    animation: none;
+  }
+}

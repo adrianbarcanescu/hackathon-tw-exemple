@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- 106 - Schimbarea variabilelor din JavaScript: JavaScript poate citi variabilele cu getComputedStyle(...).getPropertyValue("-x") si le poate modifica cu style.setProperty("-x", valoare). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>106 · Schimbarea variabilelor din JavaScript</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="106_variabile_schimbate_din_js.css">
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="106_variabile_schimbate_din_js.js" defer></script>
+  </head>
+  <body>
+    <h1>Schimbarea variabilelor din JavaScript</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="cutie" =
+         numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="cutie">Culoarea vine din --culoare</div>
+    <!-- <p> = paragraf de text -->
+    <p>
+      <!-- <label> = eticheta pentru un camp de formular -->
+      <label>
+        Alege:
+        <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="color" =
+             tipul elementului sau al campului -> selector de culoare; id="c" = identificator unic
+             al elementului in pagina; value="#1e90ff" = valoarea elementului -->
+        <input type="color" id="c" value="#1e90ff">
+      </label>
+    </p>
+    <p id="valoare"></p>
+  </body>
+</html>

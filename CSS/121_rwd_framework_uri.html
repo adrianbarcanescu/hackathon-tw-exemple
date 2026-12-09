@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- 121 - Design responsiv - framework-uri: Framework-urile CSS (W3.CSS, Bootstrap) ofera clase gata facute pentru grile responsive. Aici W3.CSS este incarcat online (necesita internet): w3-row-padding + w3-third = 3 coloane. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>121 · Design responsiv - framework-uri</title>
+    <!-- <link> = leaga documentul de o resursa externa (de obicei o foaie de stil CSS);
+         rel="stylesheet" = relatia dintre document si resursa legata -> resursa legata este o foaie
+         de stil CSS; href="https://www.w3schools.com/w3css/4/w3.css" = adresa (URL) catre care duce
+         legatura sau resursa -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="121_rwd_framework_uri.css">
+  </head>
+  <body>
+    <h1>Design responsiv - framework-uri</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare;
+         class="w3-container w3-green" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="w3-container w3-green">
+      <!-- <h1> = titlu de nivelul 1 (cel mai important) -->
+      <h1>W3.CSS</h1>
+      <!-- <p> = paragraf de text -->
+      <p>Redimensionează fereastra.</p>
+    </div>
+    <div class="w3-row-padding">
+      <div class="w3-third">
+        <!-- <h2> = titlu de nivelul 2 -->
+        <h2>Londra</h2>
+        <p>Capitala Angliei.</p>
+      </div>
+      <div class="w3-third">
+        <h2>Paris</h2>
+        <p>Capitala Franței.</p>
+      </div>
+      <div class="w3-third">
+        <h2>Tokyo</h2>
+        <p>Capitala Japoniei.</p>
+      </div>
+    </div>
+  </body>
+</html>

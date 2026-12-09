@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- 117 - Design responsiv - vedere in grila: Grila de 12 coloane: fiecare clasa .col-N are latimea N x 8.33%. Coloanele plutesc una langa alta; box-sizing: border-box include padding-ul in latime. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>117 · Design responsiv - vedere in grila</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="117_rwd_vedere_grila.css">
+  </head>
+  <body>
+    <h1>Design responsiv - vedere in grila</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; class="rand" =
+         numele clasei CSS; poate fi folosit de mai multe elemente -->
+    <div class="rand">
+      <!-- <p> = paragraf de text -->
+      <div class="col-3 meniu"><p>Meniu (3/12)</p></div>
+      <div class="col-9">
+        <!-- <h2> = titlu de nivelul 2 -->
+        <h2>Conținut (9/12)</h2>
+        <!-- <p> = paragraf de text -->
+        <p>Lățimile se adună la 12 coloane.</p>
+      </div>
+    </div>
+  </body>
+</html>

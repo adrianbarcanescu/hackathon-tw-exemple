@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- 074 - Formulare CSS: Stilizarea formularelor: latime, padding, borduri, colturi, focus, campuri cu pictograma, textarea, select si butoane. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>074 · Formulare CSS</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="074_formulare.css">
+  </head>
+  <body>
+    <h1>Formulare CSS</h1>
+
+    <!-- <form> = formular care colecteaza date de la utilizator -->
+    <form>
+      <!-- <label> = eticheta pentru un camp de formular; for="n" = id-ul campului caruia ii
+           apartine eticheta -->
+      <label for="n">Nume</label>
+      <!-- <input> = camp de introducere date; tipul se alege cu atributul type; type="text" = tipul
+           elementului sau al campului -> camp de text pe un rand; id="n" = identificator unic al
+           elementului in pagina; placeholder="Numele tau" = text indicativ afisat cand campul este
+           gol -->
+      <input type="text" id="n" placeholder="Numele tău">
+      <label for="t">Țara</label>
+      <!-- <select> = lista derulanta de optiuni -->
+      <select id="t">
+        <!-- <option> = o optiune dintr-o lista <select> sau <datalist> -->
+        <option>România</option>
+        <option>Moldova</option>
+      </select>
+      <label for="m">Mesaj</label>
+      <!-- <textarea> = camp de text pe mai multe randuri -->
+      <textarea id="m" placeholder="Scrie ceva..."></textarea>
+      <!-- class="cauta" = numele clasei CSS; poate fi folosit de mai multe elemente -->
+      <input type="search" class="cauta" placeholder="Caută...">
+      <!-- value="Trimite" = valoarea elementului -->
+      <input type="submit" value="Trimite">
+    </form>
+  </body>
+</html>

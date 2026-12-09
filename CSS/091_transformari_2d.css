@@ -1,0 +1,34 @@
+/* 091 - Transformari 2D: transform: translate(x, y), rotate(unghi), scale(x, y), skew(x, y), matrix(...). Transformarile nu afecteaza fluxul paginii; transform-origin stabileste punctul de pornire. */
+
+div {
+  /* width = latimea elementului; 200px: px = pixel, unitate absoluta pentru ecran */
+  width: 200px;
+  /* height = inaltimea elementului */
+  height: 60px;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     yellow = nume de culoare predefinit */
+  background: yellow;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; solid = linie continua */
+  border: 1px solid black;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 30px;
+  /* transition = trecere lina intre doua valori: proprietate, durata, functie de timp; 0.3s: s =
+     secunde */
+  transition: transform 0.3s;
+}
+.t {
+  /* transform = transforma elementul (mutare, rotire, scalare, inclinare); translate(x, y) = muta
+     elementul */
+  transform: translate(50px, 20px);
+}
+.r {
+  transform: rotate(20deg);
+}
+/* selectorul ".s:hover": .s = elementele cu class="s"; :hover = pseudo-clasa: cand mouse-ul este
+   deasupra elementului */
+.s:hover {
+  transform: scale(1.3);
+}
+.k {
+  transform: skew(20deg, 10deg);
+}

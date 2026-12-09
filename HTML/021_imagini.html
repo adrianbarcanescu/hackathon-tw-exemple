@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- 021 - Imagini HTML: <img> este element vid; atribute obligatorii: src (calea) si alt (text alternativ). Dimensiunea se da cu width/height sau cu CSS; imaginea poate pluti (float) langa text. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>021 · Imagini HTML</title>
+  </head>
+  <body>
+    <h1>Imagini HTML</h1>
+
+    <!-- Imagine simpla cu dimensiuni -->
+    <img src="../assets/pic_trulli.jpg" alt="Trulli, Italia" width="300" height="200">
+
+    <!-- Dimensiune prin CSS -->
+    <img src="../assets/img_girl.jpg" alt="Fată" style="width: 120px; height: 144px">
+
+    <!-- Imagine plutitoare: textul o inconjoara -->
+    <p>
+      <!-- <img> = imagine (tag fara inchidere); src="../assets/img_smallflower.jpg" = adresa
+           (calea) fisierului folosit; alt="Floare" = text alternativ, afisat daca imaginea nu se
+           incarca si citit de cititoarele de ecran; style = reguli CSS aplicate direct elementului
+           (stil inline): float = elementul pluteste la stanga sau la dreapta, iar textul il
+           inconjoara (right = dreapta); width = latimea elementului (80px: px = pixel, unitate
+           absoluta pentru ecran) -->
+      <img src="../assets/img_smallflower.jpg" alt="Floare" style="float: right; width: 80px">
+      Imaginea din dreapta folosește float: right, iar textul curge în jurul ei.
+    </p>
+
+    <!-- Daca src este gresit, se afiseaza textul din alt -->
+    <p><img src="lipseste.jpg" alt="Imagine lipsă – se vede textul alternativ"></p>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- 102 - Ascultatori de evenimente: addEventListener(tip, functie, optiuni) ataseaza mai multi ascultatori aceluiasi element, fara sa-i suprascrie. removeEventListener ii elimina. useCapture alege captura sau propagare (bubbling). -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>102 · Ascultatori de evenimente</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="102_ascultatori_de_evenimente.js" defer></script>
+  </head>
+  <body>
+    <h1>Ascultatori de evenimente</h1>
+
+    <!-- <button> = buton pe care utilizatorul poate da clic; id="btn" = identificator unic al
+         elementului in pagina -->
+    <button id="btn">Clic</button>
+    <button id="scoate">Elimină ascultătorul 2</button>
+    <!-- <p> = paragraf de text -->
+    <p>
+      Lățime fereastră (resize):
+      <!-- <b> = text ingrosat, fara importanta suplimentara -->
+      <b id="w"></b>
+    </p>
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; style = reguli
+         CSS aplicate direct elementului (stil inline): padding = spatiul dintre continut si bordura
+         (spatiere interioara) (20px: px = pixel, unitate absoluta pentru ecran); background =
+         proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie) (#ddd = culoare
+         in format hexazecimal (#RRGGBB: rosu, verde, albastru)) -->
+    <div id="parinte" style="padding: 20px; background: #ddd">
+      Părinte
+      <button id="copil">Copil</button>
+    </div>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

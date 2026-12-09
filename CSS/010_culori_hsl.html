@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- 010 - Culori HSL: hsl(nuanta 0-360, saturatie %, luminozitate %); hsla adauga alfa. Misca glisorul ca sa vezi cum variaza nuanta. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>010 · Culori HSL</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="010_culori_hsl.css">
+  </head>
+  <body>
+    <h1>Culori HSL</h1>
+
+    <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare; style = reguli
+         CSS aplicate direct elementului (stil inline): background = proprietate prescurtata pentru
+         fundal (culoare, imagine, repetare, pozitie) (hsl(nuanta, saturatie, luminozitate) =
+         culoare HSL; 100%: % = procent (din dimensiunea parintelui sau din valoarea maxima, dupa
+         proprietate); 50%: % = procent (din dimensiunea parintelui sau din valoarea maxima, dupa
+         proprietate)) -->
+    <div style="background: hsl(200, 100%, 50%)">hsl(200, 100%, 50%)</div>
+    <div style="background: hsl(200, 30%, 50%)">saturație 30%</div>
+    <div style="background: hsl(200, 100%, 85%)">luminozitate 85%</div>
+    <div style="background: hsla(200, 100%, 50%, 0.3)">hsla(200, 100%, 50%, .3)</div>
+  </body>
+</html>

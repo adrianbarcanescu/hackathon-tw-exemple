@@ -1,0 +1,53 @@
+/* 118 - Design responsiv - interogari media: Mobile first: stilurile de baza sunt pentru telefon (coloane 100%), iar media queries adauga latimi pentru tableta (>=600px) si desktop (>=768px). */
+
+/* selectorul "*": * = toate elementele */
+* {
+  /* box-sizing = cum se calculeaza latimea si inaltimea (border-box include padding si bordura);
+     border-box = latimea include padding-ul si bordura */
+  box-sizing: border-box;
+}
+.rand {
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); flex = container
+     flex (asezare flexibila pe o axa) */
+  display: flex;
+  /* flex-wrap = elementele flex trec sau nu pe randul urmator; wrap = elementele trec pe randul
+     urmator cand nu incap */
+  flex-wrap: wrap;
+}
+/* selectorul "[class*="col-"]": [class*="col-"] = selector de atribut (elementele care au atributul
+   indicat) */
+[class*="col-"] {
+  /* width = latimea elementului; 100%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 100%;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara); 20px: px = pixel, unitate
+     absoluta pentru ecran */
+  padding: 20px;
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #fff = culoare in
+     format hexazecimal (#RRGGBB: rosu, verde, albastru); solid = linie continua */
+  border: 1px solid #fff;
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie) */
+  background: #33b5e5;
+  /* color = culoarea textului; white = nume de culoare predefinit */
+  color: white;
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media (min-width: 600px) {
+  /* tableta */
+  .col-m-6 {
+    width: 50%;
+  }
+  .col-m-12 {
+    width: 100%;
+  }
+}
+/* @media = interogare media: regulile se aplica doar daca este indeplinita conditia */
+@media (min-width: 768px) {
+  /* desktop */
+  .col-l-3 {
+    width: 25%;
+  }
+  .col-l-6 {
+    width: 50%;
+  }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- 069 - Certificat HTML: Model de certificat realizat doar cu HTML si CSS; numele se completeaza din formular. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>069 · Certificat HTML</title>
+    <!-- <style> = stilurile CSS ale paginii, scrise direct in fisierul HTML -->
+    <style>
+      .certificat {
+        /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; #04aa6d =
+           culoare in format hexazecimal (#RRGGBB: rosu, verde, albastru); 10px: px = pixel, unitate
+           absoluta pentru ecran; double = linie dubla */
+        border: 10px double #04aa6d;
+        /* padding = spatiul dintre continut si bordura (spatiere interioara); 2rem = 2 x 16px =
+           32px (rem = relativ la fontul de baza al paginii; 1rem = 16px) */
+        padding: 2rem;
+        /* margin-top = marginea exterioara de sus; 1rem = 1 x 16px = 16px (rem = relativ la fontul
+           de baza al paginii; 1rem = 16px) */
+        margin-top: 1rem;
+        /* text-align = alinierea orizontala a textului; center = centrat */
+        text-align: center;
+        /* font-family = familia de fonturi (prima disponibila este folosita); Georgia = numele unui
+           font; serif = familie generica de fonturi cu serife */
+        font-family: Georgia, serif;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Certificat HTML</h1>
+
+    <!-- <section> = sectiune tematica a documentului; class="certificat" = numele clasei CSS; poate
+         fi folosit de mai multe elemente -->
+    <section class="certificat">
+      <!-- <h1> = titlu de nivelul 1 (cel mai important) -->
+      <h1>Certificat</h1>
+      <!-- <p> = paragraf de text -->
+      <p>Se acordă lui</p>
+      <!-- <h2> = titlu de nivelul 2 -->
+      <h2>Ana Pop</h2>
+      <p>
+        pentru finalizarea cursului
+        <!-- <strong> = text important (afisat ingrosat) -->
+        <strong>HTML</strong>
+      </p>
+      <!-- <time> = data sau ora, intr-un format citibil de masina; datetime="2026-12-04" = data/ora
+           in format citibil de masina -->
+      <p><time datetime="2026-12-04">4 decembrie 2026</time></p>
+    </section>
+  </body>
+</html>

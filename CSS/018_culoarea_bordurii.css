@@ -1,0 +1,18 @@
+/* 018 - Culoarea bordurii: border-color accepta orice culoare; cu 4 valori, fiecare latura are culoarea ei. */
+
+p {
+  /* border-style = stilul bordurii (solid, dotted, dashed etc.); fara el bordura nu se vede; solid
+     = linie continua */
+  border-style: solid;
+  /* border-width = grosimea bordurii; 6px: px = pixel, unitate absoluta pentru ecran */
+  border-width: 6px;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 6px;
+}
+.a {
+  /* border-color = culoarea bordurii; red = nume de culoare predefinit */
+  border-color: red;
+}
+.b {
+  border-color: red green blue yellow;
+}

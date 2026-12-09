@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- 058 - Audio HTML: <audio> reda sunete. controls afiseaza butoanele; loop repeta; muted porneste fara sunet. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>058 · Audio HTML</title>
+  </head>
+  <body>
+    <h1>Audio HTML</h1>
+
+    <!-- <audio> = reda un fisier de sunet in pagina; controls = afiseaza butoanele de control
+         (play, pauza, volum); loop = reda continuu, de la capat -->
+    <audio controls loop>
+      <!-- <source> = sursa alternativa pentru <video>, <audio> sau <picture>;
+           src="../assets/bounce.mp3" = adresa (calea) fisierului folosit; type="audio/mpeg" = tipul
+           elementului sau al campului -> fisier audio MP3 -->
+      <source src="../assets/bounce.mp3" type="audio/mpeg">
+      Browserul nu suportă elementul audio.
+    </audio>
+  </body>
+</html>

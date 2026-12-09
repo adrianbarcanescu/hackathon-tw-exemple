@@ -1,0 +1,36 @@
+/* 086 - Degradeuri radiale: radial-gradient(forma marime la pozitie, culori): porneste din centru spre exterior. conic-gradient roteste culorile in jurul unui punct (ex. diagrama circulara). */
+
+div {
+  /* height = inaltimea elementului; 120px: px = pixel, unitate absoluta pentru ecran */
+  height: 120px;
+  /* width = latimea elementului */
+  width: 200px;
+  /* display = cum este afisat elementul (block, inline, flex, grid, none etc.); inline-block = in
+     linie, dar accepta latime si inaltime */
+  display: inline-block;
+  /* margin = spatiul din exteriorul bordurii (marginea exterioara) */
+  margin: 6px;
+  /* padding = spatiul dintre continut si bordura (spatiere interioara) */
+  padding: 6px;
+  /* vertical-align = alinierea verticala (in linie sau in celula de tabel); top = sus */
+  vertical-align: top;
+}
+.a {
+  /* background = proprietate prescurtata pentru fundal (culoare, imagine, repetare, pozitie);
+     radial-gradient(forma, culori) = degrade radial (din centru spre exterior); yellow = nume de
+     culoare predefinit */
+  background: radial-gradient(red, yellow, green);
+}
+.b {
+  background: radial-gradient(circle, red, yellow, green);
+}
+.c {
+  background: radial-gradient(red 5%, yellow 15%, green 60%);
+}
+.pie {
+  width: 120px;
+  /* border-radius = rotunjeste colturile elementului; 50%: % = procent (din dimensiunea parintelui
+     sau din valoarea maxima, dupa proprietate) */
+  border-radius: 50%;
+  background: conic-gradient(red 0 40%, yellow 0 70%, green 0);
+}

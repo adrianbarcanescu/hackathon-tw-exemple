@@ -1,0 +1,26 @@
+/* 050 - Dimensiunea tabelului: width si height stabilesc dimensiunea tabelului si a randurilor/celulelor. */
+
+table,
+th,
+td {
+  /* border = proprietate prescurtata pentru bordura: grosime, stil, culoare; 1px: px = pixel,
+     unitate absoluta pentru ecran; solid = linie continua */
+  border: 1px solid;
+  /* border-collapse = bordurile celulelor se unesc intr-una singura (collapse) sau raman separate;
+     collapse = bordurile se unesc */
+  border-collapse: collapse;
+}
+table {
+  /* width = latimea elementului; 100%: % = procent (din dimensiunea parintelui sau din valoarea
+     maxima, dupa proprietate) */
+  width: 100%;
+}
+th {
+  /* height = inaltimea elementului */
+  height: 70px;
+} /* randul de antet mai inalt */
+/* selectorul "td:last-child": td = elementele <td> (celula de date dintr-un tabel); :last-child =
+   pseudo-clasa: elementul care este ultimul copil al parintelui */
+td:last-child {
+  width: 20%;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- 061 - Cuvinte rezervate: Cuvintele rezervate (if, for, class, const, let, return, new, this...) nu pot fi folosite ca nume de variabile. Exemplul verifica un nume introdus. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>061 · Cuvinte rezervate</title>
+    <!-- <script src> = leaga fisierul JavaScript; defer = ruleaza dupa citirea paginii -->
+    <script src="061_cuvinte_rezervate.js" defer></script>
+  </head>
+  <body>
+    <h1>Cuvinte rezervate</h1>
+
+    <!-- <p> = paragraf de text -->
+    <p>
+      <!-- <label> = eticheta pentru un camp de formular -->
+      <label>
+        Nume:
+        <!-- <input> = camp de introducere date; tipul se alege cu atributul type; id="n" =
+             identificator unic al elementului in pagina; value="class" = valoarea elementului;
+             oninput = cod rulat la fiecare modificare a valorii -> apeleaza verifica() -->
+        <input id="n" value="class" oninput="verifica()">
+      </label>
+      <!-- <b> = text ingrosat, fara importanta suplimentara -->
+      <b id="r"></b>
+    </p>
+
+    <!-- <pre id="out"> = caseta in care JavaScript afiseaza rezultatele -->
+    <pre id="out"></pre>
+  </body>
+</html>

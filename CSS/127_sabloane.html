@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- 127 - Sabloane CSS: Sablon de pagina de prezentare: sectiune "hero" pe toata inaltimea, servicii pe coloane. -->
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>127 · Sabloane CSS</title>
+    <!-- <link rel="stylesheet"> = leaga fisierul CSS al capitolului -->
+    <link rel="stylesheet" href="127_sabloane.css">
+  </head>
+  <body>
+    <h1>Sabloane CSS</h1>
+
+    <!-- <section> = sectiune tematica a documentului; class="hero" = numele clasei CSS; poate fi
+         folosit de mai multe elemente -->
+    <section class="hero">
+      <!-- <h1> = titlu de nivelul 1 (cel mai important) -->
+      <h1>Studio Foto</h1>
+      <!-- <p> = paragraf de text -->
+      <p>Fotografii care spun povești</p>
+      <!-- <a> = legatura (link) catre alta pagina, fisier sau sectiune; href="#servicii" = adresa
+           (URL) catre care duce legatura sau resursa -->
+      <a class="btn" href="#servicii">Află mai mult</a>
+    </section>
+    <!-- id="servicii" = identificator unic al elementului in pagina -->
+    <section id="servicii" class="servicii">
+      <!-- <div> = container generic de tip bloc, folosit pentru grupare si stilizare -->
+      <div>
+        <!-- <h3> = titlu de nivelul 3 -->
+        <h3>Portrete</h3>
+        <p>Ședințe în studio.</p>
+      </div>
+      <div>
+        <h3>Evenimente</h3>
+        <p>Nunți și botezuri.</p>
+      </div>
+      <div>
+        <h3>Peisaje</h3>
+        <p>Tablouri foto.</p>
+      </div>
+    </section>
+  </body>
+</html>
