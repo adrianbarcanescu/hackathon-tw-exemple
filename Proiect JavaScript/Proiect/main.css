@@ -1,0 +1,43 @@
+/* paleta de culori */
+:root {
+    --culoare-principala:#6096B4;
+    --culoare-secundara:#93BFCF;
+    --culoare-tertiara:#BDCDD6;
+    --culoare-cuaternara:#EEE9DA;
+}
+
+body {
+    /* 1vh = 1% din inaltimea ferestrei */
+    /* 1vh = 9px */
+    min-height: 100vh; 
+    margin: 0;
+    background: radial-gradient(
+        circle at center,
+        var(--culoare-principala) 0%,
+        var(--culoare-secundara) 50%,
+        var(--culoare-tertiara) 100%
+    );
+}
+
+
+@media(max-width: 768px) {
+    body {
+        background: linear-gradient(
+            to bottom,
+            var(--culoare-principala) 0%,
+            var(--culoare-secundara) 50%,
+            var(--culoare-tertiara) 100%
+        );
+    }
+}
+
+@media(max-width: 320px) {
+    body {
+        background: linear-gradient(
+            to bottom,
+            var(--culoare-principala) 0%,
+            var(--culoare-secundara) 50%,
+            var(--culoare-tertiara) 100%
+        );
+    }
+}
