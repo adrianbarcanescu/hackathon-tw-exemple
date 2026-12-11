@@ -41,3 +41,11 @@ body {
         );
     }
 }
+
+.ascuns {
+    display: none;
+}
+
+.active {
+    background-color: var(--culoare-cuaternara);
+}

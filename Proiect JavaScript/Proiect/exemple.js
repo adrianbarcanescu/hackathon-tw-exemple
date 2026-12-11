@@ -19,7 +19,7 @@ function test() {
   console.log(mesaj);
   console.log(local);
 }
-console.log(test());
+test();
 
 salutare(); // funcționează
 function salutare() {

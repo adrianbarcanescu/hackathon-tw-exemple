@@ -4,11 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portofoliu Interactiv</title>
-    <script src="./main.js"></script>
+    <script src="./main.js" defer></script>
     <link rel="stylesheet" href="./main.css" />
     <script src="./exemple.js"></script>
   </head>
   <body>
-    
+    <nav>
+      <button type="button" id="btn-home" class="active">Home</button>
+      <button type="button" id="btn-proiect">Proiect</button>
+    </nav>
+    <section id="home">
+      <p>Acesta este un portofoliu interactiv care prezintă proiectele mele. Folosește butoanele de mai sus pentru a naviga între secțiuni.</p>
+    </section>
+    <section id="proiect" class="ascuns">
+      <p>Aici vei găsi detalii despre proiectele mele. Fiecare proiect este prezentat cu o descriere și un link către codul sursă.</p>
+    </section>
   </body>
 </html>
