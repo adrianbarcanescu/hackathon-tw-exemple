@@ -1,44 +1,38 @@
 /* paleta de culori */
 :root {
-    --culoare-principala:#6096B4;
-    --culoare-secundara:#93BFCF;
-    --culoare-tertiara:#BDCDD6;
-    --culoare-cuaternara:#EEE9DA;
+    --culoare-principala: #6096B4;
+    --culoare-secundara: #93BFCF;
+    --culoare-tertiara: #BDCDD6;
+    --culoare-cuaternara: #EEE9DA;
 }
 
 body {
     /* 1vh = 1% din inaltimea ferestrei */
     /* 1vh = 9px */
-    min-height: 100vh; 
+    min-height: 100vh;
     margin: 0;
-    background: radial-gradient(
-        circle at center,
-        var(--culoare-principala) 0%,
-        var(--culoare-secundara) 50%,
-        var(--culoare-tertiara) 100%
-    );
+    background: radial-gradient(circle at center,
+            var(--culoare-principala) 0%,
+            var(--culoare-secundara) 50%,
+            var(--culoare-tertiara) 100%);
 }
 
 
 @media(max-width: 768px) {
     body {
-        background: linear-gradient(
-            to bottom,
-            var(--culoare-principala) 0%,
-            var(--culoare-secundara) 50%,
-            var(--culoare-tertiara) 100%
-        );
+        background: linear-gradient(to bottom,
+                var(--culoare-principala) 0%,
+                var(--culoare-secundara) 50%,
+                var(--culoare-tertiara) 100%);
     }
 }
 
 @media(max-width: 320px) {
     body {
-        background: linear-gradient(
-            to bottom,
-            var(--culoare-principala) 0%,
-            var(--culoare-secundara) 50%,
-            var(--culoare-tertiara) 100%
-        );
+        background: linear-gradient(to bottom,
+                var(--culoare-principala) 0%,
+                var(--culoare-secundara) 50%,
+                var(--culoare-tertiara) 100%);
     }
 }
 
@@ -47,5 +41,48 @@ body {
 }
 
 .active {
+    background-color: var(--culoare-tertiara);
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: var(--culoare-cuaternara);
+
+}
+nav {
+    display: flex;
+    justify-content: ferlex-start;
+    align-items: center;
+    gap: 20px;
+    margin-left: 35px;
+}
+button {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: bold;
     background-color: var(--culoare-cuaternara);
+    color: var(--culoare-principala);
+    border: none;
+    
+}
+
+#cautare, #limbaj {
+    width: 300px;
+    height: 30px;
+    margin-top: 20px;
+    background-color: var(--culoare-cuaternara);
+    padding: 0px;
+    border: none;
+    color: var(--culoare-principala);
+}
+
+#sortare {
+    width: 150px;
+    height: 30px;
+    margin-top: 20px;
+    background-color: var(--culoare-cuaternara);
+    padding: 0px;
+    border: none;
+    color: var(--culoare-principala);
 }

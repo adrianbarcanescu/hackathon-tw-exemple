@@ -18,3 +18,10 @@ document.getElementById("btn-home").addEventListener("click", () => {
 document.getElementById("btn-proiect").addEventListener("click", () => {
     arataSectiune("proiect");
 });
+
+const head= document.getElementById("h1");
+head.style.color = "var(--culoare-cuaternara)";
+head.style.fontSize = "40px";
+head.style.fontFamily = "Times New Roman, serif";
+head.style.textAlign = "center";
+head.style.fontWeight = "bold";
