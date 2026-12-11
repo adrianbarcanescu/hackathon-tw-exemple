@@ -4,10 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portofoliu Interactiv</title>
-    <script src="./main.js" defer></script>
+
     <link rel="stylesheet" href="./main.css" />
-    <script src="./API.js" defer></script>
-    <script src="./DataFiltering.js" defer></script>
   </head>
   <body>
     <h1 id="h1">Portofoliu Interactiv</h1>
@@ -23,24 +21,25 @@
     </section>
 
     <section id="proiect" class="ascuns">
-
       <input type="text" id="cautare" placeholder="Se cauta..." />
 
       <select id="limbaj">
         <option value="">Toate limbajele</option>
-        <option value="JavaScript">JavaScript</option>
+        <!-- <option value="JavaScript">JavaScript</option>
         <option value="Python">Python</option>
         <option value="C">C</option>
-        <option value="C++">C++</option>
+        <option value="C++">C++</option> -->
       </select>
       <select id="sortare">
-        <option value="">Sortare</option>
-        <option vsalue="noi">Noi</option>
+        <option value="noi">Noi</option>
         <option value="vechi">Vechi</option>
       </select>
       <p id="eroare"></p>
 
       <ul id="lista-proiecte"></ul>
     </section>
+    <script src="./API.js"></script>
+    <script src="./DataFiltering.js"></script>
+    <script src="./main.js"></script>
   </body>
 </html>
